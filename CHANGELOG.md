@@ -22,3 +22,7 @@
 ## v1.3.0 - 2026-12-11
 
 - Add retention-nurture, prospect-research, annual-business-plan and team-recruiting.
+
+## v1.4.0 - 2026-12-11
+
+- Add policy-loan-analysis and buy-sell-planning for HNW and business-owner clients.

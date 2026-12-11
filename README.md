@@ -67,6 +67,7 @@ the frontmatter to route requests.
 | [client-onboarding](skills/client-onboarding) | Use when a new client has just signed or a policy has been issued and needs delivery, document collection, portal setup and a 30-60-90 follow-up plan. Produces a welcome packet, delivery meeting agenda and follow-up schedule. |
 
 ### Business operations
+| [buy-sell-planning](skills/buy-sell-planning) | Use when a business has multiple owners and needs a funded buy-sell agreement, when a partner is retiring or dying, or when an existing agreement is unfunded. Compares cross-purchase, redemption and wait-and-see structures and quantifies the funding gap. |
 
 | Skill | Description |
 |-------|-------------|
@@ -115,6 +116,7 @@ the frontmatter to route requests.
 
 ### Policy & commission
 | [commission-forecast](skills/commission-forecast) | Use when an agent wants to forecast the next 12 months of commission income from the current policy book, plan cash flow, or test how lapse and product mix change revenue. Builds a month-by-month forecast from policies plus carrier commission assumptions. |
+| [policy-loan-analysis](skills/policy-loan-analysis) | Use when a client has an IUL or whole life policy with a loan, is considering borrowing for retirement or business, or worries about a policy lapsing. Projects net cash value, death benefit and lapse risk under rate stress and lists remediation options. |
 
 | Skill | Description |
 |-------|-------------|

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.3.0",
+  "version": "1.4.0",
   "name": "haix-skills",
   "repository": "https://github.com/chy3xyz/haix-skills",
   "skills": [
@@ -38,6 +38,11 @@
       "id": "book-of-business-audit",
       "path": "skills/book-of-business-audit",
       "description": "Use when an agent wants to grow or de-risk a book of business, prioritize outreach for the next quarter, or understand retention, cross-sell and commission concentration. Works from the business dashboard data: clients, policies, commissions and team."
+    },
+    {
+      "id": "buy-sell-planning",
+      "path": "skills/buy-sell-planning",
+      "description": "Use when a business has multiple owners and needs a funded buy-sell agreement, when a partner is retiring or dying, or when an existing agreement is unfunded. Compares cross-purchase, redemption and wait-and-see structures and quantifies the funding gap."
     },
     {
       "id": "case-submission",
@@ -168,6 +173,11 @@
       "id": "plan-generator",
       "path": "skills/plan-generator",
       "description": "Use when the user needs a 小红书 L1 operational plan based on a completed IP analysis. Use when ip-analyzer has produced a design-input JSON and the next step is execution planning. Use when generating account positioning, content calendars, interaction SOPs, or weekly rhythms for 小红书 agents. Use when the user says 生成方案, 运营计划, 养号期安排, 选题日历, or L1 plan."
+    },
+    {
+      "id": "policy-loan-analysis",
+      "path": "skills/policy-loan-analysis",
+      "description": "Use when a client has an IUL or whole life policy with a loan, is considering borrowing for retirement or business, or worries about a policy lapsing. Projects net cash value, death benefit and lapse risk under rate stress and lists remediation options."
     },
     {
       "id": "prospect-research",
