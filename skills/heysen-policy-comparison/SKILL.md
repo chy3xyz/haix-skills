@@ -1,6 +1,6 @@
 ---
 name: heysen-policy-comparison
-version: 1.21.0
+version: 1.22.0
 description: Compare multiple insurance policies side-by-side and generate structured difference analysis.
 ---
 
@@ -98,3 +98,24 @@ Provide a clear recommendation with reasoning:
 - Umbrella/Excess policies: compare attachment points and follow-form provisions
 - For multi-line accounts, compare by line AND by total program cost
 - Flag any non-concurrent effective dates — can create coverage gaps
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 保单 | 产品、保额、保费、期限 |
+| 现金价值/保证 | 保证 vs 非保证 |
+| 条款 | 除外、等待期、转换权 |
+| 费用 | 保单费、rider、退保费用 |
+
+## 合规与边界
+
+- 用 carrier 官方 illustration/合同，不用营销页。
+- 替换需州 replacement 披露；不贬低竞品。
+- 不承诺收益；差异需标注假设。
+
+## 相关技能
+
+- `iul-illustration-review`：IUL 演示审阅
+- `policy-1035-exchange`：替换/1035
+- `compliance-auditor`：披露

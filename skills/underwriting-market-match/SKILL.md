@@ -1,6 +1,6 @@
 ---
 name: underwriting-market-match
-version: 1.21.0
+version: 1.22.0
 description: 承保市场匹配。风险画像 + 客户偏好 → 调 the policy portal portal / E&S market 候选 carriers → 排序 + 对比表 + 转介理由。触发词：market match、carrier match、放置市场、admitted vs E&S、carrier ranking、market fit。
 ---
 
@@ -218,3 +218,22 @@ Step 5: 写对比表 + JSON 状态
 - `underwriting-risk-questionnaire`（上游 risk score + red flags + missing fields）
 - `heysen-state-compliance`（state-specific admitted / surplus 要求）
 - `compliance-guardrails`（生成后合规审查 — 禁止"保证 carrier 接受"承诺）
+
+## 何时用
+
+- 客户风险/保额确定后，选择 1–2 家 carrier
+- 被一家拒保/加费后寻找替代
+- 需要平衡核保宽松度、速度与佣金
+
+## 合规与边界
+
+- 不做 carrier 排名承诺；匹配依据需可解释。
+- 不因佣金高低牺牲客户利益（Reg BI/适当性）。
+- carrier 规则会变化，提交前核对最新指南。
+
+## 相关技能
+
+- `underwriting-risk-questionnaire`：风险输入
+- `impaired-risk-underwriting`：异常风险
+- `case-submission`：提交材料
+- `heysen-state-compliance`：州规则

@@ -1,6 +1,6 @@
 ---
 name: book-of-business-audit
-version: 1.21.0
+version: 1.22.0
 description: Use when an agent wants to grow or de-risk a book of business, prioritize outreach for the next quarter, or understand retention, cross-sell and commission concentration. Works from the business dashboard data: clients, policies, commissions and team.
 ---
 

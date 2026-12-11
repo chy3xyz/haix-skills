@@ -1,6 +1,6 @@
 ---
 name: benefits-rfp-composer
-version: 1.21.0
+version: 1.22.0
 description: 团体福利 RFP 撰写。把客户行业 / 规模 / 预算 / 现有 plan 转成 carrier 可直接评审的 Request for Proposal 全文 + 评估矩阵模板。触发词：RFP、询价、提案邀请、benefits bid、carrier quote、方案征集。
 ---
 

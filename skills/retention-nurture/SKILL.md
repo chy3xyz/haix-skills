@@ -1,6 +1,6 @@
 ---
 name: retention-nurture
-version: 1.21.0
+version: 1.22.0
 description: Use when clients have gone quiet, when a book-of-business audit flags at-risk accounts, or when an agent needs a 90-day nurture cadence that protects renewals and opens reviews without pressure.
 ---
 

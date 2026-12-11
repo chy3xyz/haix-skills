@@ -1,6 +1,6 @@
 ---
 name: underwriting-decision-letter
-version: 1.21.0
+version: 1.22.0
 description: 承保决定信。承保结论（接受 / 附条件 / 拒保） + 风险点 → **3 版**核保决定信（accept / modified / decline），**每版出 2 个版本**（合规版 + 客情版）。触发词：核保决定、UW decision、accept、modified、declined、quote letter、declination letter。
 ---
 
@@ -308,3 +308,21 @@ A-x / M-x / D-x   → 客户可见子集：禁用"我行我素"建议、禁用�
 - `claims-settlement-narrative`（风格对齐 — 客户共情先行的语气借用，本 skill 不复用其模板）
 - `pdf` skill（生成最终 PDF 信函附件）
 - `internal-comms`（decline 信发出后，内部归档走另一通道，不与客户可见版混）
+
+## 何时用
+
+- carrier 给出接受/附条件/拒保结论
+- 需要向客户解释核保结果
+- 需要向 carrier 申诉或补充材料
+
+## 合规与边界
+
+- 不改变/曲解 carrier 结论；原文引用关键条款。
+- 不承诺"再申请一定通过"；申诉需新证据。
+- 客户沟通留痕；拒保信不得含歧视性表述。
+
+## 相关技能
+
+- `underwriting-market-match`：换 carrier
+- `advanced-underwriting-negotiation`：谈判/申诉
+- `compliance-auditor`：披露检查

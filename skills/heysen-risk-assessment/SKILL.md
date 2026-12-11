@@ -1,6 +1,6 @@
 ---
 name: heysen-risk-assessment
-version: 1.21.0
+version: 1.22.0
 description: Generate structured risk assessment questionnaires and exposure analyses for commercial insurance underwriting.
 ---
 
@@ -90,3 +90,24 @@ Per line: recommended limits, deductibles, sub-limits, endorsements, and market 
 
 ### Loss Control Recommendations
 Prioritized list of risk improvements that could lower premiums.
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 行业/业务 | NAICS、营收、员工数 |
+| 场所/财产 | 地址、建筑、设备 |
+| 运营风险 | 车辆、外勤、分包 |
+| 历史损失 | 理赔记录、安全措施 |
+
+## 合规与边界
+
+- 风险评估不替代 carrier 核保或正式工程报告。
+- 客户数据脱敏；不承诺承保或费率。
+- 高风险项建议转专业 broker/E&S。
+
+## 相关技能
+
+- `underwriting-risk-questionnaire`：个人风险
+- `commercial-risk-audit`：商业缺口
+- `case-submission`：提交

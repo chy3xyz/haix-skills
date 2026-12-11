@@ -1,6 +1,6 @@
 ---
 name: sales-agent-coach
-version: 1.21.0
+version: 1.22.0
 description: Use when reviewing sales pipeline health, coaching sales agents, analyzing voice-CRM activities, or diagnosing deal confidence scores from pipeline data.
 ---
 

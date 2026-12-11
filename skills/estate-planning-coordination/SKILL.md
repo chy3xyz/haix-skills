@@ -1,6 +1,6 @@
 ---
 name: estate-planning-coordination
-version: 1.21.0
+version: 1.22.0
 description: Use when a client has estate tax exposure, needs an ILIT or trust-owned policy, is reviewing beneficiaries across will/trust/insurance, or when life insurance must coordinate with attorneys and CPAs. Produces an estate gap view, ownership options and a professional coordination plan.
 ---
 

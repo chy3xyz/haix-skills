@@ -1,6 +1,6 @@
 ---
 name: case-design-optimizer
-version: 1.21.0
+version: 1.22.0
 description: Use when a client must choose between IUL, GUL and whole life under one premium budget, or when existing carrier illustrations must be compared on guaranteed values, funding level, and loan/lapse sensitivity before any recommendation.
 ---
 

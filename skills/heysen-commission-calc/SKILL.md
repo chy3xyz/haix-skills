@@ -1,6 +1,6 @@
 ---
 name: heysen-commission-calc
-version: 1.21.0
+version: 1.22.0
 description: Calculate, compare, and project insurance commissions across carriers, lines, and scenarios.
 ---
 
@@ -95,3 +95,30 @@ Given same premium across 3 carriers with different rates:
 - Surplus lines: commission + fee must be disclosed on filing
 - Contingent commissions must be disclosed to the client in many states
 - NY Regulation 194: mandatory compensation disclosure for all producers
+
+## 何时用
+
+- 估算单笔/多笔保单佣金
+- 对比不同产品/缴费方式的收入
+- 核对 carrier statement 与预期差异
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 年化保费 | 月缴×12 或年缴 |
+| 产品/渠道 | 影响 FY/RY 比例 |
+| 佣金规则 | 首年 %、续期 %、年限、bonus/chargeback |
+| 缴费方式 | 月缴/年缴/单缴 |
+
+## 合规与边界
+
+- 佣金比例以 carrier 合同为准，不虚构。
+- 不向客户承诺收益；税务交 CPA。
+- chargeback/退保追佣需在预测中体现。
+
+## 相关技能
+
+- `commission-forecast`：12 个月预测
+- `carrier-appointment`：合同与层级码
+- `comp-plan-design`：团队薪酬

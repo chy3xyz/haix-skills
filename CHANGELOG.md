@@ -98,3 +98,7 @@
 ## v1.21.0 - 2026-12-11
 
 - Add when/compliance/related sections to claims and benefits skills.
+
+## v1.22.0 - 2026-12-11
+
+- Complete underwriting and heysen-* skill sections.

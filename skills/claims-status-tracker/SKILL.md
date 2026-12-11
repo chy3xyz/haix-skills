@@ -1,6 +1,6 @@
 ---
 name: claims-status-tracker
-version: 1.21.0
+version: 1.22.0
 description: 理赔进度跟踪。以 claim ID 拉取时间线 + 当前节点 + 下一步 + 异常预警（超时 / 缺料 / 风控命中）。触发词：进度、claim、状态、时间线、跟进、case status。
 ---
 

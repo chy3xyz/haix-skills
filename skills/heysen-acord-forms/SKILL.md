@@ -1,6 +1,6 @@
 ---
 name: heysen-acord-forms
-version: 1.21.0
+version: 1.22.0
 description: Parse, validate, and generate standard ACORD forms used in US insurance broking.
 ---
 
@@ -99,3 +99,36 @@ Parse, validate, and generate standard ACORD forms used in US insurance broking.
 - Each state may have specific filing requirements beyond ACORD standards.
 - COI fraud is real — never modify coverage info without carrier confirmation.
 - For surplus lines placements, additional state-specific forms may be required.
+
+## 何时用
+
+- 客户需要 ACORD 25/27/28/75 等标准表单
+- 商业险/团体险提交或证书申请
+- 需要核对表单字段与签名
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 表单类型 | ACORD 25/27/28/75 等 |
+| 投保人/被保险人 | 名称、地址、实体类型 |
+| 保障信息 | carrier、保单号、保额、期限 |
+| 签署人 | 授权代表/客户 |
+
+## 输出
+
+- 填写完成的表单（PDF/字段清单）
+- 缺失字段与待确认项
+- 签署与提交检查表
+
+## 合规与边界
+
+- 表单以 ACORD 最新版本与 carrier 要求为准。
+- 不代签；授权与 E&O 要求遵守。
+- 证书（COI）不修改保障范围，仅证明现有保单。
+
+## 相关技能
+
+- `case-submission`：提交包
+- `commercial-risk-audit`：商业风险
+- `heysen-state-compliance`：州要求

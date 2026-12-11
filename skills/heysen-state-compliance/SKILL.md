@@ -1,6 +1,6 @@
 ---
 name: heysen-state-compliance
-version: 1.21.0
+version: 1.22.0
 description: Track state-specific insurance regulations, licensing requirements, and compliance deadlines.
 ---
 
@@ -71,3 +71,36 @@ Key Regulations: [Citations]
 - Late license renewal can trigger reinstatement fees and CE penalties
 - Never provide legal advice — compliance guidance is informational only
 - E&O policies may exclude coverage for regulatory violations
+
+## 何时用
+
+- 进入新州展业
+- 客户问某州产品/披露/替换规则
+- 年度合规复核
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 州 | 展业州 |
+| 产品线 | 寿险/健康/年金/商业 |
+| 场景 | 新单/替换/营销/理赔 |
+| 执照/委任 | 是否已生效 |
+
+## 输出
+
+- 州特定要求清单（执照、CE、披露、替换、冷静期）
+- 缺口与截止日期
+- 需律师/合规复核的问题
+
+## 合规与边界
+
+- 不是法律意见；州法更新频繁，以州 DOI 官方文本为准。
+- 不协助规避州监管；跨州展业需执照+委任。
+- 营销材料需州/ carrier 审核。
+
+## 相关技能
+
+- `license-compliance-calendar`：执照日历
+- `carrier-appointment`：委任
+- `compliance-marketing-review`：营销合规

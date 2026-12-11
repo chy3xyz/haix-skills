@@ -1,6 +1,6 @@
 ---
 name: agency-succession-planning
-version: 1.21.0
+version: 1.22.0
 description: Use when an agency owner plans to retire or sell, needs a continuity plan for death or disability, or is preparing a book transfer. Produces a readiness score, buyer options, carrier/client transition steps and a 12-24 month timeline.
 ---
 

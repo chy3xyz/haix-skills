@@ -1,6 +1,6 @@
 ---
 name: underwriting-risk-questionnaire
-version: 1.21.0
+version: 1.22.0
 description: 团体 / 个人险承保风险问卷。按险种 / 额度 / 职业动态产出定制问卷 + 风险评分（0-100）。触发词：risk questionnaire、问卷、风险评分、underwriting intake、submission questionnaire、UW 问卷。
 ---
 
@@ -207,3 +207,22 @@ Layer 9 · Existing Coverage / Replacement（任何有 existingCoverage 记录�
 - `heysen-state-compliance`（state 专项叠加问句）
 - `heysen-risk-assessment`（同源评分规则，对齐暴露评估）
 - `compliance-guardrails`（生成后合规审查，避免诱导 / 歧义问句）
+
+## 何时用
+
+- 正式提交 carrier 前做预核保
+- 客户健康/职业/爱好存在风险点
+- 需要判断走标准体、加费还是 informal inquiry
+
+## 合规与边界
+
+- 不承诺承保结论；以 carrier 核保为准。
+- 健康告知必须由客户如实回答，agent 不代答/不引导隐瞒。
+- HIPAA 授权齐全；病历仅用于核保。
+
+## 相关技能
+
+- `underwriting-market-match`：选 carrier
+- `impaired-risk-underwriting`：健康异常处理
+- `case-submission`：正式提交
+- `heysen-risk-assessment`：风险问卷
