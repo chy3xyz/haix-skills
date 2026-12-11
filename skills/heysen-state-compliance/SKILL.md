@@ -1,6 +1,6 @@
 ---
 name: heysen-state-compliance
-version: 1.25.0
+version: 1.26.0
 description: Track state-specific insurance regulations, licensing requirements, and compliance deadlines.
 ---
 

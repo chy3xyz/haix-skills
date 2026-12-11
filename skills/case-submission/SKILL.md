@@ -1,6 +1,6 @@
 ---
 name: case-submission
-version: 1.25.0
+version: 1.26.0
 description: Use when a client is ready to apply and the case must be submitted to a carrier, or when an application keeps getting requirements. Assembles a carrier-ready submission package, checks required documents and produces the underwriter cover note.
 ---
 

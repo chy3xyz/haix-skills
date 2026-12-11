@@ -1,6 +1,6 @@
 ---
 name: estate-freeze-idgt
-version: 1.25.0
+version: 1.26.0
 description: Use when a client's estate is likely to outgrow the exemption and needs an IDGT installment sale, a GRAT, FLP/LLC valuation discounts, or ILIT private financing, or when an existing freeze must be stress-tested against IRS valuation and estate-inclusion risk.
 ---
 
@@ -10,7 +10,7 @@ description: Use when a client's estate is likely to outgrow the exemption and n
 
 ## 何时用
 
-- 净资产接近或超过联邦免税额（2026 约 $15M/人），或身处 WA/OR/MA/NY/IL 等州遗产税辖区
+- 净资产接近或超过联邦免税额（2026 约 $15M/人，逐年核对），或身处 WA/OR/MA/NY/IL 等州遗产税辖区
 - 资产预期高增长（科技、地产、私营股权），希望把未来增值移出遗产
 - 企业主已有 buy-sell / key person / ILIT，需要把股权冻结、遗产税流动性与保险 funding 放进同一个方案
 - 客户明确提到 IDGT、GRAT、FLP、LLC 折扣、「把股权卖给孩子的信托」或 private financing
@@ -22,7 +22,7 @@ description: Use when a client's estate is likely to outgrow the exemption and n
 |---|---|---|
 | 拟冻结资产 | 是 | 股权/地产/组合的 FMV、实体类型与州、成立文件、历史转让记录 |
 | 估值报告 | 是 | 资质评估师、as-of date、DCF/市场/资产法、折扣分解与可比交易 |
-| 赠与税余额 | 是 | 累计 adjusted taxable gifts、DSUE、2026 免税额与年排除额（$19,000） |
+| 赠与税余额 | 是 | 累计 adjusted taxable gifts、DSUE、2026 免税额与年排除额（$19,000，逐年核对） |
 | 利率假设 | 是 | 当月 §7520 rate（GRAT）与 AFR（IDGT note，按期限） |
 | 信托草案 | 是 | 独立受托人、受益人、grantor trust 条款、swap 权、分配标准 |
 | 现金流 | 是 | 实体分配能力、note 还款来源、DSCR、再融资安排 |
@@ -106,7 +106,7 @@ description: Use when a client's estate is likely to outgrow the exemption and n
 ```json
 {
   "asOf": "2026-12-11",
-  "assumptions": {"state": "WA", "federalExemption": 15000000, "annualExclusion": 19000, "federalEstateRate": 0.4, "capitalGainRate": 0.238, "section7520Rate": 0.05, "afrMidTerm": 0.04},
+  "assumptions": {"state": "WA", "federalExemption": 15000000, "exemptionNote": "2026, verify annually", "annualExclusion": 19000, "federalEstateRate": 0.4, "capitalGainRate": 0.238, "section7520Rate": 0.05, "afrMidTerm": 0.04},
   "freeze": {"assetValue": 20000000, "growthRate": 0.08, "horizonYears": 10, "projectedValue": 43178500, "retainedValue": 18000000, "valueShifted": 25178500},
   "structures": [
     {"id": "idgtSale", "seedGift": 2000000, "notePrincipal": 18000000, "afr": 0.04, "annualInterest": 720000, "termYears": 9, "exemptionUsed": 2000000, "estateInclusionRisk": "medium", "incomeTaxFlags": ["no step-up", "grantor pays income tax", "note interest taxable"], "fit": "high growth with stable cash flow"},

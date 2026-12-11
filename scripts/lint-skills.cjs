@@ -1,9 +1,8 @@
 #!/usr/bin/env node
 'use strict';
 
-// Safety lint for the public skill catalog. Flags over-promising language and
-// missing compliance disclaimers before a release is published. Lines that
-// forbid the phrase (compliance guidance) are ignored.
+// Safety lint for the public skill catalog. Flags over-promising language,
+// missing compliance guardrails and hardcoded tax figures that need review.
 
 const fs = require('node:fs');
 const path = require('node:path');
@@ -39,22 +38,31 @@ for (const id of dirs) {
   if (declared !== version) errors.push(id + ': version ' + declared + ' != registry ' + version);
 
   const isRulebook = /^compliance-/.test(id);
-  for (const rule of risky) {
-    if (isRulebook) break;
-    rule.pattern.lastIndex = 0;
-    let match;
-    while ((match = rule.pattern.exec(text)) !== null) {
-      const lineStart = text.lastIndexOf('\n', match.index) + 1;
-      const lineEnd = text.indexOf('\n', match.index);
-      const line = text.slice(lineStart, lineEnd === -1 ? text.length : lineEnd);
-      if (SUPPRESS_LINE.test(line)) continue;
-      errors.push(id + ': ' + rule.label + ' | ' + line.trim().slice(0, 120));
+  if (!isRulebook) {
+    for (const rule of risky) {
+      rule.pattern.lastIndex = 0;
+      let match;
+      while ((match = rule.pattern.exec(text)) !== null) {
+        const lineStart = text.lastIndexOf('\n', match.index) + 1;
+        const lineEnd = text.indexOf('\n', match.index);
+        const line = text.slice(lineStart, lineEnd === -1 ? text.length : lineEnd);
+        if (SUPPRESS_LINE.test(line)) continue;
+        errors.push(id + ': ' + rule.label + ' | ' + line.trim().slice(0, 120));
+      }
+    }
+  }
+
+  for (const line of text.split(/\r?\n/)) {
+    if (/(federalExemption|免税额|exemption)/i.test(line)
+      && /\d{6,}|\$\d+(\.\d+)?M/.test(line)
+      && !/(逐年|核对|current|verify)/i.test(line)) {
+      warnings.push(id + ': stale tax number without a review note');
     }
   }
 
   const compliance = /## 合规与边界\n([\s\S]*?)(?=\n## |$)/.exec(text)?.[1]?.trim() || '';
   if (compliance.length < 30) warnings.push(id + ': compliance section is very short');
-  if (!/carrier|保单|CPA|律师|税务|监管|州法|披露|HIPAA|合规|授权|审计/i.test(compliance)) {
+  if (!/carrier|保单|CPA|律师|税务|监管|州法|披露|HIPAA|合规|授权|审计|持牌|委任/i.test(compliance)) {
     warnings.push(id + ': compliance section may lack concrete guardrails');
   }
 }

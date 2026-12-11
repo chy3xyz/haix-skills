@@ -114,3 +114,7 @@
 ## v1.25.0 - 2026-12-11
 
 - Add safety lint (over-promising language) to CI and strengthen compliance sections.
+
+## v1.26.0 - 2026-12-11
+
+- Fix stale estate exemption example and require annual review notes for tax figures.

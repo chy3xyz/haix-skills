@@ -1,6 +1,6 @@
 ---
 name: producer-mentoring
-version: 1.25.0
+version: 1.26.0
 description: Use when an experienced producer or team lead onboards and coaches a new insurance producer through a 30/60/90 skill map, weekly 1:1s, joint-call observation, script drills, and activity accountability.
 ---
 

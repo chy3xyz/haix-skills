@@ -1,6 +1,6 @@
 ---
 name: estate-planning-coordination
-version: 1.25.0
+version: 1.26.0
 description: Use when a client has estate tax exposure, needs an ILIT or trust-owned policy, is reviewing beneficiaries across will/trust/insurance, or when life insurance must coordinate with attorneys and CPAs. Produces an estate gap view, ownership options and a professional coordination plan.
 ---
 
@@ -21,7 +21,7 @@ description: Use when a client has estate tax exposure, needs an ILIT or trust-o
 | 字段 | 说明 |
 |---|---|
 | 净资产与资产结构 | 房产、股权、投资、退休账户 |
-| 联邦/州免税额 | 2026 联邦与所在州（标注年度） |
+| 联邦/州免税额 | 2026 联邦与所在州（标注年度，逐年核对） |
 | 现有遗嘱/信托 | 谁起草、最后更新、受托人 |
 | 现有保单 | 持有人、被保人、受益人、保额 |
 | 家庭结构 | 配偶、子女、前配偶、特殊需求子女 |
@@ -60,7 +60,7 @@ description: Use when a client has estate tax exposure, needs an ILIT or trust-o
 
 ```json
 {
-  "client": {"netWorth": 4200000, "state": "WA", "federalExemption": 13610000, "stateExemption": 2190000},
+  "client": {"netWorth": 4200000, "state": "WA", "federalExemption": 15000000, "exemptionNote": "2026, verify annually", "stateExemption": 2190000},
   "estateGap": {"taxableEstate": 4400000, "estimatedTax": 0, "note": "state tax may apply"},
   "policies": [{"policyNumber": "...", "owner": "client", "beneficiary": "ex-spouse", "issue": "outdated"}],
   "ownershipOptions": ["retain", "ILIT review"],

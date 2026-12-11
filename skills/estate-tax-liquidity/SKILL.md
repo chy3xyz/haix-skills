@@ -1,6 +1,6 @@
 ---
 name: estate-tax-liquidity
-version: 1.25.0
+version: 1.26.0
 description: Use when a client's estate tax bill may exceed ready cash, when illiquid real estate or closely held business interests dominate the balance sheet, or when life insurance, an ILIT, Section 6166 deferral or a buy-sell agreement must fund that tax. Produces a liquidity gap table and a funding plan JSON.
 ---
 
@@ -10,7 +10,7 @@ description: Use when a client's estate tax bill may exceed ready cash, when ill
 
 ## 何时用
 
-- 净资产接近或超过联邦免税额（2026 联邦 $15M/人，夫妻靠 portability 叠加）
+- 净资产接近或超过联邦免税额（2026 联邦 $15M/人，逐年核对；夫妻靠 portability 叠加）
 - 资产集中在不动产、私营股权、农场、收藏品，现金占比低；或已有寿险但保额/持有人不清
 - 企业主：遗产税、buy-sell、key person 要用同一套资金；或有州遗产税/跨州资产
 
@@ -37,7 +37,7 @@ tentative tax         = 40% × (taxable estate + adjusted taxable gifts − exem
 federal tax           = tentative tax − unified credit − prior gift tax paid
 ```
 
-- 2026 联邦免税额取 **$15,000,000/人**（OBBBA 后永久化、随通胀调整，以当年 Rev. Proc. 为准）；超出部分边际税率 40%，已缴州税按 §2058 在联邦扣除；Form 706 于身故后 **9 个月**申报、可延 6 个月，portability 逾期未申报则 DSUE 作废。
+- 2026 联邦免税额取 **$15,000,000/人**（OBBBA 后永久化、随通胀调整，逐年核对，以当年 Rev. Proc. 为准）；超出部分边际税率 40%，已缴州税按 §2058 在联邦扣除；Form 706 于身故后 **9 个月**申报、可延 6 个月，portability 逾期未申报则 DSUE 作废。
 
 | 州（示例） | 起征点（约） | 最高税率 | 流动性陷阱 |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 ---
 name: benefits-employee-comms
-version: 1.25.0
+version: 1.26.0
 description: 团体福利员工沟通。福利变更 + 生效日期 → 多语言 Open Enrollment 信件 / FAQ / 一页纸摘要，**必出** PDF 一页纸。触发词：open enrollment、员工信、OE letter、福利通知、员工公告、one-pager、open enrollment packet。
 ---
 

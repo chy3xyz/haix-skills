@@ -1,6 +1,6 @@
 ---
 name: policy-audit-fee-based
-version: 1.25.0
+version: 1.26.0
 description: Use when a fee-only advisor, RIA, or CPA firm needs a paid, conflict-disclosed review of a client's in-force life insurance policy under a flat, hourly, or retainer engagement, covering scope, cost/benefit, guaranteed values, loans, alternatives, and a written audit report without product ranking or performance promises.
 ---
 
