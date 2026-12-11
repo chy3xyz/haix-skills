@@ -74,6 +74,8 @@ the frontmatter to route requests.
 | [buy-sell-planning](skills/buy-sell-planning) | Use when a business has multiple owners and needs a funded buy-sell agreement, when a partner is retiring or dying, or when an existing agreement is unfunded. Compares cross-purchase, redemption and wait-and-see structures and quantifies the funding gap. |
 | [business-valuation](skills/business-valuation) | Use when a business owner needs a valuation range for a buy-sell agreement, partner exit, estate planning or key-person analysis. Normalizes owner compensation and compares income, market and asset approaches with clear assumptions. |
 | [agency-succession-planning](skills/agency-succession-planning) | Use when an agency owner plans to retire or sell, needs a continuity plan for death or disability, or is preparing a book transfer. Produces a readiness score, buyer options, carrier/client transition steps and a 12-24 month timeline. |
+| [key-person-insurance](skills/key-person-insurance) | Use when a business depends on one or a few people and needs to quantify the economic loss, size coverage, choose an ownership structure, document 101(j) notice and consent, and coordinate with buy-sell and estate plans. |
+| [executive-benefits](skills/executive-benefits) | Use when designing or reviewing an executive compensation package that layers 409A deferred comp, 162 bonus, split-dollar, COLI/BOLI, group carve-out, golden handcuffs or key person coverage, and needs a tax, accounting and ERISA/securities comparison with an implementation checklist. |
 
 | Skill | Description |
 |-------|-------------|
@@ -96,6 +98,7 @@ the frontmatter to route requests.
 | [case-design-optimizer](skills/case-design-optimizer) | Use when a client must choose between IUL, GUL and whole life under one premium budget, or when existing carrier illustrations must be compared on guaranteed values, funding level, and loan/lapse sensitivity before any recommendation. |
 | [special-needs-planning](skills/special-needs-planning) | Use when a client has a child or dependent with a disability and needs a special needs trust, compliant life insurance ownership and beneficiary designations, SSI/Medicaid eligibility review, trustee selection, a letter of intent, and estate planning coordination. |
 | [estate-tax-liquidity](skills/estate-tax-liquidity) | Use when a client's estate tax bill may exceed ready cash, when illiquid real estate or closely held business interests dominate the balance sheet, or when life insurance, an ILIT, Section 6166 deferral or a buy-sell agreement must fund that tax. Produces a liquidity gap table and a funding plan JSON. |
+| [charitable-planning](skills/charitable-planning) | Use when a client wants to give to charity while cutting income or estate tax, when concentrated low-basis assets or a business interest need a tax-efficient exit, or when a DAF, CLAT, CRT, private foundation or charitable life insurance design must coordinate with the estate and buy-sell plan. |
 
 | Skill | Description |
 |-------|-------------|
@@ -105,6 +108,7 @@ the frontmatter to route requests.
 ### Operations
 | [policy-review-batch](skills/policy-review-batch) | Use when an agent must run annual policy reviews across an entire book at once - screening a dashboard export for expiring policies, stale beneficiaries, high loan ratios, failed drafts, single-policy and elderly households - then scoring, sequencing outreach, sampling for human review and returning a batch list with a 30-day plan. |
 | [lapse-prevention-playbook](skills/lapse-prevention-playbook) | Use when a policy shows lapse risk signals such as failed premium drafts, a high loan-to-cash-value ratio, unpaid premium inside the grace window, long client silence, advanced age or beneficiary anomalies, or when a carrier grace or lapse notice arrives, to score the risk, run a 30/60/90 intervention cadence and return a risk roster with an action plan. |
+| [policy-audit-fee-based](skills/policy-audit-fee-based) | Use when a fee-only advisor, RIA, or CPA firm needs a paid, conflict-disclosed review of a client's in-force life insurance policy under a flat, hourly, or retainer engagement, covering scope, cost/benefit, guaranteed values, loans, alternatives, and a written audit report without product ranking or performance promises. |
 
 | Skill | Description |
 |-------|-------------|

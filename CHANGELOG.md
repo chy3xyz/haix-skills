@@ -66,3 +66,7 @@
 ## v1.14.0 - 2026-12-11
 
 - Add special needs, 1035 exchange, final expense and estate liquidity skills.
+
+## v1.15.0 - 2026-12-11
+
+- Add key person, charitable planning, executive benefits and fee-based policy audit.

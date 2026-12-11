@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.14.0",
+  "version": "1.15.0",
   "name": "haix-skills",
   "repository": "https://github.com/chy3xyz/haix-skills",
   "skills": [
@@ -83,6 +83,11 @@
       "id": "center-of-influence-program",
       "path": "skills/center-of-influence-program",
       "description": "Use when building a repeatable referral pipeline with CPAs, estate or business attorneys, realtors, and P&C agents through education-first partnerships, a 30/60/90 launch, and a compliant tracking sheet."
+    },
+    {
+      "id": "charitable-planning",
+      "path": "skills/charitable-planning",
+      "description": "Use when a client wants to give to charity while cutting income or estate tax, when concentrated low-basis assets or a business interest need a tax-efficient exit, or when a DAF, CLAT, CRT, private foundation or charitable life insurance design must coordinate with the estate and buy-sell plan."
     },
     {
       "id": "claims-documentation-pack",
@@ -170,6 +175,11 @@
       "description": "Use when a client's estate tax bill may exceed ready cash, when illiquid real estate or closely held business interests dominate the balance sheet, or when life insurance, an ILIT, Section 6166 deferral or a buy-sell agreement must fund that tax. Produces a liquidity gap table and a funding plan JSON."
     },
     {
+      "id": "executive-benefits",
+      "path": "skills/executive-benefits",
+      "description": "Use when designing or reviewing an executive compensation package that layers 409A deferred comp, 162 bonus, split-dollar, COLI/BOLI, group carve-out, golden handcuffs or key person coverage, and needs a tax, accounting and ERISA/securities comparison with an implementation checklist."
+    },
+    {
       "id": "final-expense-planning",
       "path": "skills/final-expense-planning",
       "description": "Use when a family or client needs to size funeral and final-expense needs, compare small-face whole life, simplified issue, and preneed options, or review beneficiary and funeral-home assignment before submission."
@@ -230,6 +240,11 @@
       "description": "Use when reviewing an in-force IUL illustration, checking whether premiums are adequate, comparing guaranteed vs illustrated values, or explaining why a policy may lapse. Audits charges, crediting assumptions, loans and death benefit options."
     },
     {
+      "id": "key-person-insurance",
+      "path": "skills/key-person-insurance",
+      "description": "Use when a business depends on one or a few people and needs to quantify the economic loss, size coverage, choose an ownership structure, document 101(j) notice and consent, and coordinate with buy-sell and estate plans."
+    },
+    {
       "id": "lapse-prevention-playbook",
       "path": "skills/lapse-prevention-playbook",
       "description": "Use when a policy shows lapse risk signals such as failed premium drafts, a high loan-to-cash-value ratio, unpaid premium inside the grace window, long client silence, advanced age or beneficiary anomalies, or when a carrier grace or lapse notice arrives, to score the risk, run a 30/60/90 intervention cadence and return a risk roster with an action plan."
@@ -273,6 +288,11 @@
       "id": "policy-1035-exchange",
       "path": "skills/policy-1035-exchange",
       "description": "Use when a client considers replacing an in-force life or annuity policy through a 1035 exchange, or asks whether to keep, surrender, or replace an old policy, requiring old-policy audit, new-policy comparison, replacement disclosure, and tax and suitability checks."
+    },
+    {
+      "id": "policy-audit-fee-based",
+      "path": "skills/policy-audit-fee-based",
+      "description": "Use when a fee-only advisor, RIA, or CPA firm needs a paid, conflict-disclosed review of a client's in-force life insurance policy under a flat, hourly, or retainer engagement, covering scope, cost/benefit, guaranteed values, loans, alternatives, and a written audit report without product ranking or performance promises."
     },
     {
       "id": "policy-loan-analysis",
