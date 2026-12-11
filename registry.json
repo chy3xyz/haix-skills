@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.11.0",
+  "version": "1.12.0",
   "name": "haix-skills",
   "repository": "https://github.com/chy3xyz/haix-skills",
   "skills": [
@@ -70,6 +70,11 @@
       "description": "Use when a client is ready to apply and the case must be submitted to a carrier, or when an application keeps getting requirements. Assembles a carrier-ready submission package, checks required documents and produces the underwriter cover note."
     },
     {
+      "id": "center-of-influence-program",
+      "path": "skills/center-of-influence-program",
+      "description": "Use when building a repeatable referral pipeline with CPAs, estate or business attorneys, realtors, and P&C agents through education-first partnerships, a 30/60/90 launch, and a compliant tracking sheet."
+    },
+    {
       "id": "claims-documentation-pack",
       "path": "skills/claims-documentation-pack",
       "description": "理赔资料包准备。根据 FNOL + 保单号生成资料清单（POI、医疗单据、警方报告、照片），缺项用红色标记，并附模板链接。触发词：资料包、清单、缺项、POI、proof of identity、所需材料。"
@@ -108,6 +113,11 @@
       "id": "client-onboarding",
       "path": "skills/client-onboarding",
       "description": "Use when a new client has just signed or a policy has been issued and needs delivery, document collection, portal setup and a 30-60-90 follow-up plan. Produces a welcome packet, delivery meeting agenda and follow-up schedule."
+    },
+    {
+      "id": "client-portal-content",
+      "path": "skills/client-portal-content",
+      "description": "Use when building or refreshing a client portal and monthly content operation for a US life insurance agency, including content pillars, a 3-month calendar, segmented email/WeChat/SMS templates, and open/reply/appointment metrics."
     },
     {
       "id": "commission-forecast",
@@ -235,9 +245,19 @@
       "description": "Use when a client has an IUL or whole life policy with a loan, is considering borrowing for retirement or business, or worries about a policy lapsing. Projects net cash value, death benefit and lapse risk under rate stress and lists remediation options."
     },
     {
+      "id": "policy-review-batch",
+      "path": "skills/policy-review-batch",
+      "description": "Use when an agent must run annual policy reviews across an entire book at once - screening a dashboard export for expiring policies, stale beneficiaries, high loan ratios, failed drafts, single-policy and elderly households - then scoring, sequencing outreach, sampling for human review and returning a batch list with a 30-day plan."
+    },
+    {
       "id": "policy-service-request",
       "path": "skills/policy-service-request",
       "description": "Use when a client asks to change a beneficiary, address, bank draft, premium mode, ownership or loan, or needs a reinstatement, surrender or policy copy. Triages the request, lists forms and authority checks, and tracks the carrier ticket."
+    },
+    {
+      "id": "premium-financing",
+      "path": "skills/premium-financing",
+      "description": "Use when an HNW client, business owner, or estate planning case needs large-face life insurance funded by a bank loan, split-dollar, or employer-owned policy, or when reviewing an existing premium-financed policy for leverage, collateral calls, lapse, and tax exposure."
     },
     {
       "id": "prospect-research",

@@ -54,3 +54,7 @@
 ## v1.11.0 - 2026-12-11
 
 - Add impaired-risk-underwriting and team-performance-review.
+
+## v1.12.0 - 2026-12-11
+
+- Add premium-financing, center-of-influence-program, client-portal-content and policy-review-batch.

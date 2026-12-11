@@ -37,6 +37,7 @@ the frontmatter to route requests.
 | [prospect-research](skills/prospect-research) | Use when preparing for a first meeting with a business owner, professional or high-net-worth prospect, or when an agent needs a one-page brief with pain hypotheses, discovery questions and a compliant outreach angle. |
 | [client-acquisition-campaign](skills/client-acquisition-campaign) | Use when an agent needs new clients within 30 days, is launching a niche campaign, or wants a tracked multi-channel plan with budget, weekly actions and cost per appointment. Produces a 30-day campaign calendar and scoreboard. |
 | [seminar-webinar-planning](skills/seminar-webinar-planning) | Use when planning a client seminar, webinar or lunch-and-learn to generate leads or educate clients. Produces a six-week timeline, run of show, invitation copy, follow-up sequence and compliance checks. |
+| [center-of-influence-program](skills/center-of-influence-program) | Use when building a repeatable referral pipeline with CPAs, estate or business attorneys, realtors, and P&C agents through education-first partnerships, a 30/60/90 launch, and a compliant tracking sheet. |
 
 | Skill | Description |
 |-------|-------------|
@@ -59,6 +60,7 @@ the frontmatter to route requests.
 
 ### Client growth & retention
 | [retention-nurture](skills/retention-nurture) | Use when clients have gone quiet, when a book-of-business audit flags at-risk accounts, or when an agent needs a 90-day nurture cadence that protects renewals and opens reviews without pressure. |
+| [client-portal-content](skills/client-portal-content) | Use when building or refreshing a client portal and monthly content operation for a US life insurance agency, including content pillars, a 3-month calendar, segmented email/WeChat/SMS templates, and open/reply/appointment metrics. |
 
 | Skill | Description |
 |-------|-------------|
@@ -89,6 +91,7 @@ the frontmatter to route requests.
 | [long-term-care-planning](skills/long-term-care-planning) | Use when a client is worried about nursing home or home-care costs, is comparing traditional LTC, hybrid life/LTC or chronic illness riders, or needs a plan that does not rely on Medicaid. Estimates the care gap and compares funding options. |
 | [medicare-planning](skills/medicare-planning) | Use when a client is turning 65, retiring, losing employer coverage, or comparing Medicare Advantage with Medigap and Part D. Builds an enrollment timeline, cost comparison and prescription review, and flags CMS marketing rules. |
 | [iul-illustration-review](skills/iul-illustration-review) | Use when reviewing an in-force IUL illustration, checking whether premiums are adequate, comparing guaranteed vs illustrated values, or explaining why a policy may lapse. Audits charges, crediting assumptions, loans and death benefit options. |
+| [premium-financing](skills/premium-financing) | Use when an HNW client, business owner, or estate planning case needs large-face life insurance funded by a bank loan, split-dollar, or employer-owned policy, or when reviewing an existing premium-financed policy for leverage, collateral calls, lapse, and tax exposure. |
 
 | Skill | Description |
 |-------|-------------|
@@ -96,6 +99,7 @@ the frontmatter to route requests.
 | [disability-income-planning](skills/disability-income-planning) | Use when a professional or business owner needs individual disability income coverage, when group LTD leaves a gap, or when a client asks how they would pay bills if they could not work. Calculates the income gap and compares DI policy design tradeoffs. |
 
 ### Operations
+| [policy-review-batch](skills/policy-review-batch) | Use when an agent must run annual policy reviews across an entire book at once - screening a dashboard export for expiring policies, stale beneficiaries, high loan ratios, failed drafts, single-policy and elderly households - then scoring, sequencing outreach, sampling for human review and returning a batch list with a 30-day plan. |
 
 | Skill | Description |
 |-------|-------------|
