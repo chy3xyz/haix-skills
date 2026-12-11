@@ -78,3 +78,7 @@
 ## v1.17.0 - 2026-12-11
 
 - Add multicultural playbook, license calendar, comp plan and elder care.
+
+## v1.18.0 - 2026-12-11
+
+- Add M&A, mentoring, annuity surrender and estate freeze skills.

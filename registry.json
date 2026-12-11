@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.17.0",
+  "version": "1.18.0",
   "name": "haix-skills",
   "repository": "https://github.com/chy3xyz/haix-skills",
   "skills": [
@@ -8,6 +8,11 @@
       "id": "advanced-underwriting-negotiation",
       "path": "skills/advanced-underwriting-negotiation",
       "description": "Use when a carrier returns a rated, modified, postponed or declined offer and the case needs negotiation, a table shave, flat extra removal or a formal reconsideration backed by new evidence."
+    },
+    {
+      "id": "agency-mergers-acquisitions",
+      "path": "skills/agency-mergers-acquisitions",
+      "description": "Use when an agency screens acquisition targets, values a book of business, negotiates an LOI, or plans post-close integration for an insurance agency merger or book purchase."
     },
     {
       "id": "agency-succession-planning",
@@ -33,6 +38,11 @@
       "id": "annuity-income-planning",
       "path": "skills/annuity-income-planning",
       "description": "Use when a client needs guaranteed retirement income, is comparing MYGA/FIA/VA/RILA products, or wants to turn savings into a paycheck. Builds an income gap, compares annuity structures and flags tax, fee and suitability issues."
+    },
+    {
+      "id": "annuity-surrender-review",
+      "path": "skills/annuity-surrender-review",
+      "description": "Use when a client may surrender, replace, or 1035-exchange an existing annuity and the review must compare surrender charges, MVA, rider value, replacement costs, tax impact, and break-even before a suitability decision."
     },
     {
       "id": "benefits-employee-comms",
@@ -195,6 +205,11 @@
       "description": "Use when an aging client or family needs one coordinated care plan covering family meetings, POA/healthcare proxy readiness, care options and costs, Medicare/Medicaid basics, home safety, medication and appointment logistics, and family conflict."
     },
     {
+      "id": "estate-freeze-idgt",
+      "path": "skills/estate-freeze-idgt",
+      "description": "Use when a client's estate is likely to outgrow the exemption and needs an IDGT installment sale, a GRAT, FLP/LLC valuation discounts, or ILIT private financing, or when an existing freeze must be stress-tested against IRS valuation and estate-inclusion risk."
+    },
+    {
       "id": "estate-planning-coordination",
       "path": "skills/estate-planning-coordination",
       "description": "Use when a client has estate tax exposure, needs an ILIT or trust-owned policy, is reviewing beneficiaries across will/trust/insurance, or when life insurance must coordinate with attorneys and CPAs. Produces an estate gap view, ownership options and a professional coordination plan."
@@ -353,6 +368,11 @@
       "id": "premium-financing",
       "path": "skills/premium-financing",
       "description": "Use when an HNW client, business owner, or estate planning case needs large-face life insurance funded by a bank loan, split-dollar, or employer-owned policy, or when reviewing an existing premium-financed policy for leverage, collateral calls, lapse, and tax exposure."
+    },
+    {
+      "id": "producer-mentoring",
+      "path": "skills/producer-mentoring",
+      "description": "Use when an experienced producer or team lead onboards and coaches a new insurance producer through a 30/60/90 skill map, weekly 1:1s, joint-call observation, script drills, and activity accountability."
     },
     {
       "id": "prospect-research",

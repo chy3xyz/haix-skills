@@ -79,6 +79,7 @@ the frontmatter to route requests.
 | [executive-benefits](skills/executive-benefits) | Use when designing or reviewing an executive compensation package that layers 409A deferred comp, 162 bonus, split-dollar, COLI/BOLI, group carve-out, golden handcuffs or key person coverage, and needs a tax, accounting and ERISA/securities comparison with an implementation checklist. |
 | [business-owner-exit](skills/business-owner-exit) | Use when a business owner is preparing to retire or sell within 12–24 months and needs a coordinated readiness, valuation-gap, buy-sell, succession, estate and tax-structure plan. |
 | [commercial-risk-audit](skills/commercial-risk-audit) | Use when auditing a business client's insurance program across property, liability, umbrella, cyber, workers comp, group benefits, key person and buy-sell, or when mapping coverage gaps and sizing cost and priority for a commercial account. |
+| [agency-mergers-acquisitions](skills/agency-mergers-acquisitions) | Use when an agency screens acquisition targets, values a book of business, negotiates an LOI, or plans post-close integration for an insurance agency merger or book purchase. |
 
 | Skill | Description |
 |-------|-------------|
@@ -87,6 +88,7 @@ the frontmatter to route requests.
 ### Team & training
 | [team-performance-review](skills/team-performance-review) | Use when running monthly or quarterly reviews for producers and staff, addressing underperformance, or designing a scorecard that connects activity to results. Produces a scorecard, 1:1 agenda, improvement plan and documentation trail. |
 | [comp-plan-design](skills/comp-plan-design) | Use when an agency or team leader designs or revises producer compensation, compares 1099 versus W2, or models split, base plus commission, subsidy, renewal trail, vesting, override, chargeback, and break-even cost for a plan comparison. |
+| [producer-mentoring](skills/producer-mentoring) | Use when an experienced producer or team lead onboards and coaches a new insurance producer through a 30/60/90 skill map, weekly 1:1s, joint-call observation, script drills, and activity accountability. |
 
 | Skill | Description |
 |-------|-------------|
@@ -104,6 +106,8 @@ the frontmatter to route requests.
 | [estate-tax-liquidity](skills/estate-tax-liquidity) | Use when a client's estate tax bill may exceed ready cash, when illiquid real estate or closely held business interests dominate the balance sheet, or when life insurance, an ILIT, Section 6166 deferral or a buy-sell agreement must fund that tax. Produces a liquidity gap table and a funding plan JSON. |
 | [charitable-planning](skills/charitable-planning) | Use when a client wants to give to charity while cutting income or estate tax, when concentrated low-basis assets or a business interest need a tax-efficient exit, or when a DAF, CLAT, CRT, private foundation or charitable life insurance design must coordinate with the estate and buy-sell plan. |
 | [elder-care-coordination](skills/elder-care-coordination) | Use when an aging client or family needs one coordinated care plan covering family meetings, POA/healthcare proxy readiness, care options and costs, Medicare/Medicaid basics, home safety, medication and appointment logistics, and family conflict. |
+| [annuity-surrender-review](skills/annuity-surrender-review) | Use when a client may surrender, replace, or 1035-exchange an existing annuity and the review must compare surrender charges, MVA, rider value, replacement costs, tax impact, and break-even before a suitability decision. |
+| [estate-freeze-idgt](skills/estate-freeze-idgt) | Use when a client's estate is likely to outgrow the exemption and needs an IDGT installment sale, a GRAT, FLP/LLC valuation discounts, or ILIT private financing, or when an existing freeze must be stress-tested against IRS valuation and estate-inclusion risk. |
 
 | Skill | Description |
 |-------|-------------|
