@@ -1,5 +1,6 @@
 ---
 name: compliance-guardrails
+version: 1.19.0
 description: Use when reviewing any AI-generated content for 小红书 before publication. Use when checking insurance, platform, political, or legal compliance boundaries. Use when any other skill produces output that touches regulated content.
 ---
 

@@ -1,5 +1,6 @@
 ---
 name: carrier-appointment
+version: 1.19.0
 description: Use when onboarding with a new carrier, adding a state appointment, reconciling commission statements, or maintaining contracts and certifications. Produces a contracting checklist, appointment tracker and commission discrepancy workflow.
 ---
 

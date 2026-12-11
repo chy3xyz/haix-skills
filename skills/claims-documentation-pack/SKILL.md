@@ -1,5 +1,6 @@
 ---
 name: claims-documentation-pack
+version: 1.19.0
 description: 理赔资料包准备。根据 FNOL + 保单号生成资料清单（POI、医疗单据、警方报告、照片），缺项用红色标记，并附模板链接。触发词：资料包、清单、缺项、POI、proof of identity、所需材料。
 ---
 

@@ -1,5 +1,6 @@
 ---
 name: license-compliance-calendar
+version: 1.19.0
 description: Use when building or maintaining a state-by-state license and compliance calendar for producers and agency entities, covering license renewals, CE credits, E&O, appointments, AML training, carrier product certifications, entity filings, 90/60/30/7-day reminders, owners, and audit evidence.
 ---
 

@@ -1,5 +1,6 @@
 ---
 name: heysen-risk-assessment
+version: 1.19.0
 description: Generate structured risk assessment questionnaires and exposure analyses for commercial insurance underwriting.
 ---
 

@@ -1,5 +1,6 @@
 ---
 name: heysen-policy-comparison
+version: 1.19.0
 description: Compare multiple insurance policies side-by-side and generate structured difference analysis.
 ---
 

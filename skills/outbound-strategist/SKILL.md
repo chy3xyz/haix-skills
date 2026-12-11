@@ -1,5 +1,6 @@
 ---
 name: outbound-strategist
+version: 1.19.0
 description: Use when designing signal-driven outbound customer acquisition strategies, targeting overseas markets with evidence-based outreach and multi-tier signal prioritization.
 ---
 

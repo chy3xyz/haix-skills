@@ -1,5 +1,6 @@
 ---
 name: commercial-risk-audit
+version: 1.19.0
 description: Use when auditing a business client's insurance program across property, liability, umbrella, cyber, workers comp, group benefits, key person and buy-sell, or when mapping coverage gaps and sizing cost and priority for a commercial account.
 ---
 

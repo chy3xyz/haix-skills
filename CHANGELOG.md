@@ -82,3 +82,7 @@
 ## v1.18.0 - 2026-12-11
 
 - Add M&A, mentoring, annuity surrender and estate freeze skills.
+
+## v1.19.0 - 2026-12-11
+
+- Stamp each skill with a version so clients can detect updates.

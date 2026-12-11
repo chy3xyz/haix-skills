@@ -1,5 +1,6 @@
 ---
 name: annuity-income-planning
+version: 1.19.0
 description: Use when a client needs guaranteed retirement income, is comparing MYGA/FIA/VA/RILA products, or wants to turn savings into a paycheck. Builds an income gap, compares annuity structures and flags tax, fee and suitability issues.
 ---
 

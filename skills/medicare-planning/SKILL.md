@@ -1,5 +1,6 @@
 ---
 name: medicare-planning
+version: 1.19.0
 description: Use when a client is turning 65, retiring, losing employer coverage, or comparing Medicare Advantage with Medigap and Part D. Builds an enrollment timeline, cost comparison and prescription review, and flags CMS marketing rules.
 ---
 

@@ -1,5 +1,6 @@
 ---
 name: team-recruiting
+version: 1.19.0
 description: Use when an agent or agency wants to recruit licensed or pre-licensed producers, design an interview scorecard, or run a 90-day onboarding plan that reduces early turnover. Produces a candidate profile, interview flow and onboarding calendar.
 ---
 

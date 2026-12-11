@@ -1,5 +1,6 @@
 ---
 name: center-of-influence-program
+version: 1.19.0
 description: Use when building a repeatable referral pipeline with CPAs, estate or business attorneys, realtors, and P&C agents through education-first partnerships, a 30/60/90 launch, and a compliant tracking sheet.
 ---
 

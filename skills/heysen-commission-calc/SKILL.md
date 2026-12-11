@@ -1,5 +1,6 @@
 ---
 name: heysen-commission-calc
+version: 1.19.0
 description: Calculate, compare, and project insurance commissions across carriers, lines, and scenarios.
 ---
 
