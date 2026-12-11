@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.10.0",
+  "version": "1.11.0",
   "name": "haix-skills",
   "repository": "https://github.com/chy3xyz/haix-skills",
   "skills": [
@@ -170,6 +170,11 @@
       "description": "Track state-specific insurance regulations, licensing requirements, and compliance deadlines."
     },
     {
+      "id": "impaired-risk-underwriting",
+      "path": "skills/impaired-risk-underwriting",
+      "description": "Use when a client has a health condition, hazardous occupation or prior decline/rating, and needs a realistic carrier shortlist, an informal inquiry packet or a reconsideration plan. Organizes records, flags underwriting concerns and sets expectations without promising an offer."
+    },
+    {
       "id": "insurance-governance-multi-role",
       "path": "skills/insurance-governance-multi-role",
       "description": "Use when the user asks about multi-role governance risks, role separation, conflict-of-interest mechanisms, authorization boundaries, or board governance analysis for the agency Group."
@@ -258,6 +263,11 @@
       "id": "seminar-webinar-planning",
       "path": "skills/seminar-webinar-planning",
       "description": "Use when planning a client seminar, webinar or lunch-and-learn to generate leads or educate clients. Produces a six-week timeline, run of show, invitation copy, follow-up sequence and compliance checks."
+    },
+    {
+      "id": "team-performance-review",
+      "path": "skills/team-performance-review",
+      "description": "Use when running monthly or quarterly reviews for producers and staff, addressing underperformance, or designing a scorecard that connects activity to results. Produces a scorecard, 1:1 agenda, improvement plan and documentation trail."
     },
     {
       "id": "team-recruiting",

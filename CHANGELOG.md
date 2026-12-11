@@ -50,3 +50,7 @@
 ## v1.10.0 - 2026-12-11
 
 - Add agency-succession-planning and seminar-webinar-planning.
+
+## v1.11.0 - 2026-12-11
+
+- Add impaired-risk-underwriting and team-performance-review.

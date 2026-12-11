@@ -78,6 +78,7 @@ the frontmatter to route requests.
 | [annual-business-plan](skills/annual-business-plan) | Use when an agent sets yearly revenue or production goals, needs to translate a commission target into weekly activity, or wants a quarterly plan with a scoreboard and review cadence. Connects commission-forecast output to daily prospecting and service work. |
 
 ### Team & training
+| [team-performance-review](skills/team-performance-review) | Use when running monthly or quarterly reviews for producers and staff, addressing underperformance, or designing a scorecard that connects activity to results. Produces a scorecard, 1:1 agenda, improvement plan and documentation trail. |
 
 | Skill | Description |
 |-------|-------------|
@@ -103,6 +104,7 @@ the frontmatter to route requests.
 
 ### Underwriting
 | [case-submission](skills/case-submission) | Use when a client is ready to apply and the case must be submitted to a carrier, or when an application keeps getting requirements. Assembles a carrier-ready submission package, checks required documents and produces the underwriter cover note. |
+| [impaired-risk-underwriting](skills/impaired-risk-underwriting) | Use when a client has a health condition, hazardous occupation or prior decline/rating, and needs a realistic carrier shortlist, an informal inquiry packet or a reconsideration plan. Organizes records, flags underwriting concerns and sets expectations without promising an offer. |
 
 | Skill | Description |
 |-------|-------------|
