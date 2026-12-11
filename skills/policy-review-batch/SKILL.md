@@ -1,6 +1,6 @@
 ---
 name: policy-review-batch
-version: 1.22.0
+version: 1.23.0
 description: Use when an agent must run annual policy reviews across an entire book at once - screening a dashboard export for expiring policies, stale beneficiaries, high loan ratios, failed drafts, single-policy and elderly households - then scoring, sequencing outreach, sampling for human review and returning a batch list with a 30-day plan.
 ---
 

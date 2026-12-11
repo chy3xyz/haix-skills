@@ -1,6 +1,6 @@
 ---
 name: deal-strategist
-version: 1.22.0
+version: 1.23.0
 description: Use when evaluating sales deal health, running MEDDPICC qualification, preparing win plans, or diagnosing pipeline risks. Use when the user mentions deal strategy, competitive positioning, forecast accuracy, champion engagement, or pipeline review. Use when a deal is stuck, lost to "no decision", or facing known competition.
 ---
 
@@ -185,3 +185,24 @@ Losing Zone（输区）：竞品确实更强
 - **REQUIRED BACKGROUND:** Use `crm-full-sop` for post-sale follow-up workflows
 - **RECOMMENDED:** Use `sales-agent-coach` for pipeline review coaching sessions
 - ** Adjacent:** Use `the CRM` for client data enrichment before deal scoring
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 客户背景 | 需求、预算、决策人 |
+| 机会 | 产品、保额、竞争方案 |
+| 时间线 | 关键节点与障碍 |
+| 关系 | 介绍人/影响力角色 |
+
+## 输出
+
+- 一页会谈策略（目标/立场/让步边界）
+- 3 个关键问题与异议处理
+- 下一步与跟进时间
+
+## 合规与边界
+
+- 推荐需符合适当性；不诱导替换/过度投保。
+- 不承诺收益或承保；披露佣金/利益冲突。
+- 不用高压/误导话术。

@@ -1,6 +1,6 @@
 ---
 name: annual-business-plan
-version: 1.22.0
+version: 1.23.0
 description: Use when an agent sets yearly revenue or production goals, needs to translate a commission target into weekly activity, or wants a quarterly plan with a scoreboard and review cadence. Connects commission-forecast output to daily prospecting and service work.
 ---
 

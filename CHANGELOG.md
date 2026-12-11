@@ -102,3 +102,7 @@
 ## v1.22.0 - 2026-12-11
 
 - Complete underwriting and heysen-* skill sections.
+
+## v1.23.0 - 2026-12-11
+
+- Complete CRM, growth and internal-comms skill sections.

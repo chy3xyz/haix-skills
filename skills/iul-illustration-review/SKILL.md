@@ -1,6 +1,6 @@
 ---
 name: iul-illustration-review
-version: 1.22.0
+version: 1.23.0
 description: Use when reviewing an in-force IUL illustration, checking whether premiums are adequate, comparing guaranteed vs illustrated values, or explaining why a policy may lapse. Audits charges, crediting assumptions, loans and death benefit options.
 ---
 

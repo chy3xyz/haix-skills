@@ -1,6 +1,6 @@
 ---
 name: crm-full-sop
-version: 1.22.0
+version: 1.23.0
 description: Use when executing post-sale follow-up workflows, trigger monitoring, Lapse prevention, or pipeline health checks. Use when the user mentions 售后, 跟进, trigger, Lapse, 行为信号, or daily CRM operations.
 ---
 
@@ -185,3 +185,36 @@ get_pipeline_confidence        → 管线健康度
 - MCP server：voice-crm
 - 分值算法：pipeline_confidence_scorer.py
 - 上游数据源：the CRM HTTP API
+
+## 何时用
+
+- 新客户建档/交接
+- 每周 pipeline 清理
+- 团队统一 CRM 使用规范
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 客户/保单 | 基础信息与状态 |
+| 互动 | 电话/邮件/会议记录 |
+| 任务 | 下一步与截止日 |
+| 来源 | 转介绍/活动/广告 |
+
+## 输出
+
+- 规范化客户记录（必填字段完整）
+- 下一步任务清单与负责人
+- 周度 pipeline 摘要（阶段/金额/卡点）
+
+## 合规与边界
+
+- 只记录业务必要信息；敏感备注谨慎。
+- 客户沟通遵守 TCPA/DNC；opt-out 要记录。
+- 数据保留/删除遵守公司政策与州法。
+
+## 相关技能
+
+- `client-audit-sop`：数据质量
+- `retention-nurture`：触达节奏
+- `client-onboarding`：新客流程

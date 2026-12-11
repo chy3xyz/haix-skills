@@ -1,6 +1,6 @@
 ---
 name: impaired-risk-underwriting
-version: 1.22.0
+version: 1.23.0
 description: Use when a client has a health condition, hazardous occupation or prior decline/rating, and needs a realistic carrier shortlist, an informal inquiry packet or a reconsideration plan. Organizes records, flags underwriting concerns and sets expectations without promising an offer.
 ---
 

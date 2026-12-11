@@ -1,6 +1,6 @@
 ---
 name: client-acquisition-campaign
-version: 1.22.0
+version: 1.23.0
 description: Use when an agent needs new clients within 30 days, is launching a niche campaign, or wants a tracked multi-channel plan with budget, weekly actions and cost per appointment. Produces a 30-day campaign calendar and scoreboard.
 ---
 

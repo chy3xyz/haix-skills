@@ -1,6 +1,6 @@
 ---
 name: client-advocacy-escalation
-version: 1.22.0
+version: 1.23.0
 description: Use when a claim, underwriting decision or service request is stalled, denied without a cited policy provision, or repeatedly mishandled and the client needs a documented escalation from the carrier frontline through supervisor and formal complaint to a state DOI complaint, with evidence, deadlines, written notices and expectation management.
 ---
 

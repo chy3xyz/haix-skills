@@ -1,6 +1,6 @@
 ---
 name: ip-form-elicitation
-version: 1.22.0
+version: 1.23.0
 description: Use when a 华人保险代理人 expresses interest in 小红书, client acquisition, personal IP building, or social media presence. Use when starting the HumanSmart onboarding flow to collect structured Q1-Q15 IP data.
 ---
 
@@ -147,3 +147,24 @@ examples/ — 留空,v0.2 补齐(不影响 v0.1.1 运行)
 - 用户在 Q14(保险业务背景)字段填写明显矛盾(如"持照 0 年但已成交 50 单")
 - 用户表达了"我之前在小红书被封号"等特殊状况,触发 supplementary-questions 中的封号史路径
 - 用户在对话中多次表达情绪化抗拒(超出 2 次)
+
+## 何时用
+
+- 新账号启动/个人品牌定位
+- 内容团队需要统一人设输入
+- 账号转型前重新梳理
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 背景 | 从业年限、执照、专长 |
+| 受众 | 目标客户/社区 |
+| 优势 | 案例、资源、差异化 |
+| 边界 | 不愿公开的信息 |
+
+## 合规与边界
+
+- 只收集必要信息；敏感信息不强制填写。
+- 资质/经历必须真实，不代填/夸大。
+- 输出用于公开内容前需本人确认。

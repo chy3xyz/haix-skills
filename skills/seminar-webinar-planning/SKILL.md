@@ -1,6 +1,6 @@
 ---
 name: seminar-webinar-planning
-version: 1.22.0
+version: 1.23.0
 description: Use when planning a client seminar, webinar or lunch-and-learn to generate leads or educate clients. Produces a six-week timeline, run of show, invitation copy, follow-up sequence and compliance checks.
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: client-audit-sop
-version: 1.22.0
+version: 1.23.0
 description: Use when the user asks to audit CRM data quality, check client data cleanliness, identify clients needing follow-up, run a client audit SOP, or prioritize sales outreach based on data health signals.
 ---
 
@@ -101,3 +101,36 @@ e.g. FENG HU 家 4 口 / ZHEN 家 3 口 / XU 家 3 口
 - skill `CRM 录入` (销售员录入)
 - skill `sales-agent-coach` (老板 review)
 - skill `the policy portal` (基础设施)
+
+## 何时用
+
+- 季度/半年 CRM 数据体检
+- 准备获客或续保活动前，确认名单质量
+- 新助理接手、数据迁移后
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 客户表 | 姓名、电话、邮箱、地址、状态 |
+| 保单表 | 保单号、产品、保费、到期日 |
+| 互动记录 | 最近联系、来源、备注 |
+| 团队/归属 | agent、来源渠道 |
+
+## 输出
+
+- 数据质量评分（缺失/重复/失效/格式）
+- 优先清理清单（按影响排序）
+- 可执行的批量修复建议（不直接改生产数据）
+
+## 合规与边界
+
+- 不在报告/示例中出现真实客户 PII；脱敏或聚合。
+- 批量修改前需客户/主管授权，先备份。
+- 数据保留与删除遵守隐私政策与州法。
+
+## 相关技能
+
+- `book-of-business-audit`：业务层分析
+- `retention-nurture`：低触达客户
+- `client-annual-review`：逐客检视

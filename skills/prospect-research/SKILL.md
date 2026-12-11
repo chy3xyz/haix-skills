@@ -1,6 +1,6 @@
 ---
 name: prospect-research
-version: 1.22.0
+version: 1.23.0
 description: Use when preparing for a first meeting with a business owner, professional or high-net-worth prospect, or when an agent needs a one-page brief with pain hypotheses, discovery questions and a compliant outreach angle.
 ---
 

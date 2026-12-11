@@ -1,6 +1,6 @@
 ---
 name: plan-generator
-version: 1.22.0
+version: 1.23.0
 description: Use when the user needs a 小红书 L1 operational plan based on a completed IP analysis. Use when ip-analyzer has produced a design-input JSON and the next step is execution planning. Use when generating account positioning, content calendars, interaction SOPs, or weekly rhythms for 小红书 agents. Use when the user says 生成方案, 运营计划, 养号期安排, 选题日历, or L1 plan.
 ---
 
@@ -162,3 +162,24 @@ examples/
 - **REQUIRED SUB-SKILL:** `compliance-guardrails` — Step 3 硬合规审查
 - **REQUIRED SUB-SKILL:** `ai-training-annotator` — Step 5 产出 L2 决策卡
 - **RECOMMENDED:** `docs/tone-guidelines.md` — Step 4 文案语气复审
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| IP 分析结果 | 人设/受众/标签 |
+| 目标 | 涨粉/获客/转化 |
+| 资源 | 时间、预算、素材 |
+| 平台 | 小红书/视频号等 |
+
+## 输出
+
+- 30 天内容/运营计划（选题、频率、形式）
+- 关键指标与复盘节点
+- 素材清单与分工
+
+## 合规与边界
+
+- 遵守平台规则与广告法；不夸大收益/资质。
+- 保险内容需符合州广告与 carrier 审核。
+- 不搬运他人内容；引用需授权。

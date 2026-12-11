@@ -1,6 +1,6 @@
 ---
 name: notebooklm-ppt
-version: 1.22.0
+version: 1.23.0
 description: Use when the user wants to generate a presentation using Google NotebookLM, create investor decks or client-facing slides with high-quality design, or automate NotebookLM through browser tools.
 ---
 
@@ -357,3 +357,36 @@ The CLI only supports: `login`, `use`, `status`, `clear`, `doctor`, `list`, `cre
 | Download PPTX/PDF | Partial | Chrome MCP triggers download, user transfers file |
 | Extract text descriptions | Yes | Chrome MCP read_page / JS |
 | Visual QA | Yes | LibreOffice + pdftoppm + Read tool |
+
+## 何时用
+
+- 需要基于资料快速生成演示
+- 客户/团队培训、提案、路演
+- 已有 PDF/文档需要转成幻灯片
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 主题/目标 | 演示目的与受众 |
+| 资料 | 文档/链接/数据 |
+| 篇幅 | 页数/时长 |
+| 品牌 | 模板/配色/logo |
+
+## 输出
+
+- 演示大纲 + 每页要点
+- 引用来源清单
+- 需人工补充的图表/案例
+
+## 合规与边界
+
+- 引用来源，避免版权材料；客户数据脱敏。
+- 不编造数据/案例；AI 生成内容需人工复核。
+- 保险/金融内容遵守广告与披露规则。
+
+## 相关技能
+
+- `internal-comms`：文字材料
+- `seminar-webinar-planning`：讲座课件
+- `agency-xhs-specialist`：社媒内容

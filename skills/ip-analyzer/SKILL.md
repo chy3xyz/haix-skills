@@ -1,6 +1,6 @@
 ---
 name: ip-analyzer
-version: 1.22.0
+version: 1.23.0
 description: Use when analyzing a completed agent IP form from ip-form-elicitation. Use when generating archetype tags, story capital assessment, content pillar mapping, or insurance narrative path selection for 小红书 agent positioning.
 ---
 
@@ -190,3 +190,15 @@ examples/
 - 矛盾信号无法消解(如 Q4 与 Q11 直接冲突)
 - 故事资本评级介于"高/中"之间,模糊
 - 合规风险等级触及"严重"(如 Q4 含明确违规话题且强烈)
+
+## 何时用
+
+- 完成 IP 表单后做定位分析
+- 账号改版/内容转型前
+- 需要给内容团队输出人设简报
+
+## 合规与边界
+
+- 人设基于真实经历，不虚构资质/头衔。
+- 不侵犯他人肖像/商标/版权。
+- 平台规则与保险广告合规优先。
