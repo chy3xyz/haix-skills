@@ -10,7 +10,7 @@ description: Use when converting training content into an online quiz, deploying
 ## 现状架构
 
 ```
-学员 → kevin89887634.github.io/training-quiz/?course=<id>
+学员 → <your-quiz-host>/training-quiz/?course=<id>
    ↓ POST
 Apps Script Web App (AKfycb...JoH9ZkoW)
    ↓
@@ -86,7 +86,7 @@ git push
 ```
 
 GitHub Pages 1 分钟内自动重建。学员链接:
-**`https://kevin89887634.github.io/training-quiz/?course=<course_id>`**
+**`https://<your-quiz-host>/training-quiz/?course=<course_id>`**
 
 ### 4. 报告培训部
 
@@ -96,7 +96,7 @@ GitHub Pages 1 分钟内自动重建。学员链接:
 课程: <title>
 题量: N 道 (估时 X 分钟)
 通过线: Y 分
-学员链接: https://kevin89887634.github.io/training-quiz/?course=<id>
+学员链接: https://<your-quiz-host>/training-quiz/?course=<id>
 完成后会自动收到 Discord 通报
 ```
 
@@ -150,7 +150,7 @@ curl -sL "$BASE?action=recent&limit=20"
 📉 需跟进:
 - <姓名> · <团队> · X 分
 
-考试链接: https://kevin89887634.github.io/training-quiz/?course=<id>
+考试链接: https://<your-quiz-host>/training-quiz/?course=<id>
 ```
 
 ## 出题关键约束（2026-05-17更新，2026-07-10强化）

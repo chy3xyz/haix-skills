@@ -9,3 +9,8 @@
 ## v1.0.1 - 2026-12-11
 
 - Remove Hermes/OpenClaw/Claude-specific wording and install paths; target DSH.
+
+## v1.1.0 - 2026-12-11
+
+- Add five broker-growth skills: needs-analysis, client-annual-review, book-of-business-audit, referral-program, client-onboarding.
+- Remove retired CRM/commission integration skills from the catalog scope.

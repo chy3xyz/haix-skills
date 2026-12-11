@@ -120,7 +120,7 @@ if (isMulti) {
 cd ~/training-quiz
 git add -A && git commit -m "message" && git push
 # 等8秒后验证
-curl -sI https://kevin89887634.github.io/training-quiz/?course=<id> | head -3
+curl -sI https://<your-quiz-host>/training-quiz/?course=<id> | head -3
 ```
 
 ## 常见坑

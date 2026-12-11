@@ -54,6 +54,16 @@ the frontmatter to route requests.
 | [ip-analyzer](skills/ip-analyzer) | Use when analyzing a completed agent IP form from ip-form-elicitation. Use when generating archetype tags, story capital assessment, content pillar mapping, or insurance narrative path selection for 小红书 agent positioning. |
 | [plan-generator](skills/plan-generator) | Use when the user needs a 小红书 L1 operational plan based on a completed IP analysis. Use when ip-analyzer has produced a design-input JSON and the next step is execution planning. Use when generating account positioning, content calendars, interaction SOPs, or weekly rhythms for 小红书 agents. Use when the user says 生成方案, 运营计划, 养号期安排, 选题日历, or L1 plan. |
 
+### Client growth & retention
+
+| Skill | Description |
+|-------|-------------|
+| [needs-analysis](skills/needs-analysis) | Use when a client asks how much life insurance they need, when preparing a needs-based sales conversation, or when reviewing existing coverage for a gap. Calculates DIME and human-life-value ranges and turns them into a coverage recommendation. |
+| [client-annual-review](skills/client-annual-review) | Use when preparing an annual policy review, a renewal or coverage-check meeting, or a retention conversation for an existing client. Produces a review agenda, coverage gap findings, cross-sell signals and a follow-up plan. |
+| [book-of-business-audit](skills/book-of-business-audit) | Use when an agent wants to grow or de-risk a book of business, prioritize outreach for the next quarter, or understand retention, cross-sell and commission concentration. Works from the business dashboard data: clients, policies, commissions and team. |
+| [referral-program](skills/referral-program) | Use when an agent wants more qualified referrals, designs a referral program, or prepares the referral ask after a claim, review or policy delivery. Produces talking scripts, partner targets, a tracking table and a 30-day plan. |
+| [client-onboarding](skills/client-onboarding) | Use when a new client has just signed or a policy has been issued and needs delivery, document collection, portal setup and a 30-60-90 follow-up plan. Produces a welcome packet, delivery meeting agenda and follow-up schedule. |
+
 ### Underwriting
 
 | Skill | Description |

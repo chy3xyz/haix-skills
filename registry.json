@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.1",
+  "version": "1.1.0",
   "name": "haix-skills",
   "repository": "https://github.com/chy3xyz/haix-skills",
   "skills": [
@@ -30,6 +30,11 @@
       "description": "团体福利 RFP 撰写。把客户行业 / 规模 / 预算 / 现有 plan 转成 carrier 可直接评审的 Request for Proposal 全文 + 评估矩阵模板。触发词：RFP、询价、提案邀请、benefits bid、carrier quote、方案征集。"
     },
     {
+      "id": "book-of-business-audit",
+      "path": "skills/book-of-business-audit",
+      "description": "Use when an agent wants to grow or de-risk a book of business, prioritize outreach for the next quarter, or understand retention, cross-sell and commission concentration. Works from the business dashboard data: clients, policies, commissions and team."
+    },
+    {
       "id": "claims-documentation-pack",
       "path": "skills/claims-documentation-pack",
       "description": "理赔资料包准备。根据 FNOL + 保单号生成资料清单（POI、医疗单据、警方报告、照片），缺项用红色标记，并附模板链接。触发词：资料包、清单、缺项、POI、proof of identity、所需材料。"
@@ -50,9 +55,19 @@
       "description": "理赔进度跟踪。以 claim ID 拉取时间线 + 当前节点 + 下一步 + 异常预警（超时 / 缺料 / 风控命中）。触发词：进度、claim、状态、时间线、跟进、case status。"
     },
     {
+      "id": "client-annual-review",
+      "path": "skills/client-annual-review",
+      "description": "Use when preparing an annual policy review, a renewal or coverage-check meeting, or a retention conversation for an existing client. Produces a review agenda, coverage gap findings, cross-sell signals and a follow-up plan."
+    },
+    {
       "id": "client-audit-sop",
       "path": "skills/client-audit-sop",
       "description": "Use when the user asks to audit CRM data quality, check client data cleanliness, identify clients needing follow-up, run a client audit SOP, or prioritize sales outreach based on data health signals."
+    },
+    {
+      "id": "client-onboarding",
+      "path": "skills/client-onboarding",
+      "description": "Use when a new client has just signed or a policy has been issued and needs delivery, document collection, portal setup and a 30-60-90 follow-up plan. Produces a welcome packet, delivery meeting agenda and follow-up schedule."
     },
     {
       "id": "compliance-auditor",
@@ -120,6 +135,11 @@
       "description": "Use when a 华人保险代理人 expresses interest in 小红书, client acquisition, personal IP building, or social media presence. Use when starting the HumanSmart onboarding flow to collect structured Q1-Q15 IP data."
     },
     {
+      "id": "needs-analysis",
+      "path": "skills/needs-analysis",
+      "description": "Use when a client asks how much life insurance they need, when preparing a needs-based sales conversation, or when reviewing existing coverage for a gap. Calculates DIME and human-life-value ranges and turns them into a coverage recommendation."
+    },
+    {
       "id": "notebooklm-ppt",
       "path": "skills/notebooklm-ppt",
       "description": "Use when the user wants to generate a presentation using Google NotebookLM, create investor decks or client-facing slides with high-quality design, or automate NotebookLM through browser tools."
@@ -133,6 +153,11 @@
       "id": "plan-generator",
       "path": "skills/plan-generator",
       "description": "Use when the user needs a 小红书 L1 operational plan based on a completed IP analysis. Use when ip-analyzer has produced a design-input JSON and the next step is execution planning. Use when generating account positioning, content calendars, interaction SOPs, or weekly rhythms for 小红书 agents. Use when the user says 生成方案, 运营计划, 养号期安排, 选题日历, or L1 plan."
+    },
+    {
+      "id": "referral-program",
+      "path": "skills/referral-program",
+      "description": "Use when an agent wants more qualified referrals, designs a referral program, or prepares the referral ask after a claim, review or policy delivery. Produces talking scripts, partner targets, a tracking table and a 30-day plan."
     },
     {
       "id": "sales-agent-coach",
