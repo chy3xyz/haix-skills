@@ -1,9 +1,14 @@
 {
   "schemaVersion": 1,
-  "version": "1.12.0",
+  "version": "1.13.0",
   "name": "haix-skills",
   "repository": "https://github.com/chy3xyz/haix-skills",
   "skills": [
+    {
+      "id": "advanced-underwriting-negotiation",
+      "path": "skills/advanced-underwriting-negotiation",
+      "description": "Use when a carrier returns a rated, modified, postponed or declined offer and the case needs negotiation, a table shave, flat extra removal or a formal reconsideration backed by new evidence."
+    },
     {
       "id": "agency-succession-planning",
       "path": "skills/agency-succession-planning",
@@ -63,6 +68,11 @@
       "id": "carrier-appointment",
       "path": "skills/carrier-appointment",
       "description": "Use when onboarding with a new carrier, adding a state appointment, reconciling commission statements, or maintaining contracts and certifications. Produces a contracting checklist, appointment tracker and commission discrepancy workflow."
+    },
+    {
+      "id": "case-design-optimizer",
+      "path": "skills/case-design-optimizer",
+      "description": "Use when a client must choose between IUL, GUL and whole life under one premium budget, or when existing carrier illustrations must be compared on guaranteed values, funding level, and loan/lapse sensitivity before any recommendation."
     },
     {
       "id": "case-submission",
@@ -210,9 +220,19 @@
       "description": "Use when reviewing an in-force IUL illustration, checking whether premiums are adequate, comparing guaranteed vs illustrated values, or explaining why a policy may lapse. Audits charges, crediting assumptions, loans and death benefit options."
     },
     {
+      "id": "lapse-prevention-playbook",
+      "path": "skills/lapse-prevention-playbook",
+      "description": "Use when a policy shows lapse risk signals such as failed premium drafts, a high loan-to-cash-value ratio, unpaid premium inside the grace window, long client silence, advanced age or beneficiary anomalies, or when a carrier grace or lapse notice arrives, to score the risk, run a 30/60/90 intervention cadence and return a risk roster with an action plan."
+    },
+    {
       "id": "long-term-care-planning",
       "path": "skills/long-term-care-planning",
       "description": "Use when a client is worried about nursing home or home-care costs, is comparing traditional LTC, hybrid life/LTC or chronic illness riders, or needs a plan that does not rely on Medicaid. Estimates the care gap and compares funding options."
+    },
+    {
+      "id": "medicare-aep-campaign",
+      "path": "skills/medicare-aep-campaign",
+      "description": "Use when planning or running a Medicare Annual Enrollment Period (Oct 15–Dec 7) campaign, from compliant lead sourcing and SOA/TPMO call rules to a 6-week countdown, list segmentation, household comparisons, and weekly pacing metrics."
     },
     {
       "id": "medicare-planning",

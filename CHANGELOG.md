@@ -58,3 +58,7 @@
 ## v1.12.0 - 2026-12-11
 
 - Add premium-financing, center-of-influence-program, client-portal-content and policy-review-batch.
+
+## v1.13.0 - 2026-12-11
+
+- Add Medicare AEP campaign, case design optimizer, lapse prevention and underwriting negotiation.

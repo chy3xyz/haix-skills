@@ -92,6 +92,8 @@ the frontmatter to route requests.
 | [medicare-planning](skills/medicare-planning) | Use when a client is turning 65, retiring, losing employer coverage, or comparing Medicare Advantage with Medigap and Part D. Builds an enrollment timeline, cost comparison and prescription review, and flags CMS marketing rules. |
 | [iul-illustration-review](skills/iul-illustration-review) | Use when reviewing an in-force IUL illustration, checking whether premiums are adequate, comparing guaranteed vs illustrated values, or explaining why a policy may lapse. Audits charges, crediting assumptions, loans and death benefit options. |
 | [premium-financing](skills/premium-financing) | Use when an HNW client, business owner, or estate planning case needs large-face life insurance funded by a bank loan, split-dollar, or employer-owned policy, or when reviewing an existing premium-financed policy for leverage, collateral calls, lapse, and tax exposure. |
+| [medicare-aep-campaign](skills/medicare-aep-campaign) | Use when planning or running a Medicare Annual Enrollment Period (Oct 15–Dec 7) campaign, from compliant lead sourcing and SOA/TPMO call rules to a 6-week countdown, list segmentation, household comparisons, and weekly pacing metrics. |
+| [case-design-optimizer](skills/case-design-optimizer) | Use when a client must choose between IUL, GUL and whole life under one premium budget, or when existing carrier illustrations must be compared on guaranteed values, funding level, and loan/lapse sensitivity before any recommendation. |
 
 | Skill | Description |
 |-------|-------------|
@@ -100,6 +102,7 @@ the frontmatter to route requests.
 
 ### Operations
 | [policy-review-batch](skills/policy-review-batch) | Use when an agent must run annual policy reviews across an entire book at once - screening a dashboard export for expiring policies, stale beneficiaries, high loan ratios, failed drafts, single-policy and elderly households - then scoring, sequencing outreach, sampling for human review and returning a batch list with a 30-day plan. |
+| [lapse-prevention-playbook](skills/lapse-prevention-playbook) | Use when a policy shows lapse risk signals such as failed premium drafts, a high loan-to-cash-value ratio, unpaid premium inside the grace window, long client silence, advanced age or beneficiary anomalies, or when a carrier grace or lapse notice arrives, to score the risk, run a 30/60/90 intervention cadence and return a risk roster with an action plan. |
 
 | Skill | Description |
 |-------|-------------|
@@ -109,6 +112,7 @@ the frontmatter to route requests.
 ### Underwriting
 | [case-submission](skills/case-submission) | Use when a client is ready to apply and the case must be submitted to a carrier, or when an application keeps getting requirements. Assembles a carrier-ready submission package, checks required documents and produces the underwriter cover note. |
 | [impaired-risk-underwriting](skills/impaired-risk-underwriting) | Use when a client has a health condition, hazardous occupation or prior decline/rating, and needs a realistic carrier shortlist, an informal inquiry packet or a reconsideration plan. Organizes records, flags underwriting concerns and sets expectations without promising an offer. |
+| [advanced-underwriting-negotiation](skills/advanced-underwriting-negotiation) | Use when a carrier returns a rated, modified, postponed or declined offer and the case needs negotiation, a table shave, flat extra removal or a formal reconsideration backed by new evidence. |
 
 | Skill | Description |
 |-------|-------------|
