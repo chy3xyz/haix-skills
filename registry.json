@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "name": "haix-skills",
+  "repository": "https://github.com/chy3xyz/haix-skills",
+  "skills": [
+    {
+      "id": "agency-xhs-specialist",
+      "path": "skills/agency-xhs-specialist",
+      "description": "Use when planning Xiaohongshu (Little Red Book) content strategy, audience targeting, competitive analysis, or brand positioning for the Chinese-American market."
+    },
+    {
+      "id": "ai-training-annotator",
+      "path": "skills/ai-training-annotator",
+      "description": "Use when creating L2 training data annotations for AI model fine-tuning. Use when documenting why a plan decision was made, including input signals, rationale, and boundary conditions."
+    },
+    {
+      "id": "benefits-employee-comms",
+      "path": "skills/benefits-employee-comms",
+      "description": "团体福利员工沟通。福利变更 + 生效日期 → 多语言 Open Enrollment 信件 / FAQ / 一页纸摘要，**必出** PDF 一页纸。触发词：open enrollment、员工信、OE letter、福利通知、员工公告、one-pager、open enrollment packet。"
+    },
+    {
+      "id": "benefits-renewal-strategy",
+      "path": "skills/benefits-renewal-strategy",
+      "description": "团体福利续保策略。当前 plan + 续保日期 + 理赔历史 + 利用率 → 输出续保建议（保/调/换）+ 对客话术 + 与原 carrier 谈判话术。触发词：续保、renewal、carrier change、switch carrier、negotiate、loss ratio。"
+    },
+    {
+      "id": "benefits-rfp-composer",
+      "path": "skills/benefits-rfp-composer",
+      "description": "团体福利 RFP 撰写。把客户行业 / 规模 / 预算 / 现有 plan 转成 carrier 可直接评审的 Request for Proposal 全文 + 评估矩阵模板。触发词：RFP、询价、提案邀请、benefits bid、carrier quote、方案征集。"
+    },
+    {
+      "id": "claims-documentation-pack",
+      "path": "skills/claims-documentation-pack",
+      "description": "理赔资料包准备。根据 FNOL + 保单号生成资料清单（POI、医疗单据、警方报告、照片），缺项用红色标记，并附模板链接。触发词：资料包、清单、缺项、POI、proof of identity、所需材料。"
+    },
+    {
+      "id": "claims-fnol-intake",
+      "path": "skills/claims-fnol-intake",
+      "description": "理赔第一现场报案受理（FNOL）。把来电录音/笔记/口述转成结构化 FNOL 记录。触发词：报案、FNOL、第一现场、出险。"
+    },
+    {
+      "id": "claims-settlement-narrative",
+      "path": "skills/claims-settlement-narrative",
+      "description": "理赔结案文档。同一案件产出 3 个版本（结案报告/拒赔通知/客户沟通话术），语气 + 长度可调（formal|casual × short|medium|long）。触发词：结案、拒赔通知、settlement、denial、narrative、客户信、close-out。"
+    },
+    {
+      "id": "claims-status-tracker",
+      "path": "skills/claims-status-tracker",
+      "description": "理赔进度跟踪。以 claim ID 拉取时间线 + 当前节点 + 下一步 + 异常预警（超时 / 缺料 / 风控命中）。触发词：进度、claim、状态、时间线、跟进、case status。"
+    },
+    {
+      "id": "client-audit-sop",
+      "path": "skills/client-audit-sop",
+      "description": "Use when the user asks to audit CRM data quality, check client data cleanliness, identify clients needing follow-up, run a client audit SOP, or prioritize sales outreach based on data health signals."
+    },
+    {
+      "id": "compliance-auditor",
+      "path": "skills/compliance-auditor",
+      "description": "Use when reviewing legal compliance, regulatory risks, or conducting contract audits for insurance brokerage, AI products, social media marketing, or token-related activities."
+    },
+    {
+      "id": "compliance-guardrails",
+      "path": "skills/compliance-guardrails",
+      "description": "Use when reviewing any AI-generated content for 小红书 before publication. Use when checking insurance, platform, political, or legal compliance boundaries. Use when any other skill produces output that touches regulated content."
+    },
+    {
+      "id": "crm-full-sop",
+      "path": "skills/crm-full-sop",
+      "description": "Use when executing post-sale follow-up workflows, trigger monitoring, Lapse prevention, or pipeline health checks. Use when the user mentions 售后, 跟进, trigger, Lapse, 行为信号, or daily CRM operations."
+    },
+    {
+      "id": "deal-strategist",
+      "path": "skills/deal-strategist",
+      "description": "Use when evaluating sales deal health, running MEDDPICC qualification, preparing win plans, or diagnosing pipeline risks. Use when the user mentions deal strategy, competitive positioning, forecast accuracy, champion engagement, or pipeline review. Use when a deal is stuck, lost to \"no decision\", or facing known competition."
+    },
+    {
+      "id": "heysen-acord-forms",
+      "path": "skills/heysen-acord-forms",
+      "description": "Parse, validate, and generate standard ACORD forms used in US insurance broking."
+    },
+    {
+      "id": "heysen-commission-calc",
+      "path": "skills/heysen-commission-calc",
+      "description": "Calculate, compare, and project insurance commissions across carriers, lines, and scenarios."
+    },
+    {
+      "id": "heysen-policy-comparison",
+      "path": "skills/heysen-policy-comparison",
+      "description": "Compare multiple insurance policies side-by-side and generate structured difference analysis."
+    },
+    {
+      "id": "heysen-risk-assessment",
+      "path": "skills/heysen-risk-assessment",
+      "description": "Generate structured risk assessment questionnaires and exposure analyses for commercial insurance underwriting."
+    },
+    {
+      "id": "heysen-state-compliance",
+      "path": "skills/heysen-state-compliance",
+      "description": "Track state-specific insurance regulations, licensing requirements, and compliance deadlines."
+    },
+    {
+      "id": "insurance-governance-multi-role",
+      "path": "skills/insurance-governance-multi-role",
+      "description": "Use when the user asks about multi-role governance risks, role separation, conflict-of-interest mechanisms, authorization boundaries, or board governance analysis for the agency Group."
+    },
+    {
+      "id": "internal-comms",
+      "path": "skills/internal-comms",
+      "description": "Use when the user asks to write internal communications such as status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, or project updates."
+    },
+    {
+      "id": "ip-analyzer",
+      "path": "skills/ip-analyzer",
+      "description": "Use when analyzing a completed agent IP form from ip-form-elicitation. Use when generating archetype tags, story capital assessment, content pillar mapping, or insurance narrative path selection for 小红书 agent positioning."
+    },
+    {
+      "id": "ip-form-elicitation",
+      "path": "skills/ip-form-elicitation",
+      "description": "Use when a 华人保险代理人 expresses interest in 小红书, client acquisition, personal IP building, or social media presence. Use when starting the HumanSmart onboarding flow to collect structured Q1-Q15 IP data."
+    },
+    {
+      "id": "notebooklm-ppt",
+      "path": "skills/notebooklm-ppt",
+      "description": "Use when the user wants to generate a presentation using Google NotebookLM, create investor decks or client-facing slides with high-quality design, or automate NotebookLM through browser tools."
+    },
+    {
+      "id": "outbound-strategist",
+      "path": "skills/outbound-strategist",
+      "description": "Use when designing signal-driven outbound customer acquisition strategies, targeting overseas markets with evidence-based outreach and multi-tier signal prioritization."
+    },
+    {
+      "id": "plan-generator",
+      "path": "skills/plan-generator",
+      "description": "Use when the user needs a 小红书 L1 operational plan based on a completed IP analysis. Use when ip-analyzer has produced a design-input JSON and the next step is execution planning. Use when generating account positioning, content calendars, interaction SOPs, or weekly rhythms for 小红书 agents. Use when the user says 生成方案, 运营计划, 养号期安排, 选题日历, or L1 plan."
+    },
+    {
+      "id": "sales-agent-coach",
+      "path": "skills/sales-agent-coach",
+      "description": "Use when reviewing sales pipeline health, coaching sales agents, analyzing voice-CRM activities, or diagnosing deal confidence scores from pipeline data."
+    },
+    {
+      "id": "training-quiz-maker",
+      "path": "skills/training-quiz-maker",
+      "description": "Use when converting training content into an online quiz, deploying training assessments, or collecting and analyzing quiz responses for sales partner training."
+    },
+    {
+      "id": "underwriting-decision-letter",
+      "path": "skills/underwriting-decision-letter",
+      "description": "承保决定信。承保结论（接受 / 附条件 / 拒保） + 风险点 → **3 版**核保决定信（accept / modified / decline），**每版出 2 个版本**（合规版 + 客情版）。触发词：核保决定、UW decision、accept、modified、declined、quote letter、declination letter。"
+    },
+    {
+      "id": "underwriting-market-match",
+      "path": "skills/underwriting-market-match",
+      "description": "承保市场匹配。风险画像 + 客户偏好 → 调 the policy portal portal / E&S market 候选 carriers → 排序 + 对比表 + 转介理由。触发词：market match、carrier match、放置市场、admitted vs E&S、carrier ranking、market fit。"
+    },
+    {
+      "id": "underwriting-risk-questionnaire",
+      "path": "skills/underwriting-risk-questionnaire",
+      "description": "团体 / 个人险承保风险问卷。按险种 / 额度 / 职业动态产出定制问卷 + 风险评分（0-100）。触发词：risk questionnaire、问卷、风险评分、underwriting intake、submission questionnaire、UW 问卷。"
+    }
+  ]
+}
