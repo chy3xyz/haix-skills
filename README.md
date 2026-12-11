@@ -79,6 +79,13 @@ the frontmatter to route requests.
 |-------|-------------|
 | [team-recruiting](skills/team-recruiting) | Use when an agent or agency wants to recruit licensed or pre-licensed producers, design an interview scorecard, or run a 90-day onboarding plan that reduces early turnover. Produces a candidate profile, interview flow and onboarding calendar. |
 
+### Advanced planning
+
+| Skill | Description |
+|-------|-------------|
+| [estate-planning-coordination](skills/estate-planning-coordination) | Use when a client has estate tax exposure, needs an ILIT or trust-owned policy, is reviewing beneficiaries across will/trust/insurance, or when life insurance must coordinate with attorneys and CPAs. Produces an estate gap view, ownership options and a professional coordination plan. |
+| [disability-income-planning](skills/disability-income-planning) | Use when a professional or business owner needs individual disability income coverage, when group LTD leaves a gap, or when a client asks how they would pay bills if they could not work. Calculates the income gap and compares DI policy design tradeoffs. |
+
 ### Underwriting
 | [case-submission](skills/case-submission) | Use when a client is ready to apply and the case must be submitted to a carrier, or when an application keeps getting requirements. Assembles a carrier-ready submission package, checks required documents and produces the underwriter cover note. |
 

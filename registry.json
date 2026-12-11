@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.4.0",
+  "version": "1.5.0",
   "name": "haix-skills",
   "repository": "https://github.com/chy3xyz/haix-skills",
   "skills": [
@@ -108,6 +108,16 @@
       "id": "deal-strategist",
       "path": "skills/deal-strategist",
       "description": "Use when evaluating sales deal health, running MEDDPICC qualification, preparing win plans, or diagnosing pipeline risks. Use when the user mentions deal strategy, competitive positioning, forecast accuracy, champion engagement, or pipeline review. Use when a deal is stuck, lost to \"no decision\", or facing known competition."
+    },
+    {
+      "id": "disability-income-planning",
+      "path": "skills/disability-income-planning",
+      "description": "Use when a professional or business owner needs individual disability income coverage, when group LTD leaves a gap, or when a client asks how they would pay bills if they could not work. Calculates the income gap and compares DI policy design tradeoffs."
+    },
+    {
+      "id": "estate-planning-coordination",
+      "path": "skills/estate-planning-coordination",
+      "description": "Use when a client has estate tax exposure, needs an ILIT or trust-owned policy, is reviewing beneficiaries across will/trust/insurance, or when life insurance must coordinate with attorneys and CPAs. Produces an estate gap view, ownership options and a professional coordination plan."
     },
     {
       "id": "heysen-acord-forms",

@@ -26,3 +26,7 @@
 ## v1.4.0 - 2026-12-11
 
 - Add policy-loan-analysis and buy-sell-planning for HNW and business-owner clients.
+
+## v1.5.0 - 2026-12-11
+
+- Add estate-planning-coordination and disability-income-planning.
