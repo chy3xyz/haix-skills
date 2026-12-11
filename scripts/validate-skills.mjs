@@ -17,6 +17,7 @@ const banned = [
   { pattern: /ghp_[A-Za-z0-9]{30,}/, label: 'GitHub token' },
   { pattern: /-----BEGIN [A-Z ]*PRIVATE KEY-----/, label: 'private key' },
   { pattern: /heng\s?sheng|恒盛|baiyun|smartfin|hermes/i, label: 'internal brand/tool name' },
+  { pattern: /openclaw|clawhub|claude desktop|~\.claude/i, label: 'retired runtime adaptation' },
 ];
 
 const allowedEmails = /@(example\.(com|org)|email\.com|abcinsurance\.com|test\.com)$/i;

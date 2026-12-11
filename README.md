@@ -1,8 +1,9 @@
 # Heysen AIX Insurance Skills
 
-Open-source insurance-brokerage skills for AI agents. Each skill follows the
-SKILL.md format used by Claude Skills, OpenClaw and the Heysen AIX desktop
-agent, so the same folder works across agent runtimes.
+Open-source insurance-brokerage skills for AI agents. Each skill is a plain
+SKILL.md folder written for DSH (DeepSeek Harness), the kernel used by Heysen
+AIX. The same format remains portable to other agent runtimes that understand
+frontmatter plus Markdown.
 
 The catalog was extracted from the Heysen AIX desktop app, then generalized:
 client records, internal endpoints, personal paths and credentials were removed.
@@ -24,7 +25,8 @@ internal data. Those remain product integrations, not public skills.
 
 ```bash
 git clone https://github.com/chy3xyz/haix-skills.git
-cp -R haix-skills/skills/client-audit-sop ~/.claude/skills/
+# Copy into the skills directory your agent runtime reads, for example:
+cp -R haix-skills/skills/client-audit-sop <agent-skills-dir>/
 ```
 
 Keep the directory name equal to the skill `name` in `SKILL.md`; agents load

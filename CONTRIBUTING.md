@@ -26,6 +26,13 @@ agent, so clarity, safety and verifiable outputs matter more than prose.
 4. Update `registry.json` (or run `node scripts/build-registry.mjs`).
 5. Run `node scripts/validate-skills.mjs` and open a pull request.
 
+## Runtime neutrality
+
+Skills target DSH (DeepSeek Harness) and must not carry adaptations for retired
+kernels such as Hermes or OpenClaw: no Claude/OpenClaw tool names, no
+`~/.hermes` or `~/.claude` paths. Describe capabilities ("use the file tool",
+"run a command") rather than one runtime's tool identifiers.
+
 ## Required quality bar
 
 - Trigger words first: the description must say *when* to use the skill.
