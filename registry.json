@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "name": "haix-skills",
   "repository": "https://github.com/chy3xyz/haix-skills",
   "skills": [
@@ -33,6 +33,11 @@
       "id": "book-of-business-audit",
       "path": "skills/book-of-business-audit",
       "description": "Use when an agent wants to grow or de-risk a book of business, prioritize outreach for the next quarter, or understand retention, cross-sell and commission concentration. Works from the business dashboard data: clients, policies, commissions and team."
+    },
+    {
+      "id": "case-submission",
+      "path": "skills/case-submission",
+      "description": "Use when a client is ready to apply and the case must be submitted to a carrier, or when an application keeps getting requirements. Assembles a carrier-ready submission package, checks required documents and produces the underwriter cover note."
     },
     {
       "id": "claims-documentation-pack",
@@ -68,6 +73,11 @@
       "id": "client-onboarding",
       "path": "skills/client-onboarding",
       "description": "Use when a new client has just signed or a policy has been issued and needs delivery, document collection, portal setup and a 30-60-90 follow-up plan. Produces a welcome packet, delivery meeting agenda and follow-up schedule."
+    },
+    {
+      "id": "commission-forecast",
+      "path": "skills/commission-forecast",
+      "description": "Use when an agent wants to forecast the next 12 months of commission income from the current policy book, plan cash flow, or test how lapse and product mix change revenue. Builds a month-by-month forecast from policies plus carrier commission assumptions."
     },
     {
       "id": "compliance-auditor",

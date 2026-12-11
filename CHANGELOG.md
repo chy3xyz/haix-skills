@@ -14,3 +14,7 @@
 
 - Add five broker-growth skills: needs-analysis, client-annual-review, book-of-business-audit, referral-program, client-onboarding.
 - Remove retired CRM/commission integration skills from the catalog scope.
+
+## v1.2.0 - 2026-12-11
+
+- Add commission-forecast (12-month revenue planning) and case-submission (carrier-ready packet).

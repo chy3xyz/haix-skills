@@ -65,6 +65,7 @@ the frontmatter to route requests.
 | [client-onboarding](skills/client-onboarding) | Use when a new client has just signed or a policy has been issued and needs delivery, document collection, portal setup and a 30-60-90 follow-up plan. Produces a welcome packet, delivery meeting agenda and follow-up schedule. |
 
 ### Underwriting
+| [case-submission](skills/case-submission) | Use when a client is ready to apply and the case must be submitted to a carrier, or when an application keeps getting requirements. Assembles a carrier-ready submission package, checks required documents and produces the underwriter cover note. |
 
 | Skill | Description |
 |-------|-------------|
@@ -99,6 +100,7 @@ the frontmatter to route requests.
 | [heysen-state-compliance](skills/heysen-state-compliance) | Track state-specific insurance regulations, licensing requirements, and compliance deadlines. |
 
 ### Policy & commission
+| [commission-forecast](skills/commission-forecast) | Use when an agent wants to forecast the next 12 months of commission income from the current policy book, plan cash flow, or test how lapse and product mix change revenue. Builds a month-by-month forecast from policies plus carrier commission assumptions. |
 
 | Skill | Description |
 |-------|-------------|
