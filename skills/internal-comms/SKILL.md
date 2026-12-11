@@ -1,6 +1,6 @@
 ---
 name: internal-comms
-version: 1.19.0
+version: 1.19.1
 description: Use when the user asks to write internal communications such as status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, or project updates.
 ---
 

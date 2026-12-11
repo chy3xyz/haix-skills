@@ -1,6 +1,6 @@
 ---
 name: deal-strategist
-version: 1.19.0
+version: 1.19.1
 description: Use when evaluating sales deal health, running MEDDPICC qualification, preparing win plans, or diagnosing pipeline risks. Use when the user mentions deal strategy, competitive positioning, forecast accuracy, champion engagement, or pipeline review. Use when a deal is stuck, lost to "no decision", or facing known competition.
 ---
 

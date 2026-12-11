@@ -1,6 +1,6 @@
 ---
 name: elder-care-coordination
-version: 1.19.0
+version: 1.19.1
 description: Use when an aging client or family needs one coordinated care plan covering family meetings, POA/healthcare proxy readiness, care options and costs, Medicare/Medicaid basics, home safety, medication and appointment logistics, and family conflict.
 ---
 

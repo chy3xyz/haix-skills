@@ -1,6 +1,6 @@
 ---
 name: ai-training-annotator
-version: 1.19.0
+version: 1.19.1
 description: Use when creating L2 training data annotations for AI model fine-tuning. Use when documenting why a plan decision was made, including input signals, rationale, and boundary conditions.
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: training-quiz-maker
-version: 1.19.0
+version: 1.19.1
 description: Use when converting training content into an online quiz, deploying training assessments, or collecting and analyzing quiz responses for sales partner training.
 ---
 

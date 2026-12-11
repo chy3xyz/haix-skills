@@ -1,6 +1,6 @@
 ---
 name: client-onboarding
-version: 1.19.0
+version: 1.19.1
 description: Use when a new client has just signed or a policy has been issued and needs delivery, document collection, portal setup and a 30-60-90 follow-up plan. Produces a welcome packet, delivery meeting agenda and follow-up schedule.
 ---
 

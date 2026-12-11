@@ -1,6 +1,6 @@
 ---
 name: underwriting-risk-questionnaire
-version: 1.19.0
+version: 1.19.1
 description: 团体 / 个人险承保风险问卷。按险种 / 额度 / 职业动态产出定制问卷 + 风险评分（0-100）。触发词：risk questionnaire、问卷、风险评分、underwriting intake、submission questionnaire、UW 问卷。
 ---
 

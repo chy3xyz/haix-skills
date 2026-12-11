@@ -86,3 +86,7 @@
 ## v1.19.0 - 2026-12-11
 
 - Stamp each skill with a version so clients can detect updates.
+
+## v1.19.1 - 2026-12-11
+
+- Re-release to verify the tag-triggered store workflow.

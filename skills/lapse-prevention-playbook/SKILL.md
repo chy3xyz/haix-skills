@@ -1,6 +1,6 @@
 ---
 name: lapse-prevention-playbook
-version: 1.19.0
+version: 1.19.1
 description: Use when a policy shows lapse risk signals such as failed premium drafts, a high loan-to-cash-value ratio, unpaid premium inside the grace window, long client silence, advanced age or beneficiary anomalies, or when a carrier grace or lapse notice arrives, to score the risk, run a 30/60/90 intervention cadence and return a risk roster with an action plan.
 ---
 

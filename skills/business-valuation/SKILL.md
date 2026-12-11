@@ -1,6 +1,6 @@
 ---
 name: business-valuation
-version: 1.19.0
+version: 1.19.1
 description: Use when a business owner needs a valuation range for a buy-sell agreement, partner exit, estate planning or key-person analysis. Normalizes owner compensation and compares income, market and asset approaches with clear assumptions.
 ---
 

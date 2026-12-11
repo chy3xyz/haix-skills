@@ -1,6 +1,6 @@
 ---
 name: insurance-governance-multi-role
-version: 1.19.0
+version: 1.19.1
 description: Use when the user asks about multi-role governance risks, role separation, conflict-of-interest mechanisms, authorization boundaries, or board governance analysis for the agency Group.
 ---
 
