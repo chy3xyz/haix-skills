@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.15.0",
+  "version": "1.16.0",
   "name": "haix-skills",
   "repository": "https://github.com/chy3xyz/haix-skills",
   "skills": [
@@ -53,6 +53,11 @@
       "id": "book-of-business-audit",
       "path": "skills/book-of-business-audit",
       "description": "Use when an agent wants to grow or de-risk a book of business, prioritize outreach for the next quarter, or understand retention, cross-sell and commission concentration. Works from the business dashboard data: clients, policies, commissions and team."
+    },
+    {
+      "id": "business-owner-exit",
+      "path": "skills/business-owner-exit",
+      "description": "Use when a business owner is preparing to retire or sell within 12–24 months and needs a coordinated readiness, valuation-gap, buy-sell, succession, estate and tax-structure plan."
     },
     {
       "id": "business-valuation",
@@ -115,6 +120,11 @@
       "description": "Use when an agent needs new clients within 30 days, is launching a niche campaign, or wants a tracked multi-channel plan with budget, weekly actions and cost per appointment. Produces a 30-day campaign calendar and scoreboard."
     },
     {
+      "id": "client-advocacy-escalation",
+      "path": "skills/client-advocacy-escalation",
+      "description": "Use when a claim, underwriting decision or service request is stalled, denied without a cited policy provision, or repeatedly mishandled and the client needs a documented escalation from the carrier frontline through supervisor and formal complaint to a state DOI complaint, with evidence, deadlines, written notices and expectation management."
+    },
+    {
       "id": "client-annual-review",
       "path": "skills/client-annual-review",
       "description": "Use when preparing an annual policy review, a renewal or coverage-check meeting, or a retention conversation for an existing client. Produces a review agenda, coverage gap findings, cross-sell signals and a follow-up plan."
@@ -135,6 +145,11 @@
       "description": "Use when building or refreshing a client portal and monthly content operation for a US life insurance agency, including content pillars, a 3-month calendar, segmented email/WeChat/SMS templates, and open/reply/appointment metrics."
     },
     {
+      "id": "commercial-risk-audit",
+      "path": "skills/commercial-risk-audit",
+      "description": "Use when auditing a business client's insurance program across property, liability, umbrella, cyber, workers comp, group benefits, key person and buy-sell, or when mapping coverage gaps and sizing cost and priority for a commercial account."
+    },
+    {
       "id": "commission-forecast",
       "path": "skills/commission-forecast",
       "description": "Use when an agent wants to forecast the next 12 months of commission income from the current policy book, plan cash flow, or test how lapse and product mix change revenue. Builds a month-by-month forecast from policies plus carrier commission assumptions."
@@ -148,6 +163,11 @@
       "id": "compliance-guardrails",
       "path": "skills/compliance-guardrails",
       "description": "Use when reviewing any AI-generated content for 小红书 before publication. Use when checking insurance, platform, political, or legal compliance boundaries. Use when any other skill produces output that touches regulated content."
+    },
+    {
+      "id": "compliance-marketing-review",
+      "path": "skills/compliance-marketing-review",
+      "description": "Use when reviewing insurance marketing material - social posts, email, SMS, seminar decks, or landing pages - for FTC, state DOI, carrier, CMS Medicare, TCPA and CAN-SPAM compliance before publication."
     },
     {
       "id": "crm-full-sop",

@@ -76,6 +76,8 @@ the frontmatter to route requests.
 | [agency-succession-planning](skills/agency-succession-planning) | Use when an agency owner plans to retire or sell, needs a continuity plan for death or disability, or is preparing a book transfer. Produces a readiness score, buyer options, carrier/client transition steps and a 12-24 month timeline. |
 | [key-person-insurance](skills/key-person-insurance) | Use when a business depends on one or a few people and needs to quantify the economic loss, size coverage, choose an ownership structure, document 101(j) notice and consent, and coordinate with buy-sell and estate plans. |
 | [executive-benefits](skills/executive-benefits) | Use when designing or reviewing an executive compensation package that layers 409A deferred comp, 162 bonus, split-dollar, COLI/BOLI, group carve-out, golden handcuffs or key person coverage, and needs a tax, accounting and ERISA/securities comparison with an implementation checklist. |
+| [business-owner-exit](skills/business-owner-exit) | Use when a business owner is preparing to retire or sell within 12–24 months and needs a coordinated readiness, valuation-gap, buy-sell, succession, estate and tax-structure plan. |
+| [commercial-risk-audit](skills/commercial-risk-audit) | Use when auditing a business client's insurance program across property, liability, umbrella, cyber, workers comp, group benefits, key person and buy-sell, or when mapping coverage gaps and sizing cost and priority for a commercial account. |
 
 | Skill | Description |
 |-------|-------------|
@@ -109,6 +111,7 @@ the frontmatter to route requests.
 | [policy-review-batch](skills/policy-review-batch) | Use when an agent must run annual policy reviews across an entire book at once - screening a dashboard export for expiring policies, stale beneficiaries, high loan ratios, failed drafts, single-policy and elderly households - then scoring, sequencing outreach, sampling for human review and returning a batch list with a 30-day plan. |
 | [lapse-prevention-playbook](skills/lapse-prevention-playbook) | Use when a policy shows lapse risk signals such as failed premium drafts, a high loan-to-cash-value ratio, unpaid premium inside the grace window, long client silence, advanced age or beneficiary anomalies, or when a carrier grace or lapse notice arrives, to score the risk, run a 30/60/90 intervention cadence and return a risk roster with an action plan. |
 | [policy-audit-fee-based](skills/policy-audit-fee-based) | Use when a fee-only advisor, RIA, or CPA firm needs a paid, conflict-disclosed review of a client's in-force life insurance policy under a flat, hourly, or retainer engagement, covering scope, cost/benefit, guaranteed values, loans, alternatives, and a written audit report without product ranking or performance promises. |
+| [client-advocacy-escalation](skills/client-advocacy-escalation) | Use when a claim, underwriting decision or service request is stalled, denied without a cited policy provision, or repeatedly mishandled and the client needs a documented escalation from the carrier frontline through supervisor and formal complaint to a state DOI complaint, with evidence, deadlines, written notices and expectation management. |
 
 | Skill | Description |
 |-------|-------------|
@@ -144,6 +147,7 @@ the frontmatter to route requests.
 | [benefits-employee-comms](skills/benefits-employee-comms) | 团体福利员工沟通。福利变更 + 生效日期 → 多语言 Open Enrollment 信件 / FAQ / 一页纸摘要，**必出** PDF 一页纸。触发词：open enrollment、员工信、OE letter、福利通知、员工公告、one-pager、open enrollment packet。 |
 
 ### Compliance & governance
+| [compliance-marketing-review](skills/compliance-marketing-review) | Use when reviewing insurance marketing material - social posts, email, SMS, seminar decks, or landing pages - for FTC, state DOI, carrier, CMS Medicare, TCPA and CAN-SPAM compliance before publication. |
 
 | Skill | Description |
 |-------|-------------|

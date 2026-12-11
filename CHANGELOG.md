@@ -70,3 +70,7 @@
 ## v1.15.0 - 2026-12-11
 
 - Add key person, charitable planning, executive benefits and fee-based policy audit.
+
+## v1.16.0 - 2026-12-11
+
+- Add business owner exit, marketing compliance, commercial risk audit and client advocacy.
