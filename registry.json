@@ -1,9 +1,14 @@
 {
   "schemaVersion": 1,
-  "version": "1.9.0",
+  "version": "1.10.0",
   "name": "haix-skills",
   "repository": "https://github.com/chy3xyz/haix-skills",
   "skills": [
+    {
+      "id": "agency-succession-planning",
+      "path": "skills/agency-succession-planning",
+      "description": "Use when an agency owner plans to retire or sell, needs a continuity plan for death or disability, or is preparing a book transfer. Produces a readiness score, buyer options, carrier/client transition steps and a 12-24 month timeline."
+    },
     {
       "id": "agency-xhs-specialist",
       "path": "skills/agency-xhs-specialist",
@@ -248,6 +253,11 @@
       "id": "sales-agent-coach",
       "path": "skills/sales-agent-coach",
       "description": "Use when reviewing sales pipeline health, coaching sales agents, analyzing voice-CRM activities, or diagnosing deal confidence scores from pipeline data."
+    },
+    {
+      "id": "seminar-webinar-planning",
+      "path": "skills/seminar-webinar-planning",
+      "description": "Use when planning a client seminar, webinar or lunch-and-learn to generate leads or educate clients. Produces a six-week timeline, run of show, invitation copy, follow-up sequence and compliance checks."
     },
     {
       "id": "team-recruiting",

@@ -46,3 +46,7 @@
 ## v1.9.0 - 2026-12-11
 
 - Add business-valuation and iul-illustration-review.
+
+## v1.10.0 - 2026-12-11
+
+- Add agency-succession-planning and seminar-webinar-planning.

@@ -36,6 +36,7 @@ the frontmatter to route requests.
 ### Sales & marketing
 | [prospect-research](skills/prospect-research) | Use when preparing for a first meeting with a business owner, professional or high-net-worth prospect, or when an agent needs a one-page brief with pain hypotheses, discovery questions and a compliant outreach angle. |
 | [client-acquisition-campaign](skills/client-acquisition-campaign) | Use when an agent needs new clients within 30 days, is launching a niche campaign, or wants a tracked multi-channel plan with budget, weekly actions and cost per appointment. Produces a 30-day campaign calendar and scoreboard. |
+| [seminar-webinar-planning](skills/seminar-webinar-planning) | Use when planning a client seminar, webinar or lunch-and-learn to generate leads or educate clients. Produces a six-week timeline, run of show, invitation copy, follow-up sequence and compliance checks. |
 
 | Skill | Description |
 |-------|-------------|
@@ -70,6 +71,7 @@ the frontmatter to route requests.
 ### Business operations
 | [buy-sell-planning](skills/buy-sell-planning) | Use when a business has multiple owners and needs a funded buy-sell agreement, when a partner is retiring or dying, or when an existing agreement is unfunded. Compares cross-purchase, redemption and wait-and-see structures and quantifies the funding gap. |
 | [business-valuation](skills/business-valuation) | Use when a business owner needs a valuation range for a buy-sell agreement, partner exit, estate planning or key-person analysis. Normalizes owner compensation and compares income, market and asset approaches with clear assumptions. |
+| [agency-succession-planning](skills/agency-succession-planning) | Use when an agency owner plans to retire or sell, needs a continuity plan for death or disability, or is preparing a book transfer. Produces a readiness score, buyer options, carrier/client transition steps and a 12-24 month timeline. |
 
 | Skill | Description |
 |-------|-------------|
