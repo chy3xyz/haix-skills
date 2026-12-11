@@ -1,6 +1,6 @@
 ---
 name: key-person-insurance
-version: 1.23.0
+version: 1.24.0
 description: Use when a business depends on one or a few people and needs to quantify the economic loss, size coverage, choose an ownership structure, document 101(j) notice and consent, and coordinate with buy-sell and estate plans.
 ---
 

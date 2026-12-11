@@ -1,6 +1,6 @@
 ---
 name: ip-form-elicitation
-version: 1.23.0
+version: 1.24.0
 description: Use when a 华人保险代理人 expresses interest in 小红书, client acquisition, personal IP building, or social media presence. Use when starting the HumanSmart onboarding flow to collect structured Q1-Q15 IP data.
 ---
 

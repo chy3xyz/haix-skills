@@ -1,6 +1,6 @@
 ---
 name: training-quiz-maker
-version: 1.23.0
+version: 1.24.0
 description: Use when converting training content into an online quiz, deploying training assessments, or collecting and analyzing quiz responses for sales partner training.
 ---
 
@@ -250,3 +250,36 @@ function renderQuestions() {
 | `iul-coverage` | Coverage 保险产品培训 — IUL 完全指南 | 10 | live |
 | `sales-followup-method-2026` | 销售跟进方法论 | 20 | live |
 | `sales-objection-handling-2026` | 销售异议处理 | 12 | live |
+
+## 何时用
+
+- 培训后考核/认证
+- 新人 30/60/90 评估
+- 合规/产品知识测验
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 学习目标 | 知识点与掌握标准 |
+| 素材 | 课程/手册/法规 |
+| 难度 | 新人/进阶/合规 |
+| 题量 | 题数与题型 |
+
+## 输出
+
+- 题库（题干/选项/答案/解析）
+- 评分标准与通过线
+- 易错点复盘
+
+## 合规与边界
+
+- 题目基于准确、最新的官方材料。
+- 不使用客户 PII 出题。
+- 合规题需注明来源与生效日期。
+
+## 相关技能
+
+- `ai-training-annotator`：训练数据标注
+- `producer-mentoring`：新人培养
+- `plan-generator`：培训计划

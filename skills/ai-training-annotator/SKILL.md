@@ -1,6 +1,6 @@
 ---
 name: ai-training-annotator
-version: 1.23.0
+version: 1.24.0
 description: Use when creating L2 training data annotations for AI model fine-tuning. Use when documenting why a plan decision was made, including input signals, rationale, and boundary conditions.
 ---
 
@@ -307,3 +307,24 @@ examples/
 - 决策无法拆解为信号 → `intuition_flag = true` + `needs_human_review = true`
 - 同一决策反复被否决(代理人 / 运营反复改) → 标记 [决策不稳定 - 需 framework 迭代]
 - 决策与已有 L2 卡矛盾(规则不一致) → 标记 [framework 内部矛盾 - 需 Bill 审视]
+
+## 何时用
+
+- 把优秀通话转成训练样本
+- 构建 L2 决策卡/评估集
+- 新人培训材料沉淀
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 对话/案例 | 脱敏后的通话或记录 |
+| 决策点 | 客户信号与 agent 动作 |
+| 结果 | 成交/流失/待跟进 |
+| 标签 | 场景/异议/产品 |
+
+## 合规与边界
+
+- 严格脱敏（姓名/电话/保单号/健康信息）。
+- 使用录音需客户/员工同意。
+- 标注忠于原始事实，不美化/编造。

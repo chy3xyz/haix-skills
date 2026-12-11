@@ -1,6 +1,6 @@
 ---
 name: book-of-business-audit
-version: 1.23.0
+version: 1.24.0
 description: Use when an agent wants to grow or de-risk a book of business, prioritize outreach for the next quarter, or understand retention, cross-sell and commission concentration. Works from the business dashboard data: clients, policies, commissions and team.
 ---
 
@@ -99,3 +99,9 @@ description: Use when an agent wants to grow or de-risk a book of business, prio
 - `client-annual-review`：逐个客户落地
 - `needs-analysis`：缺口测算
 - `referral-program`：新客来源
+
+## 合规与边界
+
+- 只基于看板已有数据推断，不把推测当事实。
+- 客户分层与触达优先序需符合公司隐私政策。
+- 不因风险评分歧视客户；提供退出/低接触选项。

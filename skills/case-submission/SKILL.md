@@ -1,6 +1,6 @@
 ---
 name: case-submission
-version: 1.23.0
+version: 1.24.0
 description: Use when a client is ready to apply and the case must be submitted to a carrier, or when an application keeps getting requirements. Assembles a carrier-ready submission package, checks required documents and produces the underwriter cover note.
 ---
 
@@ -103,3 +103,12 @@ description: Use when a client is ready to apply and the case must be submitted 
 - `needs-analysis`：保额依据
 - `heysen-acord-forms`：ACORD 表单
 - `compliance-auditor`：替换/披露检查
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 申请人 | 健康/财务/职业 |
+| 保障 | 产品/保额/受益人 |
+| 材料 | 申请/授权/财务/州表单 |
+| carrier | 目标公司与产品 |

@@ -1,6 +1,6 @@
 ---
 name: compliance-guardrails
-version: 1.23.0
+version: 1.24.0
 description: Use when reviewing any AI-generated content for 小红书 before publication. Use when checking insurance, platform, political, or legal compliance boundaries. Use when any other skill produces output that touches regulated content.
 ---
 
@@ -158,3 +158,24 @@ Step 4: 三种结果:
 - **被引用 Skill**:几乎所有(ip-analyzer / plan-generator / 未来的 execution-companion 等)
 - **横切优先级**:在其他 Skill 产出 yield 前调用,作为最后一道审查
 - **数据回流**:所有合规检查结果记入日志,作为雷区分类数据
+
+## 何时用
+
+- 内容发布前的最后一道检查
+- 社媒/短信/邮件/海报
+- 新模板/新话术上线
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 草稿 | 文案/图片/视频脚本 |
+| 渠道 | 平台与受众 |
+| 州 | 投放州 |
+| 产品 | 是否 Medicare/年金等受管产品 |
+
+## 合规与边界
+
+- CMS/州广告/TCPA 规则优先。
+- 不替代正式合规审核。
+- 保留修改痕迹与审批记录。

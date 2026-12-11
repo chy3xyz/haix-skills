@@ -1,6 +1,6 @@
 ---
 name: client-onboarding
-version: 1.23.0
+version: 1.24.0
 description: Use when a new client has just signed or a policy has been issued and needs delivery, document collection, portal setup and a 30-60-90 follow-up plan. Produces a welcome packet, delivery meeting agenda and follow-up schedule.
 ---
 
@@ -90,3 +90,12 @@ description: Use when a new client has just signed or a policy has been issued a
 - `client-annual-review`：90 天后的下一次触点
 - `referral-program`：交付满意度最高时开口
 - `client-audit-sop`：批量检查交付质量
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 客户 | 姓名/联系方式/偏好 |
+| 保单 | 产品/保额/保费/生效日 |
+| 受益人 | primary/contingent |
+| 交付 | 扣款/portal/文档 |

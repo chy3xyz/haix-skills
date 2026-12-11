@@ -106,3 +106,7 @@
 ## v1.23.0 - 2026-12-11
 
 - Complete CRM, growth and internal-comms skill sections.
+
+## v1.24.0 - 2026-12-11
+
+- Every skill now has when/input/output/compliance/related sections.

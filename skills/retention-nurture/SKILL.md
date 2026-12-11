@@ -1,6 +1,6 @@
 ---
 name: retention-nurture
-version: 1.23.0
+version: 1.24.0
 description: Use when clients have gone quiet, when a book-of-business audit flags at-risk accounts, or when an agent needs a 90-day nurture cadence that protects renewals and opens reviews without pressure.
 ---
 
@@ -72,3 +72,12 @@ description: Use when clients have gone quiet, when a book-of-business audit fla
 - `book-of-business-audit`：生成风险名单
 - `client-annual-review`：把触点转成检视
 - `referral-program`：满意后开口
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 客户 | 分层/风险分/最近联系 |
+| 保单 | 续保日/状态 |
+| 渠道 | 电话/短信/邮件/微信 |
+| 合规 | opt-out/DNC |

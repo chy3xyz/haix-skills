@@ -1,6 +1,6 @@
 ---
 name: advanced-underwriting-negotiation
-version: 1.23.0
+version: 1.24.0
 description: Use when a carrier returns a rated, modified, postponed or declined offer and the case needs negotiation, a table shave, flat extra removal or a formal reconsideration backed by new evidence.
 ---
 

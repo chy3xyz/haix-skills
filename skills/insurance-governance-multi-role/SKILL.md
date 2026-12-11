@@ -1,6 +1,6 @@
 ---
 name: insurance-governance-multi-role
-version: 1.23.0
+version: 1.24.0
 description: Use when the user asks about multi-role governance risks, role separation, conflict-of-interest mechanisms, authorization boundaries, or board governance analysis for the agency Group.
 ---
 
@@ -166,3 +166,36 @@ Pipeline进展
 - **核心目标**：先把边界画清楚，不是消灭多角色
 - **最终状态**：逐步弱化一人多权，引入外部制约，培养第二梯队
 - **后续议程**：本框架为科学治理一部分，后续与"币的开发（HST Token）"和"上市具体方案"联动讨论
+
+## 何时用
+
+- 经纪公司治理/角色冲突评估
+- 合伙人/家族成员多重角色
+- 佣金分配与授权边界争议
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 角色 | 股东/管理/生产/合规 |
+| 授权 | 签字/付款/客户数据权限 |
+| 薪酬 | split/override/关联交易 |
+| 冲突 | 关联方/竞业/利益输送 |
+
+## 输出
+
+- 角色-权限矩阵
+- 冲突风险清单与控制建议
+- 需董事会/律师审阅的问题
+
+## 合规与边界
+
+- 不是法律/治理意见；由律师/董事会决定。
+- 涉及关联交易需披露与回避。
+- 不协助掩盖利益冲突。
+
+## 相关技能
+
+- `comp-plan-design`：薪酬与 override
+- `compliance-auditor`：合规审查
+- `team-performance-review`：角色绩效

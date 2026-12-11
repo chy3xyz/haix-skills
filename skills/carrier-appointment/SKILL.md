@@ -1,6 +1,6 @@
 ---
 name: carrier-appointment
-version: 1.23.0
+version: 1.24.0
 description: Use when onboarding with a new carrier, adding a state appointment, reconciling commission statements, or maintaining contracts and certifications. Produces a contracting checklist, appointment tracker and commission discrepancy workflow.
 ---
 
@@ -80,3 +80,12 @@ description: Use when onboarding with a new carrier, adding a state appointment,
 - `case-submission`：提交前确认 carrier 可受理
 - `commission-forecast`：佣金预测依赖正确 schedule
 - `compliance-auditor`：执照/披露检查
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 执照 | 州/NPN/CE/AML |
+| 合同 | direct/FMO/层级码 |
+| 委任 | 州与生效日 |
+| 佣金 | FY/RY/chargeback |

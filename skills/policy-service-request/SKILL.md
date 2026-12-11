@@ -1,6 +1,6 @@
 ---
 name: policy-service-request
-version: 1.23.0
+version: 1.24.0
 description: Use when a client asks to change a beneficiary, address, bank draft, premium mode, ownership or loan, or needs a reinstatement, surrender or policy copy. Triages the request, lists forms and authority checks, and tracks the carrier ticket.
 ---
 
@@ -80,3 +80,12 @@ description: Use when a client asks to change a beneficiary, address, bank draft
 - `policy-loan-analysis`：贷款/提款评估
 - `client-annual-review`：年度核对受益人/扣款
 - `claims-status-tracker`：理赔类请求
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 请求 | 受益人/地址/扣款/贷款等 |
+| 授权 | 持有人/POA/受托人 |
+| 保单 | 号码/状态 |
+| 表单 | carrier 最新版本 |

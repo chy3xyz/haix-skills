@@ -1,6 +1,6 @@
 ---
 name: client-annual-review
-version: 1.23.0
+version: 1.24.0
 description: Use when preparing an annual policy review, a renewal or coverage-check meeting, or a retention conversation for an existing client. Produces a review agenda, coverage gap findings, cross-sell signals and a follow-up plan.
 ---
 
@@ -84,3 +84,10 @@ description: Use when preparing an annual policy review, a renewal or coverage-c
 - 涉及替换保单时必须做 replacement notice，遵守州法。
 - 现金价值/收益表述用「假设/非保证」，不承诺回报。
 - 不代替 CPA/律师给出税务或法律结论。
+
+## 相关技能
+
+- `needs-analysis`：保障重算
+- `policy-loan-analysis`：贷款与 lapse
+- `retention-nurture`：低触达客户
+- `referral-program`：检视后转介绍

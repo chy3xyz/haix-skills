@@ -1,6 +1,6 @@
 ---
 name: agency-mergers-acquisitions
-version: 1.23.0
+version: 1.24.0
 description: Use when an agency screens acquisition targets, values a book of business, negotiates an LOI, or plans post-close integration for an insurance agency merger or book purchase.
 ---
 

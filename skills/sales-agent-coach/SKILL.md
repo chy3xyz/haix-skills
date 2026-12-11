@@ -1,6 +1,6 @@
 ---
 name: sales-agent-coach
-version: 1.23.0
+version: 1.24.0
 description: Use when reviewing sales pipeline health, coaching sales agents, analyzing voice-CRM activities, or diagnosing deal confidence scores from pipeline data.
 ---
 
@@ -129,3 +129,36 @@ Pipeline 健康分: {S}/100 ({bucket})
 - MCP server: `voice-crm` (数据查询)
 - 算分脚本: `pipeline_confidence_scorer.py`
 - 借鉴: Gong.io deal risk scoring, Salesforce Pipeline Inspection
+
+## 何时用
+
+- 新人陪跑/首单辅导
+- 转化率低、话术需要打磨
+- 团队周会案例复盘
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 活动数据 | 对话/约见/方案/成交 |
+| 录音/记录 | 真实通话（脱敏） |
+| 目标 | 本月/本季改进点 |
+| 产品 | 主推产品与场景 |
+
+## 输出
+
+- 诊断（漏斗哪一层流失）
+- 3 个可练动作 + 角色扮演脚本
+- 下次复盘的量化目标
+
+## 合规与边界
+
+- 不教高压/误导话术；适当性优先。
+- 录音需客户同意并脱敏。
+- 不承诺收入/晋升。
+
+## 相关技能
+
+- `team-performance-review`：绩效
+- `deal-strategist`：单子策略
+- `referral-program`：转介绍

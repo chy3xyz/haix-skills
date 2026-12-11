@@ -1,6 +1,6 @@
 ---
 name: commission-forecast
-version: 1.23.0
+version: 1.24.0
 description: Use when an agent wants to forecast the next 12 months of commission income from the current policy book, plan cash flow, or test how lapse and product mix change revenue. Builds a month-by-month forecast from policies plus carrier commission assumptions.
 ---
 

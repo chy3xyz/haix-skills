@@ -1,6 +1,6 @@
 ---
 name: team-recruiting
-version: 1.23.0
+version: 1.24.0
 description: Use when an agent or agency wants to recruit licensed or pre-licensed producers, design an interview scorecard, or run a 90-day onboarding plan that reduces early turnover. Produces a candidate profile, interview flow and onboarding calendar.
 ---
 
@@ -82,3 +82,12 @@ description: Use when an agent or agency wants to recruit licensed or pre-licens
 - `annual-business-plan`：先确认是否需要增员
 - `training-quiz-maker` / `ai-training-annotator`：培训与考核
 - `sales-agent-coach`：新人陪跑
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 画像 | 执照/经验/网络/资金缓冲 |
+| 渠道 | 转介绍/社区/校园 |
+| 面试 | 评分卡与流程 |
+| 入职 | 90 天计划与考核 |

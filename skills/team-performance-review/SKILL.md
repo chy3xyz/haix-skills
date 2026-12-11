@@ -1,6 +1,6 @@
 ---
 name: team-performance-review
-version: 1.23.0
+version: 1.24.0
 description: Use when running monthly or quarterly reviews for producers and staff, addressing underperformance, or designing a scorecard that connects activity to results. Produces a scorecard, 1:1 agenda, improvement plan and documentation trail.
 ---
 
@@ -85,3 +85,12 @@ description: Use when running monthly or quarterly reviews for producers and sta
 - `team-recruiting`：招人与 90 天入职
 - `annual-business-plan`：团队目标来源
 - `commission-forecast`：产能与收入预测
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 角色 | producer/staff |
+| 指标 | 活动/成交/续保/合规 |
+| 周期 | 月/季 |
+| 目标 | 本期目标与权重 |

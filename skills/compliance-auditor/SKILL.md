@@ -1,6 +1,6 @@
 ---
 name: compliance-auditor
-version: 1.23.0
+version: 1.24.0
 description: Use when reviewing legal compliance, regulatory risks, or conducting contract audits for insurance brokerage, AI products, social media marketing, or token-related activities.
 ---
 
@@ -190,3 +190,36 @@ description: Use when reviewing legal compliance, regulatory risks, or conductin
 - 每季度合规更新
 - 重大监管变化时即时通知
 - 年度合规认证测试
+
+## 何时用
+
+- 发布营销/招募内容前
+- 年度合规自查、投诉后复盘
+- 新州展业/新产品上线
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 内容 | 文案/海报/视频/话术 |
+| 渠道 | 社媒/短信/邮件/线下 |
+| 州 | 投放州 |
+| carrier | 涉及的产品与品牌 |
+
+## 输出
+
+- 风险分级（BLOCK/REVISE/PASS）
+- 具体修改建议与依据
+- 需律师/合规复核的事项
+
+## 合规与边界
+
+- 不是法律意见；以州 DOI 与 carrier 审核为准。
+- 保留审核记录与版本。
+- 不协助规避监管或隐藏披露。
+
+## 相关技能
+
+- `compliance-guardrails`：发布前拦截
+- `compliance-marketing-review`：营销合规
+- `heysen-state-compliance`：州规则

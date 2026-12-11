@@ -1,6 +1,6 @@
 ---
 name: referral-program
-version: 1.23.0
+version: 1.24.0
 description: Use when an agent wants more qualified referrals, designs a referral program, or prepares the referral ask after a claim, review or policy delivery. Produces talking scripts, partner targets, a tracking table and a 30-day plan.
 ---
 
@@ -85,3 +85,18 @@ description: Use when an agent wants more qualified referrals, designs a referra
 - `client-annual-review`：检视后自然开口
 - `client-onboarding`：交付时埋下转介绍
 - `sales-agent-coach`：话术演练
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 来源 | 客户/CPA/律师/房产 |
+| 触发 | 理赔/交付/检视后 |
+| 目标 | 本月请求数与转化 |
+| 合规 | 州推荐费规则 |
+
+## 合规与边界
+
+- 多数州禁止向未持牌方支付佣金/推荐费。
+- 推荐奖励需符合州法与公司政策。
+- 不索取客户病历/PII；被介绍人需同意联系。

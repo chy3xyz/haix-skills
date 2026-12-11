@@ -1,6 +1,6 @@
 ---
 name: outbound-strategist
-version: 1.23.0
+version: 1.24.0
 description: Use when designing signal-driven outbound customer acquisition strategies, targeting overseas markets with evidence-based outreach and multi-tier signal prioritization.
 ---
 
@@ -189,3 +189,36 @@ Good: "Open to hearing how a local dentist in LA handled this?"
 
 ### 参考来源
 - 超越视界PDF: `1ASrbIOTUsH3wBDpdT-pNN10_CFPBjScy`（Google Drive）
+
+## 何时用
+
+- 需要冷启动/批量触达新客
+- 活动后跟进、名单激活
+- 建立可重复的外呼/邮件节奏
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| ICP | 行业/规模/地区/角色 |
+| Offer | 免费检视/测算/资料 |
+| 渠道 | 电话/邮件/短信/社媒 |
+| 合规 | DNC/TCPA/州规则 |
+
+## 输出
+
+- 多触点序列（首触/跟进/退出）
+- 话术与邮件模板
+- 指标：接通/回复/约见/成本
+
+## 合规与边界
+
+- 遵守 TCPA/DNC、CAN-SPAM、州电话营销法。
+- 不冒充政府/carrier；不误导。
+- 客户 opt-out 立即生效并记录。
+
+## 相关技能
+
+- `prospect-research`：会前调研
+- `client-acquisition-campaign`：30 天战役
+- `referral-program`：低成本渠道

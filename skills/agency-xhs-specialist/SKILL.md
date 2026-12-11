@@ -1,6 +1,6 @@
 ---
 name: agency-xhs-specialist
-version: 1.23.0
+version: 1.24.0
 description: Use when planning Xiaohongshu (Little Red Book) content strategy, audience targeting, competitive analysis, or brand positioning for the Chinese-American market.
 ---
 
@@ -128,3 +128,36 @@ python3 scripts/cover.py "IUL保险内幕" "华人圈都在聊" -o ~/covers/cove
 - 品牌调性指南：./references/brand-guidelines.md
 - 内容规则库：./references/content_rules.md
 - 口语脚本模板：./references/koubo.md
+
+## 何时用
+
+- 小红书账号起号/改版
+- 内容选题与发布节奏
+- 保险科普/招募内容策划
+
+## 输入
+
+| 字段 | 说明 |
+|---|---|
+| 定位 | 人设/受众/差异化 |
+| 目标 | 涨粉/咨询/招募 |
+| 资源 | 出镜/素材/预算 |
+| 合规 | 平台与州广告规则 |
+
+## 输出
+
+- 内容支柱与 30 天选题
+- 笔记结构/标题/封面要点
+- 复盘指标（曝光/互动/私信）
+
+## 合规与边界
+
+- 遵守小红书社区规范与广告法。
+- 保险内容不承诺收益/承保；标注必要披露。
+- 不搬运；引用需授权。
+
+## 相关技能
+
+- `client-portal-content`：月度内容
+- `notebooklm-ppt`：课件/图文
+- `compliance-guardrails`：发布前检查
