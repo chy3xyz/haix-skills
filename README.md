@@ -34,6 +34,7 @@ the frontmatter to route requests.
 
 ## Catalog
 ### Sales & marketing
+| [prospect-research](skills/prospect-research) | Use when preparing for a first meeting with a business owner, professional or high-net-worth prospect, or when an agent needs a one-page brief with pain hypotheses, discovery questions and a compliant outreach angle. |
 
 | Skill | Description |
 |-------|-------------|
@@ -55,6 +56,7 @@ the frontmatter to route requests.
 | [plan-generator](skills/plan-generator) | Use when the user needs a 小红书 L1 operational plan based on a completed IP analysis. Use when ip-analyzer has produced a design-input JSON and the next step is execution planning. Use when generating account positioning, content calendars, interaction SOPs, or weekly rhythms for 小红书 agents. Use when the user says 生成方案, 运营计划, 养号期安排, 选题日历, or L1 plan. |
 
 ### Client growth & retention
+| [retention-nurture](skills/retention-nurture) | Use when clients have gone quiet, when a book-of-business audit flags at-risk accounts, or when an agent needs a 90-day nurture cadence that protects renewals and opens reviews without pressure. |
 
 | Skill | Description |
 |-------|-------------|
@@ -63,6 +65,18 @@ the frontmatter to route requests.
 | [book-of-business-audit](skills/book-of-business-audit) | Use when an agent wants to grow or de-risk a book of business, prioritize outreach for the next quarter, or understand retention, cross-sell and commission concentration. Works from the business dashboard data: clients, policies, commissions and team. |
 | [referral-program](skills/referral-program) | Use when an agent wants more qualified referrals, designs a referral program, or prepares the referral ask after a claim, review or policy delivery. Produces talking scripts, partner targets, a tracking table and a 30-day plan. |
 | [client-onboarding](skills/client-onboarding) | Use when a new client has just signed or a policy has been issued and needs delivery, document collection, portal setup and a 30-60-90 follow-up plan. Produces a welcome packet, delivery meeting agenda and follow-up schedule. |
+
+### Business operations
+
+| Skill | Description |
+|-------|-------------|
+| [annual-business-plan](skills/annual-business-plan) | Use when an agent sets yearly revenue or production goals, needs to translate a commission target into weekly activity, or wants a quarterly plan with a scoreboard and review cadence. Connects commission-forecast output to daily prospecting and service work. |
+
+### Team & training
+
+| Skill | Description |
+|-------|-------------|
+| [team-recruiting](skills/team-recruiting) | Use when an agent or agency wants to recruit licensed or pre-licensed producers, design an interview scorecard, or run a 90-day onboarding plan that reduces early turnover. Produces a candidate profile, interview flow and onboarding calendar. |
 
 ### Underwriting
 | [case-submission](skills/case-submission) | Use when a client is ready to apply and the case must be submitted to a carrier, or when an application keeps getting requirements. Assembles a carrier-ready submission package, checks required documents and produces the underwriter cover note. |

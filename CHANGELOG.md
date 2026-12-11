@@ -18,3 +18,7 @@
 ## v1.2.0 - 2026-12-11
 
 - Add commission-forecast (12-month revenue planning) and case-submission (carrier-ready packet).
+
+## v1.3.0 - 2026-12-11
+
+- Add retention-nurture, prospect-research, annual-business-plan and team-recruiting.
