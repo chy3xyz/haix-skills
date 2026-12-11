@@ -1,6 +1,6 @@
 ---
 name: carrier-appointment
-version: 1.19.1
+version: 1.20.0
 description: Use when onboarding with a new carrier, adding a state appointment, reconciling commission statements, or maintaining contracts and certifications. Produces a contracting checklist, appointment tracker and commission discrepancy workflow.
 ---
 
@@ -70,8 +70,7 @@ description: Use when onboarding with a new carrier, adding a state appointment,
 - 委任州清单与展业州一致性检查。
 - 佣金表年度复核；carrier 降佣/改规则及时通知客户经理。
 
-## 合规
-
+## 合规与边界
 - 未持牌/未委任不得展业或收佣金；跨州展业需该州执照+委任。
 - 不伪造 contracting 材料；背景调查如实。
 - 佣金 split/transfer 遵守合同与 upline 协议，避免双代理。

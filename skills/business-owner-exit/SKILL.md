@@ -1,6 +1,6 @@
 ---
 name: business-owner-exit
-version: 1.19.1
+version: 1.20.0
 description: Use when a business owner is preparing to retire or sell within 12–24 months and needs a coordinated readiness, valuation-gap, buy-sell, succession, estate and tax-structure plan.
 ---
 
@@ -15,7 +15,7 @@ description: Use when a business owner is preparing to retire or sell within 12�
 - 家族企业面临二代接班、员工持股或管理层收购（MBO）
 - 需要把企业价值转化为退休收入与 legacy，而非只做单张保单
 
-## 输入（表格）
+## 输入
 | 字段 | 必填 | 说明与口径 |
 |---|---|---|
 | 企业实体与股权 | 是 | LLC / S corp / C corp / partnership；股东、持股、vesting、投票权 |
@@ -99,7 +99,7 @@ SDE = 净利润 + 所有者薪酬 + 一次性费用 + D&A − 维护性 capex
 - [ ] carrier 书面要求已取得；员工留任、竞业、E&O tail、租约/供应商合同已列入交接
 - [ ] earn-out 只按保守情景进入个人退休测算
 
-## 输出（JSON）
+## 输出
 ```json
 {
   "asOf": "2026-12-11",

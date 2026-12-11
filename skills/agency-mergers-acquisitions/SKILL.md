@@ -1,6 +1,6 @@
 ---
 name: agency-mergers-acquisitions
-version: 1.19.1
+version: 1.20.0
 description: Use when an agency screens acquisition targets, values a book of business, negotiates an LOI, or plans post-close integration for an insurance agency merger or book purchase.
 ---
 
@@ -14,8 +14,7 @@ description: Use when an agency screens acquisition targets, values a book of bu
 - 收到 aggregator / PE / 独立买方意向，需要筛选、估值与谈判
 - 两个 agency 合并，或已签 LOI，需要尽调、融资与 100 天整合计划
 
-## 输入（表格）
-
+## 输入
 | 字段 | 必填 | 说明与口径 |
 |---|---|---|
 | Book 数据 | 是 | 按 LOB / carrier / 客户分层的续期与首年佣金、保单数、保费 |
@@ -108,8 +107,7 @@ EV = Adjusted EBITDA × 倍数（< $1M EBITDA 4–7x；$1–3M 6–9x；> $3M 7�
 - [ ] carrier 书面同意与委任转移在 closing 前取得或列为前提条件
 - [ ] 客户/员工沟通稿经合规审阅；holdback 释放条件与对账口径写进协议
 
-## 输出（JSON）
-
+## 输出
 ```json
 {
   "asOf": "2026-12-11",

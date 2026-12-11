@@ -1,6 +1,6 @@
 ---
 name: annuity-surrender-review
-version: 1.19.1
+version: 1.20.0
 description: Use when a client may surrender, replace, or 1035-exchange an existing annuity and the review must compare surrender charges, MVA, rider value, replacement costs, tax impact, and break-even before a suitability decision.
 ---
 
@@ -18,8 +18,7 @@ description: Use when a client may surrender, replace, or 1035-exchange an exist
 - 80 岁以上客户被推荐新单，或新单退保期明显长于客户剩余时间跨度
 - 即使只做 free withdrawal，也要核它对 account value 与 rider benefit base 的影响
 
-## 输入（表格）
-
+## 输入
 | 字段 | 说明 | 示例 / 来源 |
 |---|---|---|
 | productType | VA / FIA / RILA / MYGA | 合同首页 |
@@ -84,8 +83,7 @@ monthsToRecover  = replacementCost / 每月净改善额度
 - [ ] replacement notice / disclosure 已签并留档
 - [ ] 客户书面确认知悉放弃的保证、流动性与费用
 
-## 输出（JSON 代码块，必须合法）
-
+## 输出
 数字为示例，实际以合同、in-force illustration 与 carrier 数据替换；标签只用 carrier A/B、client 1 这类脱敏写法。
 
 ```json

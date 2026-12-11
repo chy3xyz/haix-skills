@@ -1,6 +1,6 @@
 ---
 name: retention-nurture
-version: 1.19.1
+version: 1.20.0
 description: Use when clients have gone quiet, when a book-of-business audit flags at-risk accounts, or when an agent needs a 90-day nurture cadence that protects renewals and opens reviews without pressure.
 ---
 
@@ -62,8 +62,7 @@ description: Use when clients have gone quiet, when a book-of-business audit fla
 }
 ```
 
-## 合规
-
+## 合规与边界
 - 遵守 TCPA/DNC 与州电话营销规则；短信需有 opt-in/opt-out。
 - 不冒充 carrier/政府；不制造「不买就亏」的紧迫感。
 - 医疗/理赔信息只在必要范围沟通，注意隐私。

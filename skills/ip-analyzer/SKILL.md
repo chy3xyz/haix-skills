@@ -1,6 +1,6 @@
 ---
 name: ip-analyzer
-version: 1.19.1
+version: 1.20.0
 description: Use when analyzing a completed agent IP form from ip-form-elicitation. Use when generating archetype tags, story capital assessment, content pillar mapping, or insurance narrative path selection for 小红书 agent positioning.
 ---
 
@@ -173,8 +173,7 @@ examples/
 }
 ```
 
-## 与其他 Skill 的协作
-
+## 相关技能
 - **上游**:`ip-form-elicitation` 提供完整 IP 表 JSON
 - **下游**:把"设计输入档案 JSON"交给 `plan-generator`
 - **横切**:

@@ -1,6 +1,6 @@
 ---
 name: ip-form-elicitation
-version: 1.19.1
+version: 1.20.0
 description: Use when a 华人保险代理人 expresses interest in 小红书, client acquisition, personal IP building, or social media presence. Use when starting the HumanSmart onboarding flow to collect structured Q1-Q15 IP data.
 ---
 
@@ -71,8 +71,7 @@ Step 6: 回放确认
 - 在交给下游 Skill 时,可选脱敏(替换成 `代理人A0X`)
 - 内部完整版保留 PII 用于运营对接,Skill 流转的版本脱敏
 
-## 输出格式
-
+## 输出
 收集完成后,产出一份结构化 JSON,交给 ip-analyzer:
 
 ```json
@@ -119,8 +118,7 @@ Step 6: 回放确认
 }
 ```
 
-## 与其他 Skill 的协作
-
+## 相关技能
 - **上游**:无(本 Skill 是入口)
 - **下游**:把结构化 JSON 交给 `ip-analyzer`
 - **横切**:任何用户输入中如出现政治敏感/IUL 误导话术等内容,

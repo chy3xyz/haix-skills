@@ -1,6 +1,6 @@
 ---
 name: prospect-research
-version: 1.19.1
+version: 1.20.0
 description: Use when preparing for a first meeting with a business owner, professional or high-net-worth prospect, or when an agent needs a one-page brief with pain hypotheses, discovery questions and a compliant outreach angle.
 ---
 
@@ -69,4 +69,4 @@ description: Use when preparing for a first meeting with a business owner, profe
 
 - `deal-strategist`：把调研转成会谈策略
 - `outbound-strategist`：批量获客
-- `needs-analysis` / `holistic-client-plan`：会中与会后深化
+- `needs-analysis` / `client-annual-review`：会中与会后深化

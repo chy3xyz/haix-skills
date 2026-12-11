@@ -1,6 +1,6 @@
 ---
 name: charitable-planning
-version: 1.19.1
+version: 1.20.0
 description: Use when a client wants to give to charity while cutting income or estate tax, when concentrated low-basis assets or a business interest need a tax-efficient exit, or when a DAF, CLAT, CRT, private foundation or charitable life insurance design must coordinate with the estate and buy-sell plan.
 ---
 
@@ -147,4 +147,4 @@ remainder PV 按 20 年、5% payout、5% §7520 计算（factor ≈ 0.37689）�
 - `estate-planning-coordination` / `estate-tax-liquidity`：持有人、受益人、信托结构与遗产税流动性
 - `buy-sell-planning`：企业股权退出与 funding
 - `business-valuation`：私营股权估值与折价
-- `holistic-client-plan`：把慈善并进整体财务规划
+- `client-annual-review`：把慈善并进整体财务规划

@@ -1,6 +1,6 @@
 ---
 name: license-compliance-calendar
-version: 1.19.1
+version: 1.20.0
 description: Use when building or maintaining a state-by-state license and compliance calendar for producers and agency entities, covering license renewals, CE credits, E&O, appointments, AML training, carrier product certifications, entity filings, 90/60/30/7-day reminders, owners, and audit evidence.
 ---
 
@@ -17,8 +17,7 @@ description: Use when building or maintaining a state-by-state license and compl
 - E&O 续保，LTC、annuity、Medicare 等产品认证到期前
 - 想把散落在邮件和表格里的日期收敛成一份可交接的日历
 
-## 输入（表格）
-
+## 输入
 | 字段 | 必填 | 说明与口径 |
 |---|---|---|
 | 持牌人清单 | 是 | 内部脱敏 ID、角色、resident state、展业州；执照号只存末 4 位 |
@@ -94,8 +93,7 @@ planHours = ceil(CE缺口 / max(1, 剩余月数))
 - [ ] 留痕只追加，含确认号/截图/回执，留存年限符合州与 carrier 要求
 - [ ] 输出 JSON 通过校验：日期为 ISO、必填字段齐全、无 PII
 
-## 输出（JSON）
-
+## 输出
 ```json
 {
   "asOf": "2026-12-11",

@@ -1,6 +1,6 @@
 ---
 name: heysen-commission-calc
-version: 1.19.1
+version: 1.20.0
 description: Calculate, compare, and project insurance commissions across carriers, lines, and scenarios.
 ---
 
@@ -57,8 +57,7 @@ Given same premium across 3 carriers with different rates:
 | B | 12% | 12% | $12,000 | $41,000 |
 ```
 
-## Output Format
-
+## 输出
 ```markdown
 # Commission Analysis
 

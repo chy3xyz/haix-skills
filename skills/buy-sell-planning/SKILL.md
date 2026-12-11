@@ -1,6 +1,6 @@
 ---
 name: buy-sell-planning
-version: 1.19.1
+version: 1.20.0
 description: Use when a business has multiple owners and needs a funded buy-sell agreement, when a partner is retiring or dying, or when an existing agreement is unfunded. Compares cross-purchase, redemption and wait-and-see structures and quantifies the funding gap.
 ---
 
@@ -72,8 +72,7 @@ description: Use when a business has multiple owners and needs a funded buy-sell
 }
 ```
 
-## 合规
-
+## 合规与边界
 - 不是法律/税务建议；协议必须由律师起草，税务由 CPA 确认。
 - 101(j) 通知/同意、国家与州保险法规、证券法（如涉及）需专业复核。
 - 不承诺估值或承保结果；避免用保险规避债务/欺诈。

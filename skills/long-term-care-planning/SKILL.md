@@ -1,6 +1,6 @@
 ---
 name: long-term-care-planning
-version: 1.19.1
+version: 1.20.0
 description: Use when a client is worried about nursing home or home-care costs, is comparing traditional LTC, hybrid life/LTC or chronic illness riders, or needs a plan that does not rely on Medicaid. Estimates the care gap and compares funding options.
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: deal-strategist
-version: 1.19.1
+version: 1.20.0
 description: Use when evaluating sales deal health, running MEDDPICC qualification, preparing win plans, or diagnosing pipeline risks. Use when the user mentions deal strategy, competitive positioning, forecast accuracy, champion engagement, or pipeline review. Use when a deal is stuck, lost to "no decision", or facing known competition.
 ---
 
@@ -12,8 +12,7 @@ description: Use when evaluating sales deal health, running MEDDPICC qualificati
 
 核心信念：如果资格确认缺口没有尽早识别，这场输单已经锁定了——只是你还没发现。
 
-## When to Use
-
+## 何时用
 - Pipeline review 时发现 deal 停滞超过平均周期 2 倍
 - 需要 MEDDPICC 评分来量化 deal 健康度
 - 面临明确竞品，需要竞争定位策略
@@ -182,8 +181,7 @@ Losing Zone（输区）：竞品确实更强
 - Pipeline 清洁度：超过 2 倍平均周期的 deal < 10%
 - 竞争赢单率：60%+（应用了竞争定位的 deal）
 
-## 与其他 Skill 的协作
-
+## 相关技能
 - **REQUIRED BACKGROUND:** Use `crm-full-sop` for post-sale follow-up workflows
 - **RECOMMENDED:** Use `sales-agent-coach` for pipeline review coaching sessions
 - ** Adjacent:** Use `the CRM` for client data enrichment before deal scoring

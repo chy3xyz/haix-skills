@@ -1,6 +1,6 @@
 ---
 name: client-acquisition-campaign
-version: 1.19.1
+version: 1.20.0
 description: Use when an agent needs new clients within 30 days, is launching a niche campaign, or wants a tracked multi-channel plan with budget, weekly actions and cost per appointment. Produces a 30-day campaign calendar and scoreboard.
 ---
 
@@ -79,8 +79,7 @@ description: Use when an agent needs new clients within 30 days, is launching a 
 - 哪个环节流失最多（回复→约见→到场）？
 - 单次约见成本是否低于预期佣金的一定比例（如 10%）？
 
-## 合规
-
+## 合规与边界
 - 电话/短信遵守 TCPA 与 DNC；邮件遵守 CAN-SPAM（退订、真实地址）。
 - 保险广告需符合州法与 carrier 审核；不承诺收益/承保。
 - 活动收集个人信息需告知用途与隐私政策。

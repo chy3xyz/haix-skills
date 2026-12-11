@@ -1,6 +1,6 @@
 ---
 name: seminar-webinar-planning
-version: 1.19.1
+version: 1.20.0
 description: Use when planning a client seminar, webinar or lunch-and-learn to generate leads or educate clients. Produces a six-week timeline, run of show, invitation copy, follow-up sequence and compliance checks.
 ---
 
@@ -83,8 +83,7 @@ description: Use when planning a client seminar, webinar or lunch-and-learn to g
 - 每次约见成本 = 总成本 ÷ 约见数
 - 活动后 30 天成交数
 
-## 合规
-
+## 合规与边界
 - Medicare 相关活动遵守 CMS 营销规则（不得提供不合规餐食/礼品、需 TPMO 声明）。
 - 邀请短信/电话遵守 TCPA；邮件可退订。
 - 材料不得承诺收益/承保；案例脱敏。

@@ -1,6 +1,6 @@
 ---
 name: case-design-optimizer
-version: 1.19.1
+version: 1.20.0
 description: Use when a client must choose between IUL, GUL and whole life under one premium budget, or when existing carrier illustrations must be compared on guaranteed values, funding level, and loan/lapse sensitivity before any recommendation.
 ---
 
@@ -17,8 +17,7 @@ description: Use when a client must choose between IUL, GUL and whole life under
 - 企业主 key person、buy-sell 案，保证性优先于现金价值
 - 客户问「哪个产品最好」「能不能保证不亏」——先把问题转成目标排序和硬约束
 
-## 输入（表格）
-
+## 输入
 | 字段 | 说明 | 必填 |
 |---|---|---|
 | 目标排序 | 身故保障 / 现金价值 / 保证性 / 保费预算 四项按客户优先级排序 | 是 |
@@ -83,8 +82,7 @@ description: Use when a client must choose between IUL, GUL and whole life under
 | 9 | 替换、MEC、1035、披露是否处理 | 未处理 → 合规复核后再提交 |
 | 10 | 输出是否出现「保证收益/保证不亏」措辞 | 出现 → 删除并改为非保证表述 |
 
-## 输出（JSON 代码块）
-
+## 输出
 ```json
 {
   "case": {"age": 45, "sex": "male", "state": "TX", "healthClass": "preferred plus (assumed)", "annualBudget": 25000, "payYears": 10, "totalBudget": 250000, "horizonAge": 90},

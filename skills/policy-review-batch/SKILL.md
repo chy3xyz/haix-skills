@@ -1,6 +1,6 @@
 ---
 name: policy-review-batch
-version: 1.19.1
+version: 1.20.0
 description: Use when an agent must run annual policy reviews across an entire book at once - screening a dashboard export for expiring policies, stale beneficiaries, high loan ratios, failed drafts, single-policy and elderly households - then scoring, sequencing outreach, sampling for human review and returning a batch list with a 30-day plan.
 ---
 
@@ -15,8 +15,7 @@ description: Use when an agent must run annual policy reviews across an entire b
 - 续期季前 60–90 天，提前处理到期、扣款失败与受益人缺口
 - 要把外呼名单分给多人，需要统一口径、统一排序、统一话术边界
 
-## 输入（表格）
-
+## 输入
 | 数据 | 必需 | 来源 | 缺失时的处理 |
 |---|---|---|---|
 | 客户清单（匿名 ID、年龄、州、首选项语言） | 是 | 业务看板导出 | 停止，先补客户主档 |
@@ -76,8 +75,7 @@ description: Use when an agent must run annual policy reviews across an entire b
 - [ ] 受益人/贷款等推断项均标注「待客户确认」
 - [ ] 输出中无收益预测、无承保结论、无替代法律或税务意见
 
-## 输出（JSON 代码块）
-
+## 输出
 ```json
 {
   "batchId": "PRB-2026-Q4-01",

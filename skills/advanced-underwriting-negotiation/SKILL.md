@@ -1,6 +1,6 @@
 ---
 name: advanced-underwriting-negotiation
-version: 1.19.1
+version: 1.20.0
 description: Use when a carrier returns a rated, modified, postponed or declined offer and the case needs negotiation, a table shave, flat extra removal or a formal reconsideration backed by new evidence.
 ---
 
@@ -15,8 +15,7 @@ description: Use when a carrier returns a rated, modified, postponed or declined
 - 要在 informal inquiry 与 formal application 之间做选择
 - 一家 carrier 结果不理想，需判断复议还是转投，或大额案件要多 carrier 并行
 
-## 输入（表格）
-
+## 输入
 | 字段 | 必填 | 说明 |
 |---|---|---|
 | `result.type` | ✅ | standard / table / flat_extra / exclusion / postpone / decline / modified |
@@ -97,8 +96,7 @@ Flat extra 年成本 = `ratePerThousand × faceAmount / 1000`，总成本 = 年�
 - [ ] 至少 1 家备份 carrier 已列入计划
 - [ ] attempt 日志与通信已归档，输出无 PII / 保单号 / 密钥
 
-## 输出（JSON 代码块）
-
+## 输出
 ```json
 {
   "negotiationId": "uw-neg-2026-0001",

@@ -1,6 +1,6 @@
 ---
 name: ai-training-annotator
-version: 1.19.1
+version: 1.20.0
 description: Use when creating L2 training data annotations for AI model fine-tuning. Use when documenting why a plan decision was made, including input signals, rationale, and boundary conditions.
 ---
 
@@ -63,8 +63,7 @@ v0.1.1 把这个事实转成显式策略:**简表必产,完整卡按需**。
 
 ---
 
-## 输出结构
-
+## 输出
 每个 L2 决策卡 9 个字段:
 
 ```json
@@ -297,8 +296,7 @@ examples/
 └── wang-jie-l2-cards.md         王姐完整 L2 卡集合(22+ 张)
 ```
 
-## 与其他 Skill 的协作
-
+## 相关技能
 - **简表触发**:`plan-generator` 在生成 W1 / W2 方案时,把当前涉及的决策点平铺到 `persona.md` 末尾简表段(默认必产)
 - **完整卡触发**:Bill / 内部 AI 工程师按"何时升级简表到完整卡"判定手动触发(按需产)
 - **不直接面向代理人**:L2 是内部用,代理人看到的只有 L1

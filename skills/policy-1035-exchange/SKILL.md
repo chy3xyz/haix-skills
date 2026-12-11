@@ -1,6 +1,6 @@
 ---
 name: policy-1035-exchange
-version: 1.19.1
+version: 1.20.0
 description: Use when a client considers replacing an in-force life or annuity policy through a 1035 exchange, or asks whether to keep, surrender, or replace an old policy, requiring old-policy audit, new-policy comparison, replacement disclosure, and tax and suitability checks.
 ---
 
@@ -22,8 +22,7 @@ description: Use when a client considers replacing an in-force life or annuity p
 - 客户健康状况变化，新单可能 decline 或 rated；先核保再谈替换
 - 旧单有不可替代的 rider、guaranteed insurability、接近缴清或已质押给 lender；动机是佣金/「新单演示更好」属 churning
 
-## 输入（表格）
-
+## 输入
 | 字段 | 说明 | 必填 |
 |---|---|---|
 | 旧单 in-force illustration | 含 guaranteed 与 current 两列；注明 illustration date | 是 |
@@ -115,8 +114,7 @@ BreakEvenYear = 首个满足 NetCSV_new(t) ≥ NetCSV_old(t) 且此后持续成�
 | 10 | Notice Regarding Replacement 与州披露是否完成 | 未签 → 不得递交新单；缺失 → 合规复核 |
 | 11 | 是否出现「升级/保证收益/一定划算」措辞、税务/法律是否转 CPA/律师 | 出现 → 删除改为非保证表述；自行下结论 → 停止 |
 
-## 输出（JSON 代码块，必须合法）
-
+## 输出
 ```json
 {
   "case": {"clientLabel": "client 1", "state": "TX", "insuredAge": 58, "healthClass": "standard plus (assumed)", "objective": "lower long-term cost and preserve death benefit", "horizonYears": 20}, "oldPolicy": {"carrierLabel": "carrier A", "product": "WL", "face": 500000, "annualPremium": 6000, "csv": 120000, "loanBalance": 40000, "loanRate": 0.05, "loanRateType": "fixed", "surrenderCharge": 0, "basis": 90000, "mec": false, "guaranteedLapseAge": null, "illustrationDate": "2026-11"},

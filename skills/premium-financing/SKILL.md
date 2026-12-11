@@ -1,6 +1,6 @@
 ---
 name: premium-financing
-version: 1.19.1
+version: 1.20.0
 description: Use when an HNW client, business owner, or estate planning case needs large-face life insurance funded by a bank loan, split-dollar, or employer-owned policy, or when reviewing an existing premium-financed policy for leverage, collateral calls, lapse, and tax exposure.
 ---
 
@@ -17,8 +17,7 @@ description: Use when an HNW client, business owner, or estate planning case nee
 - 年度检视发现抵押覆盖率下降、利息资本化过快，或收到 carrier 的 lapse/grace 通知
 - 客户问「保费融资划不划算」「会不会被 margin call」「退保要交多少税」
 
-## 输入（表格）
-
+## 输入
 | 字段 | 用途 | 必填 |
 |---|---|---|
 | 客户画像：年龄、健康、税务身份、净资产、近 2–3 年收入与税表 | 适配性与财务核保 | 是 |
@@ -76,8 +75,7 @@ description: Use when an HNW client, business owner, or estate planning case nee
 | 9 | 退出 | 无退保/再融资/lapse 预案 → 不签 |
 | 10 | 披露与替换 | 未披露佣金、lender 关系、州披露，或未做 replacement notice → 合规复核 |
 
-## 输出（JSON 代码块）
-
+## 输出
 ```json
 {
   "case": {"clientType": "HNW business owner", "age": 62, "netWorth": 18000000, "liquidAssets": 5000000, "goal": "estate liquidity via ILIT"},

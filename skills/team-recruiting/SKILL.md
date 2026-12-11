@@ -1,6 +1,6 @@
 ---
 name: team-recruiting
-version: 1.19.1
+version: 1.20.0
 description: Use when an agent or agency wants to recruit licensed or pre-licensed producers, design an interview scorecard, or run a 90-day onboarding plan that reduces early turnover. Produces a candidate profile, interview flow and onboarding calendar.
 ---
 
@@ -72,8 +72,7 @@ description: Use when an agent or agency wants to recruit licensed or pre-licens
 }
 ```
 
-## 合规
-
+## 合规与边界
 - 招募广告不得承诺收入；遵守州招聘与反歧视法。
 - 背景调查需候选人授权（FCRA）。
 - 新人展业前必须完成执照与 E&O。

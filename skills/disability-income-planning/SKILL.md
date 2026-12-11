@@ -1,6 +1,6 @@
 ---
 name: disability-income-planning
-version: 1.19.1
+version: 1.20.0
 description: Use when a professional or business owner needs individual disability income coverage, when group LTD leaves a gap, or when a client asks how they would pay bills if they could not work. Calculates the income gap and compares DI policy design tradeoffs.
 ---
 

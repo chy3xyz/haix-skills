@@ -1,6 +1,6 @@
 ---
 name: commercial-risk-audit
-version: 1.19.1
+version: 1.20.0
 description: Use when auditing a business client's insurance program across property, liability, umbrella, cyber, workers comp, group benefits, key person and buy-sell, or when mapping coverage gaps and sizing cost and priority for a commercial account.
 ---
 
@@ -79,7 +79,7 @@ priority ≥ 15 → P1（本季度）；6–14 → P2（下次 renewal 前）；
 
 | 企业侧发现 | 个人侧联动 | 参考技能 |
 |---|---|---|
-| 企业 liability 仅 $2M，业主个人 net worth 更高 | personal umbrella $2M–$5M，与 business umbrella 上限对齐 | `holistic-client-plan` |
+| 企业 liability 仅 $2M，业主个人 net worth 更高 | personal umbrella $2M–$5M，与 business umbrella 上限对齐 | `client-annual-review` |
 | key person 只覆盖企业损失 | 家庭收入、个人 disability income 是否另有覆盖 | `disability-income-planning` |
 | buy-sell 已签但无资金 | 个人寿险 / ILIT 与公司持有 COLI/BOLI 结构分开论证 | `buy-sell-planning` |
 | group life 仅 $50k，高管薪酬高 | executive carve-out、162 bonus、split-dollar | `executive-benefits` |
@@ -125,7 +125,7 @@ priority ≥ 15 → P1（本季度）；6–14 → P2（下次 renewal 前）；
   ],
   "costSummary": {"currentAnnualPremium": 118000, "recommendedAnnualPremium": 142500, "delta": 24500, "deltaPct": 0.208, "costPerGapDollar": 0.0022},
   "personalLinesCrossSell": [
-    {"owner": "Owner-A", "finding": "personal net worth exceeds $3M, personal auto liability $1M", "recommendation": "personal umbrella $2M aligned with business umbrella", "skill": "holistic-client-plan"},
+    {"owner": "Owner-A", "finding": "personal net worth exceeds $3M, personal auto liability $1M", "recommendation": "personal umbrella $2M aligned with business umbrella", "skill": "client-annual-review"},
     {"owner": "Owner-B", "finding": "no individual disability income outside group LTD", "recommendation": "review DI gap to age 65", "skill": "disability-income-planning"}
   ],
   "dataGaps": ["2021-2023 loss runs not valued", "buy-sell agreement copy missing", "no evidence of 101(j) notice for existing COLI"],
@@ -148,4 +148,4 @@ priority ≥ 15 → P1（本季度）；6–14 → P2（下次 renewal 前）；
 - `key-person-insurance` / `buy-sell-planning`：关键人量化与合伙退出资金
 - `executive-benefits`：高管 carve-out、COLI/BOLI、162 bonus
 - `benefits-renewal-strategy` / `benefits-rfp-composer`：group renewal 与 RFP
-- `holistic-client-plan` / `estate-planning-coordination`：个人保障与 estate liquidity
+- `client-annual-review` / `estate-planning-coordination`：个人保障与 estate liquidity

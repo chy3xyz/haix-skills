@@ -1,6 +1,6 @@
 ---
 name: estate-tax-liquidity
-version: 1.19.1
+version: 1.20.0
 description: Use when a client's estate tax bill may exceed ready cash, when illiquid real estate or closely held business interests dominate the balance sheet, or when life insurance, an ILIT, Section 6166 deferral or a buy-sell agreement must fund that tax. Produces a liquidity gap table and a funding plan JSON.
 ---
 

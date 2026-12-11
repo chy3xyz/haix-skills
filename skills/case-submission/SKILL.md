@@ -1,6 +1,6 @@
 ---
 name: case-submission
-version: 1.19.1
+version: 1.20.0
 description: Use when a client is ready to apply and the case must be submitted to a carrier, or when an application keeps getting requirements. Assembles a carrier-ready submission package, checks required documents and produces the underwriter cover note.
 ---
 
@@ -90,8 +90,7 @@ description: Use when a client is ready to apply and the case must be submitted 
 }
 ```
 
-## 合规
-
+## 合规与边界
 - 健康与财务问题必须由客户如实回答，agent 不代填/不引导隐瞒。
 - 替换保单必须完成州法要求的披露与冷静期。
 - HIPAA 授权不得超出核保所需范围。

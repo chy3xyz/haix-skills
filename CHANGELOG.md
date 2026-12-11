@@ -90,3 +90,7 @@
 ## v1.19.1 - 2026-12-11
 
 - Re-release to verify the tag-triggered store workflow.
+
+## v1.20.0 - 2026-12-11
+
+- Normalize section headings (when/input/output/compliance/related) and fix cross-skill references.

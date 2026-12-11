@@ -1,6 +1,6 @@
 ---
 name: elder-care-coordination
-version: 1.19.1
+version: 1.20.0
 description: Use when an aging client or family needs one coordinated care plan covering family meetings, POA/healthcare proxy readiness, care options and costs, Medicare/Medicaid basics, home safety, medication and appointment logistics, and family conflict.
 ---
 
@@ -18,8 +18,7 @@ description: Use when an aging client or family needs one coordinated care plan 
 - 客户问「Medicare 能不能报护理院」「Medicaid 怎么申请」
 - 需要把保单、LTC 保险、养老金与照护支出放进同一张现金流表
 
-## 输入（表格）
-
+## 输入
 | 字段 | 说明 | 必填 |
 |---|---|---|
 | 年龄段与所在州 | 只记 age band（如 75–79）与州，不记生日或 SSN | 是 |

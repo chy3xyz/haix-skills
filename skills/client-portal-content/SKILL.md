@@ -1,6 +1,6 @@
 ---
 name: client-portal-content
-version: 1.19.1
+version: 1.20.0
 description: Use when building or refreshing a client portal and monthly content operation for a US life insurance agency, including content pillars, a 3-month calendar, segmented email/WeChat/SMS templates, and open/reply/appointment metrics.
 ---
 
@@ -15,8 +15,7 @@ description: Use when building or refreshing a client portal and monthly content
 - 新客 90 天培育、年度检视前预热、续保/理赔季集中沟通
 - 需要把内容运营交给助理执行，并留下合规与复盘记录
 
-## 输入（表格）
-
+## 输入
 | 输入 | 必填 | 说明与格式 |
 |---|---|---|
 | 客户名单 | ✅ | 只导出 clientId、州、年龄带、产品类别、保单生效月；不含 SSN、病历、完整保单号 |
@@ -79,8 +78,7 @@ description: Use when building or refreshing a client portal and monthly content
 - [ ] 税务/法律表述已改为「请咨询 CPA 或律师」
 - [ ] 州与 carrier 预审记录、退订/投诉处理记录已留档
 
-## 输出（JSON 代码块）
-
+## 输出
 ```json
 {
   "period": "2027-01-01/2027-03-31",
@@ -136,6 +134,6 @@ description: Use when building or refreshing a client portal and monthly content
 ## 相关技能
 
 - `client-annual-review` — 约见后的年度检视流程
-- `holistic-client-plan` — 内容触发的深度规划
+- `client-annual-review` — 内容触发的深度规划
 - `compliance-guardrails` — 发布前合规拦截
 - `claims-status-tracker` — 理赔期内容与跟进

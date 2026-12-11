@@ -1,6 +1,6 @@
 ---
 name: book-of-business-audit
-version: 1.19.1
+version: 1.20.0
 description: Use when an agent wants to grow or de-risk a book of business, prioritize outreach for the next quarter, or understand retention, cross-sell and commission concentration. Works from the business dashboard data: clients, policies, commissions and team.
 ---
 
@@ -55,7 +55,7 @@ description: Use when an agent wants to grow or de-risk a book of business, prio
 | 有房贷、无 mortgage protection | 保障缺口 | `needs-analysis` |
 | 有子女、无教育金 | 教育金/少儿险 | `needs-analysis` + `plan-generator` |
 | 只有 group life | 个人补充 | `client-annual-review` |
-| 企业主 | buy-sell / key person | `holistic-client-plan` |
+| 企业主 | buy-sell / key person | `client-annual-review` |
 | 保单将满 2 年、现金价值起量 | 加保/转换 | `client-annual-review` |
 
 ## 第四步：收入结构

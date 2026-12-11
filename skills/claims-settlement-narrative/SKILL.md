@@ -1,6 +1,6 @@
 ---
 name: claims-settlement-narrative
-version: 1.19.1
+version: 1.20.0
 description: 理赔结案文档。同一案件产出 3 个版本（结案报告/拒赔通知/客户沟通话术），语气 + 长度可调（formal|casual × short|medium|long）。触发词：结案、拒赔通知、settlement、denial、narrative、客户信、close-out。
 ---
 
@@ -127,8 +127,7 @@ Step 3: 每份都过 compliance-guardrails
 Step 4: 把版本 C（话术版）格式化为 Lark / 微信可发卡片（A/B 自动归档到 CRM）
 ```
 
-## 输出结构
-
+## 输出
 每份产物**结构化**：
 
 ```json

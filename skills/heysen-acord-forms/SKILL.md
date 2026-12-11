@@ -1,6 +1,6 @@
 ---
 name: heysen-acord-forms
-version: 1.19.1
+version: 1.20.0
 description: Parse, validate, and generate standard ACORD forms used in US insurance broking.
 ---
 

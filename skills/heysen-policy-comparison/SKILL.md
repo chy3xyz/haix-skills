@@ -1,6 +1,6 @@
 ---
 name: heysen-policy-comparison
-version: 1.19.1
+version: 1.20.0
 description: Compare multiple insurance policies side-by-side and generate structured difference analysis.
 ---
 
@@ -8,8 +8,7 @@ description: Compare multiple insurance policies side-by-side and generate struc
 
 Compare multiple insurance policies side-by-side and generate structured difference analysis.
 
-## When to Use
-
+## 何时用
 - Agent has quotes from 2+ carriers for the same risk
 - Client asks "which policy is better?"
 - Renewal review: comparing expiring vs new policy
@@ -62,8 +61,7 @@ Provide a clear recommendation with reasoning:
 3. Best for specific risk profile
 4. Negotiation leverage points
 
-## Output Format
-
+## 输出
 ```markdown
 # Insurance Policy Comparison
 

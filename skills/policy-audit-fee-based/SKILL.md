@@ -1,6 +1,6 @@
 ---
 name: policy-audit-fee-based
-version: 1.19.1
+version: 1.20.0
 description: Use when a fee-only advisor, RIA, or CPA firm needs a paid, conflict-disclosed review of a client's in-force life insurance policy under a flat, hourly, or retainer engagement, covering scope, cost/benefit, guaranteed values, loans, alternatives, and a written audit report without product ranking or performance promises.
 ---
 
@@ -16,8 +16,7 @@ description: Use when a fee-only advisor, RIA, or CPA firm needs a paid, conflic
 - 顾问接手 book，需在 1–2 周内完成单张或 ≤20 张保单的结构化尽调
 - 不适用：销售/招揽保险、承保预测、产品排名、收益承诺、替代产品推荐
 
-## 输入（表格）
-
+## 输入
 | 数据 | 必需 | 来源 | 缺失时处理 |
 |---|---|---|---|
 | Engagement letter（scope / fee / 角色） | 是 | 顾问与客户签署 | 停止，未签不开工 |
@@ -73,8 +72,7 @@ description: Use when a fee-only advisor, RIA, or CPA firm needs a paid, conflic
 - [ ] 复核记录、版本与 `asOf` 已归档
 - [ ] 交付物含待 carrier 确认问题清单
 
-## 输出（JSON 代码块，必须合法）
-
+## 输出
 ```json
 {
   "engagement": {"clientRef": "C-001", "policyRef": "P-001", "asOf": "2026-12-01", "feeModel": "flat", "feeAmountUsd": 2500, "fiduciaryRole": "fee-only adviser, no carrier compensation"},

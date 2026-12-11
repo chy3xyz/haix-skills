@@ -1,6 +1,6 @@
 ---
 name: heysen-risk-assessment
-version: 1.19.1
+version: 1.20.0
 description: Generate structured risk assessment questionnaires and exposure analyses for commercial insurance underwriting.
 ---
 
@@ -8,8 +8,7 @@ description: Generate structured risk assessment questionnaires and exposure ana
 
 Generate structured risk assessment questionnaires and exposure analyses for commercial insurance underwriting.
 
-## When to Use
-
+## 何时用
 - New business submission to carriers
 - Pre-renewal exposure review
 - Client risk management consultation
@@ -67,8 +66,7 @@ Generate structured risk assessment questionnaires and exposure analyses for com
 - Risk management procedures
 - Client contract review process
 
-## Output Format
-
+## 输出
 ### Risk Profile Summary
 ```
 Insured: [Name]

@@ -1,6 +1,6 @@
 ---
 name: crm-full-sop
-version: 1.19.1
+version: 1.20.0
 description: Use when executing post-sale follow-up workflows, trigger monitoring, Lapse prevention, or pipeline health checks. Use when the user mentions 售后, 跟进, trigger, Lapse, 行为信号, or daily CRM operations.
 ---
 

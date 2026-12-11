@@ -1,6 +1,6 @@
 ---
 name: special-needs-planning
-version: 1.19.1
+version: 1.20.0
 description: Use when a client has a child or dependent with a disability and needs a special needs trust, compliant life insurance ownership and beneficiary designations, SSI/Medicaid eligibility review, trustee selection, a letter of intent, and estate planning coordination.
 ---
 

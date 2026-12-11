@@ -1,6 +1,6 @@
 ---
 name: needs-analysis
-version: 1.19.1
+version: 1.20.0
 description: Use when a client asks how much life insurance they need, when preparing a needs-based sales conversation, or when reviewing existing coverage for a gap. Calculates DIME and human-life-value ranges and turns them into a coverage recommendation.
 ---
 
@@ -56,8 +56,7 @@ Gap = max(DIME, HLV) − 现有寿险 − 可变现资产（可选）
 建议保额 = Gap 向上取整到 $50k，并给 ±20% 区间
 ```
 
-## 输出格式
-
+## 输出
 先给结论表，再给假设与敏感性：
 
 ```json

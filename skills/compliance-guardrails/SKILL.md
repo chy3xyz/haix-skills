@@ -1,6 +1,6 @@
 ---
 name: compliance-guardrails
-version: 1.19.1
+version: 1.20.0
 description: Use when reviewing any AI-generated content for 小红书 before publication. Use when checking insurance, platform, political, or legal compliance boundaries. Use when any other skill produces output that touches regulated content.
 ---
 
@@ -136,8 +136,7 @@ Step 4: 三种结果:
 同一代理人短期内触发 3+ 次拦截:预警 Bill / 运营人工介入
 触发严重违规(政治高危内容/明显欺诈话术):立即上报 + 该代理人对话进入 review
 
-## 输出格式
-
+## 输出
 ```json
 {
   "compliance_check_id": "CC-...",
@@ -155,8 +154,7 @@ Step 4: 三种结果:
 }
 ```
 
-## 与其他 Skill 的协作
-
+## 相关技能
 - **被引用 Skill**:几乎所有(ip-analyzer / plan-generator / 未来的 execution-companion 等)
 - **横切优先级**:在其他 Skill 产出 yield 前调用,作为最后一道审查
 - **数据回流**:所有合规检查结果记入日志,作为雷区分类数据

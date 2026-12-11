@@ -1,6 +1,6 @@
 ---
 name: estate-freeze-idgt
-version: 1.19.1
+version: 1.20.0
 description: Use when a client's estate is likely to outgrow the exemption and needs an IDGT installment sale, a GRAT, FLP/LLC valuation discounts, or ILIT private financing, or when an existing freeze must be stress-tested against IRS valuation and estate-inclusion risk.
 ---
 
@@ -17,8 +17,7 @@ description: Use when a client's estate is likely to outgrow the exemption and n
 - 收到 IRS 估值质疑、706/709 审计通知，或需要为既有冻结补证据
 - 需要比较「冻结 + 保险」与「不冻结、只买保险」的净效果
 
-## 输入（表格）
-
+## 输入
 | 字段 | 必填 | 说明与口径 |
 |---|---|---|
 | 拟冻结资产 | 是 | 股权/地产/组合的 FMV、实体类型与州、成立文件、历史转让记录 |
@@ -103,8 +102,7 @@ description: Use when a client's estate is likely to outgrow the exemption and n
 - [ ] grantor 付税、无 step-up、州所得税与州遗产税已由 CPA 测算
 - [ ] 客户已知情失去控制权/流动性，且未记录 PII
 
-## 输出（JSON 代码块）
-
+## 输出
 ```json
 {
   "asOf": "2026-12-11",

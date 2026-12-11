@@ -1,6 +1,6 @@
 ---
 name: annual-business-plan
-version: 1.19.1
+version: 1.20.0
 description: Use when an agent sets yearly revenue or production goals, needs to translate a commission target into weekly activity, or wants a quarterly plan with a scoreboard and review cadence. Connects commission-forecast output to daily prospecting and service work.
 ---
 
@@ -87,8 +87,7 @@ description: Use when an agent sets yearly revenue or production goals, needs to
 2. 提高客均保费（企业主/高净值）；
 3. 增员或与团队分工（见 `team-recruiting`）。
 
-## 合规
-
+## 合规与边界
 - 目标与激励不得诱导误导销售；产品推荐仍以客户需求为准。
 - 招聘/团队目标遵守独立 contractor 与雇佣法规。
 

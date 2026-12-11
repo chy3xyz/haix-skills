@@ -1,6 +1,6 @@
 ---
 name: lapse-prevention-playbook
-version: 1.19.1
+version: 1.20.0
 description: Use when a policy shows lapse risk signals such as failed premium drafts, a high loan-to-cash-value ratio, unpaid premium inside the grace window, long client silence, advanced age or beneficiary anomalies, or when a carrier grace or lapse notice arrives, to score the risk, run a 30/60/90 intervention cadence and return a risk roster with an action plan.
 ---
 
@@ -18,8 +18,7 @@ Lapse 很少是单点事故，而是「扣款失败 → 无人跟进 → 进 gra
 - 受益人异常：contingent 缺失、受益人为已故或前任配偶、受益人信息过期
 - 季度/年度盘点需要「谁会失效」的预测名单与责任人分工
 
-## 输入（表格）
-
+## 输入
 | 字段 | 用途 | 缺失时的处理 |
 |---|---|---|
 | 匿名客户编号（如 `H-0142`）、州、首选语言 | 分派与合规触达 | 停止，先建主档 |
@@ -96,8 +95,7 @@ Lapse 很少是单点事故，而是「扣款失败 → 无人跟进 → 进 gra
 | 9 | 需客户签署的动作已转服务流程 | 不得口头承诺已办理 |
 | 10 | 输出可被他人按同一规则复算 | 补权重与阈值 |
 
-## 输出（JSON 代码块）
-
+## 输出
 ```json
 {
   "runId": "LP-2026-Q4-01",

@@ -1,6 +1,6 @@
 ---
 name: client-annual-review
-version: 1.19.1
+version: 1.20.0
 description: Use when preparing an annual policy review, a renewal or coverage-check meeting, or a retention conversation for an existing client. Produces a review agenda, coverage gap findings, cross-sell signals and a follow-up plan.
 ---
 
@@ -37,7 +37,7 @@ description: Use when preparing an annual policy review, a renewal or coverage-c
 | 4 | 保单贷款/提款 | 未还贷款、现金价值下降、可能 lapse | 制定还款或调整计划 |
 | 5 | 附加险/条款 | 缺 waiver、child rider、accelerated death benefit | 评估是否补充 |
 | 6 | 产品与期限 | term 即将到期、convertible 窗口关闭 | 提前 6 个月提醒转换 |
-| 7 | 整体规划 | 退休、教育金、遗产目标变化 | 转 `holistic-client-plan` / CPA 协同 |
+| 7 | 整体规划 | 退休、教育金、遗产目标变化 | 转 `client-annual-review` / CPA 协同 |
 
 ## 交叉销售信号
 
@@ -80,8 +80,7 @@ description: Use when preparing an annual policy review, a renewal or coverage-c
 - 加保/交叉销售转化率
 - 转介绍数量（见 `referral-program`）
 
-## 合规
-
+## 合规与边界
 - 涉及替换保单时必须做 replacement notice，遵守州法。
 - 现金价值/收益表述用「假设/非保证」，不承诺回报。
 - 不代替 CPA/律师给出税务或法律结论。

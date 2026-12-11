@@ -1,6 +1,6 @@
 ---
 name: plan-generator
-version: 1.19.1
+version: 1.20.0
 description: Use when the user needs a 小红书 L1 operational plan based on a completed IP analysis. Use when ip-analyzer has produced a design-input JSON and the next step is execution planning. Use when generating account positioning, content calendars, interaction SOPs, or weekly rhythms for 小红书 agents. Use when the user says 生成方案, 运营计划, 养号期安排, 选题日历, or L1 plan.
 ---
 
@@ -12,8 +12,7 @@ description: Use when the user needs a 小红书 L1 operational plan based on a 
 
 核心原则：**可执行性 > 完美性，合规 > 转化，个性化 ≠ 套模板换名字。**
 
-## When to Use
-
+## 何时用
 - `ip-analyzer` 已输出"设计输入档案 JSON"且数据完整性通过
 - 用户明确要求"生成方案"、"做运营计划"、"L1 落地"
 - 需要调整现有方案的某一部分（换选题但不换原型）
@@ -158,8 +157,7 @@ examples/
 └── case-01-single-senior-female.md       few-shot 样本（王姐脱敏版）
 ```
 
-## 与其他 Skill 的协作
-
+## 相关技能
 - **REQUIRED INPUT:** `ip-analyzer` 提供设计输入档案 JSON
 - **REQUIRED SUB-SKILL:** `compliance-guardrails` — Step 3 硬合规审查
 - **REQUIRED SUB-SKILL:** `ai-training-annotator` — Step 5 产出 L2 决策卡

@@ -1,6 +1,6 @@
 ---
 name: client-onboarding
-version: 1.19.1
+version: 1.20.0
 description: Use when a new client has just signed or a policy has been issued and needs delivery, document collection, portal setup and a 30-60-90 follow-up plan. Produces a welcome packet, delivery meeting agenda and follow-up schedule.
 ---
 
@@ -80,8 +80,7 @@ description: Use when a new client has just signed or a policy has been issued a
 - 首期扣款成功率、90 天失效率
 - 交付会到年度检视的转化率、转介绍数
 
-## 合规
-
+## 合规与边界
 - 遵守 free-look 期限与 delivery receipt 要求。
 - 替换保单需完成 replacement 披露。
 - 不代客户签署；受益人变更走正式表单。
