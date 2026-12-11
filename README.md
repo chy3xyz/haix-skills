@@ -38,6 +38,7 @@ the frontmatter to route requests.
 | [client-acquisition-campaign](skills/client-acquisition-campaign) | Use when an agent needs new clients within 30 days, is launching a niche campaign, or wants a tracked multi-channel plan with budget, weekly actions and cost per appointment. Produces a 30-day campaign calendar and scoreboard. |
 | [seminar-webinar-planning](skills/seminar-webinar-planning) | Use when planning a client seminar, webinar or lunch-and-learn to generate leads or educate clients. Produces a six-week timeline, run of show, invitation copy, follow-up sequence and compliance checks. |
 | [center-of-influence-program](skills/center-of-influence-program) | Use when building a repeatable referral pipeline with CPAs, estate or business attorneys, realtors, and P&C agents through education-first partnerships, a 30/60/90 launch, and a compliant tracking sheet. |
+| [multicultural-market-playbook](skills/multicultural-market-playbook) | Use when planning growth in Chinese, Korean, Vietnamese, or Hispanic community segments, covering trust building, bilingual materials, event calendars, referral networks, staffing, metrics, and compliant translation. |
 
 | Skill | Description |
 |-------|-------------|
@@ -85,6 +86,7 @@ the frontmatter to route requests.
 
 ### Team & training
 | [team-performance-review](skills/team-performance-review) | Use when running monthly or quarterly reviews for producers and staff, addressing underperformance, or designing a scorecard that connects activity to results. Produces a scorecard, 1:1 agenda, improvement plan and documentation trail. |
+| [comp-plan-design](skills/comp-plan-design) | Use when an agency or team leader designs or revises producer compensation, compares 1099 versus W2, or models split, base plus commission, subsidy, renewal trail, vesting, override, chargeback, and break-even cost for a plan comparison. |
 
 | Skill | Description |
 |-------|-------------|
@@ -101,6 +103,7 @@ the frontmatter to route requests.
 | [special-needs-planning](skills/special-needs-planning) | Use when a client has a child or dependent with a disability and needs a special needs trust, compliant life insurance ownership and beneficiary designations, SSI/Medicaid eligibility review, trustee selection, a letter of intent, and estate planning coordination. |
 | [estate-tax-liquidity](skills/estate-tax-liquidity) | Use when a client's estate tax bill may exceed ready cash, when illiquid real estate or closely held business interests dominate the balance sheet, or when life insurance, an ILIT, Section 6166 deferral or a buy-sell agreement must fund that tax. Produces a liquidity gap table and a funding plan JSON. |
 | [charitable-planning](skills/charitable-planning) | Use when a client wants to give to charity while cutting income or estate tax, when concentrated low-basis assets or a business interest need a tax-efficient exit, or when a DAF, CLAT, CRT, private foundation or charitable life insurance design must coordinate with the estate and buy-sell plan. |
+| [elder-care-coordination](skills/elder-care-coordination) | Use when an aging client or family needs one coordinated care plan covering family meetings, POA/healthcare proxy readiness, care options and costs, Medicare/Medicaid basics, home safety, medication and appointment logistics, and family conflict. |
 
 | Skill | Description |
 |-------|-------------|
@@ -148,6 +151,7 @@ the frontmatter to route requests.
 
 ### Compliance & governance
 | [compliance-marketing-review](skills/compliance-marketing-review) | Use when reviewing insurance marketing material - social posts, email, SMS, seminar decks, or landing pages - for FTC, state DOI, carrier, CMS Medicare, TCPA and CAN-SPAM compliance before publication. |
+| [license-compliance-calendar](skills/license-compliance-calendar) | Use when building or maintaining a state-by-state license and compliance calendar for producers and agency entities, covering license renewals, CE credits, E&O, appointments, AML training, carrier product certifications, entity filings, 90/60/30/7-day reminders, owners, and audit evidence. |
 
 | Skill | Description |
 |-------|-------------|

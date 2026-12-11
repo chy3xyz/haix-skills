@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.16.0",
+  "version": "1.17.0",
   "name": "haix-skills",
   "repository": "https://github.com/chy3xyz/haix-skills",
   "skills": [
@@ -155,6 +155,11 @@
       "description": "Use when an agent wants to forecast the next 12 months of commission income from the current policy book, plan cash flow, or test how lapse and product mix change revenue. Builds a month-by-month forecast from policies plus carrier commission assumptions."
     },
     {
+      "id": "comp-plan-design",
+      "path": "skills/comp-plan-design",
+      "description": "Use when an agency or team leader designs or revises producer compensation, compares 1099 versus W2, or models split, base plus commission, subsidy, renewal trail, vesting, override, chargeback, and break-even cost for a plan comparison."
+    },
+    {
       "id": "compliance-auditor",
       "path": "skills/compliance-auditor",
       "description": "Use when reviewing legal compliance, regulatory risks, or conducting contract audits for insurance brokerage, AI products, social media marketing, or token-related activities."
@@ -183,6 +188,11 @@
       "id": "disability-income-planning",
       "path": "skills/disability-income-planning",
       "description": "Use when a professional or business owner needs individual disability income coverage, when group LTD leaves a gap, or when a client asks how they would pay bills if they could not work. Calculates the income gap and compares DI policy design tradeoffs."
+    },
+    {
+      "id": "elder-care-coordination",
+      "path": "skills/elder-care-coordination",
+      "description": "Use when an aging client or family needs one coordinated care plan covering family meetings, POA/healthcare proxy readiness, care options and costs, Medicare/Medicaid basics, home safety, medication and appointment logistics, and family conflict."
     },
     {
       "id": "estate-planning-coordination",
@@ -270,6 +280,11 @@
       "description": "Use when a policy shows lapse risk signals such as failed premium drafts, a high loan-to-cash-value ratio, unpaid premium inside the grace window, long client silence, advanced age or beneficiary anomalies, or when a carrier grace or lapse notice arrives, to score the risk, run a 30/60/90 intervention cadence and return a risk roster with an action plan."
     },
     {
+      "id": "license-compliance-calendar",
+      "path": "skills/license-compliance-calendar",
+      "description": "Use when building or maintaining a state-by-state license and compliance calendar for producers and agency entities, covering license renewals, CE credits, E&O, appointments, AML training, carrier product certifications, entity filings, 90/60/30/7-day reminders, owners, and audit evidence."
+    },
+    {
       "id": "long-term-care-planning",
       "path": "skills/long-term-care-planning",
       "description": "Use when a client is worried about nursing home or home-care costs, is comparing traditional LTC, hybrid life/LTC or chronic illness riders, or needs a plan that does not rely on Medicaid. Estimates the care gap and compares funding options."
@@ -283,6 +298,11 @@
       "id": "medicare-planning",
       "path": "skills/medicare-planning",
       "description": "Use when a client is turning 65, retiring, losing employer coverage, or comparing Medicare Advantage with Medigap and Part D. Builds an enrollment timeline, cost comparison and prescription review, and flags CMS marketing rules."
+    },
+    {
+      "id": "multicultural-market-playbook",
+      "path": "skills/multicultural-market-playbook",
+      "description": "Use when planning growth in Chinese, Korean, Vietnamese, or Hispanic community segments, covering trust building, bilingual materials, event calendars, referral networks, staffing, metrics, and compliant translation."
     },
     {
       "id": "needs-analysis",

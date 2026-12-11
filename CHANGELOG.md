@@ -74,3 +74,7 @@
 ## v1.16.0 - 2026-12-11
 
 - Add business owner exit, marketing compliance, commercial risk audit and client advocacy.
+
+## v1.17.0 - 2026-12-11
+
+- Add multicultural playbook, license calendar, comp plan and elder care.
