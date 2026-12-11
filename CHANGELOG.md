@@ -62,3 +62,7 @@
 ## v1.13.0 - 2026-12-11
 
 - Add Medicare AEP campaign, case design optimizer, lapse prevention and underwriting negotiation.
+
+## v1.14.0 - 2026-12-11
+
+- Add special needs, 1035 exchange, final expense and estate liquidity skills.

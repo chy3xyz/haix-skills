@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.13.0",
+  "version": "1.14.0",
   "name": "haix-skills",
   "repository": "https://github.com/chy3xyz/haix-skills",
   "skills": [
@@ -165,6 +165,16 @@
       "description": "Use when a client has estate tax exposure, needs an ILIT or trust-owned policy, is reviewing beneficiaries across will/trust/insurance, or when life insurance must coordinate with attorneys and CPAs. Produces an estate gap view, ownership options and a professional coordination plan."
     },
     {
+      "id": "estate-tax-liquidity",
+      "path": "skills/estate-tax-liquidity",
+      "description": "Use when a client's estate tax bill may exceed ready cash, when illiquid real estate or closely held business interests dominate the balance sheet, or when life insurance, an ILIT, Section 6166 deferral or a buy-sell agreement must fund that tax. Produces a liquidity gap table and a funding plan JSON."
+    },
+    {
+      "id": "final-expense-planning",
+      "path": "skills/final-expense-planning",
+      "description": "Use when a family or client needs to size funeral and final-expense needs, compare small-face whole life, simplified issue, and preneed options, or review beneficiary and funeral-home assignment before submission."
+    },
+    {
       "id": "heysen-acord-forms",
       "path": "skills/heysen-acord-forms",
       "description": "Parse, validate, and generate standard ACORD forms used in US insurance broking."
@@ -260,6 +270,11 @@
       "description": "Use when the user needs a 小红书 L1 operational plan based on a completed IP analysis. Use when ip-analyzer has produced a design-input JSON and the next step is execution planning. Use when generating account positioning, content calendars, interaction SOPs, or weekly rhythms for 小红书 agents. Use when the user says 生成方案, 运营计划, 养号期安排, 选题日历, or L1 plan."
     },
     {
+      "id": "policy-1035-exchange",
+      "path": "skills/policy-1035-exchange",
+      "description": "Use when a client considers replacing an in-force life or annuity policy through a 1035 exchange, or asks whether to keep, surrender, or replace an old policy, requiring old-policy audit, new-policy comparison, replacement disclosure, and tax and suitability checks."
+    },
+    {
       "id": "policy-loan-analysis",
       "path": "skills/policy-loan-analysis",
       "description": "Use when a client has an IUL or whole life policy with a loan, is considering borrowing for retirement or business, or worries about a policy lapsing. Projects net cash value, death benefit and lapse risk under rate stress and lists remediation options."
@@ -303,6 +318,11 @@
       "id": "seminar-webinar-planning",
       "path": "skills/seminar-webinar-planning",
       "description": "Use when planning a client seminar, webinar or lunch-and-learn to generate leads or educate clients. Produces a six-week timeline, run of show, invitation copy, follow-up sequence and compliance checks."
+    },
+    {
+      "id": "special-needs-planning",
+      "path": "skills/special-needs-planning",
+      "description": "Use when a client has a child or dependent with a disability and needs a special needs trust, compliant life insurance ownership and beneficiary designations, SSI/Medicaid eligibility review, trustee selection, a letter of intent, and estate planning coordination."
     },
     {
       "id": "team-performance-review",

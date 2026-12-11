@@ -94,6 +94,8 @@ the frontmatter to route requests.
 | [premium-financing](skills/premium-financing) | Use when an HNW client, business owner, or estate planning case needs large-face life insurance funded by a bank loan, split-dollar, or employer-owned policy, or when reviewing an existing premium-financed policy for leverage, collateral calls, lapse, and tax exposure. |
 | [medicare-aep-campaign](skills/medicare-aep-campaign) | Use when planning or running a Medicare Annual Enrollment Period (Oct 15–Dec 7) campaign, from compliant lead sourcing and SOA/TPMO call rules to a 6-week countdown, list segmentation, household comparisons, and weekly pacing metrics. |
 | [case-design-optimizer](skills/case-design-optimizer) | Use when a client must choose between IUL, GUL and whole life under one premium budget, or when existing carrier illustrations must be compared on guaranteed values, funding level, and loan/lapse sensitivity before any recommendation. |
+| [special-needs-planning](skills/special-needs-planning) | Use when a client has a child or dependent with a disability and needs a special needs trust, compliant life insurance ownership and beneficiary designations, SSI/Medicaid eligibility review, trustee selection, a letter of intent, and estate planning coordination. |
+| [estate-tax-liquidity](skills/estate-tax-liquidity) | Use when a client's estate tax bill may exceed ready cash, when illiquid real estate or closely held business interests dominate the balance sheet, or when life insurance, an ILIT, Section 6166 deferral or a buy-sell agreement must fund that tax. Produces a liquidity gap table and a funding plan JSON. |
 
 | Skill | Description |
 |-------|-------------|
@@ -149,6 +151,8 @@ the frontmatter to route requests.
 ### Policy & commission
 | [commission-forecast](skills/commission-forecast) | Use when an agent wants to forecast the next 12 months of commission income from the current policy book, plan cash flow, or test how lapse and product mix change revenue. Builds a month-by-month forecast from policies plus carrier commission assumptions. |
 | [policy-loan-analysis](skills/policy-loan-analysis) | Use when a client has an IUL or whole life policy with a loan, is considering borrowing for retirement or business, or worries about a policy lapsing. Projects net cash value, death benefit and lapse risk under rate stress and lists remediation options. |
+| [policy-1035-exchange](skills/policy-1035-exchange) | Use when a client considers replacing an in-force life or annuity policy through a 1035 exchange, or asks whether to keep, surrender, or replace an old policy, requiring old-policy audit, new-policy comparison, replacement disclosure, and tax and suitability checks. |
+| [final-expense-planning](skills/final-expense-planning) | Use when a family or client needs to size funeral and final-expense needs, compare small-face whole life, simplified issue, and preneed options, or review beneficiary and funeral-home assignment before submission. |
 
 | Skill | Description |
 |-------|-------------|
