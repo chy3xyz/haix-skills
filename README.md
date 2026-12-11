@@ -35,6 +35,7 @@ the frontmatter to route requests.
 ## Catalog
 ### Sales & marketing
 | [prospect-research](skills/prospect-research) | Use when preparing for a first meeting with a business owner, professional or high-net-worth prospect, or when an agent needs a one-page brief with pain hypotheses, discovery questions and a compliant outreach angle. |
+| [client-acquisition-campaign](skills/client-acquisition-campaign) | Use when an agent needs new clients within 30 days, is launching a niche campaign, or wants a tracked multi-channel plan with budget, weekly actions and cost per appointment. Produces a 30-day campaign calendar and scoreboard. |
 
 | Skill | Description |
 |-------|-------------|
@@ -82,6 +83,7 @@ the frontmatter to route requests.
 ### Advanced planning
 | [annuity-income-planning](skills/annuity-income-planning) | Use when a client needs guaranteed retirement income, is comparing MYGA/FIA/VA/RILA products, or wants to turn savings into a paycheck. Builds an income gap, compares annuity structures and flags tax, fee and suitability issues. |
 | [long-term-care-planning](skills/long-term-care-planning) | Use when a client is worried about nursing home or home-care costs, is comparing traditional LTC, hybrid life/LTC or chronic illness riders, or needs a plan that does not rely on Medicaid. Estimates the care gap and compares funding options. |
+| [medicare-planning](skills/medicare-planning) | Use when a client is turning 65, retiring, losing employer coverage, or comparing Medicare Advantage with Medigap and Part D. Builds an enrollment timeline, cost comparison and prescription review, and flags CMS marketing rules. |
 
 | Skill | Description |
 |-------|-------------|

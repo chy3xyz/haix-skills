@@ -34,3 +34,7 @@
 ## v1.6.0 - 2026-12-11
 
 - Add annuity-income-planning and long-term-care-planning.
+
+## v1.7.0 - 2026-12-11
+
+- Add medicare-planning and client-acquisition-campaign.
