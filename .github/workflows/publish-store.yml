@@ -1,0 +1,32 @@
+name: publish-store
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: ${{ secrets.AWS_REGION }}
+      - name: Publish catalog and zips
+        env:
+          SKILL_STORE_BUCKET: ${{ secrets.SKILL_STORE_BUCKET }}
+          CLOUDFRONT_DISTRIBUTION_ID: ${{ secrets.CLOUDFRONT_DISTRIBUTION_ID }}
+          SKILL_STORE_BASE_URL: ${{ secrets.SKILL_STORE_BASE_URL }}
+        run: node scripts/publish-store.cjs
+      - name: Verify published artifacts
+        run: node scripts/verify-store.cjs

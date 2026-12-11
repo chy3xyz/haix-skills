@@ -200,6 +200,33 @@ the frontmatter to route requests.
 with semver (`v1.0.0`) and pull updates with `git pull`. Pin a commit when you
 need reproducible behavior.
 
+
+## Releasing to the skill store
+
+The desktop marketplace reads a catalog generated from this repository. On a
+tag push the `publish-store` workflow packages every skill, uploads it to S3,
+invalidates CloudFront and verifies the published digests.
+
+Required repository secrets:
+
+| Secret | Purpose |
+|---|---|
+| `AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY` / `AWS_REGION` | upload credentials |
+| `SKILL_STORE_BUCKET` | target bucket, e.g. `heysen-web-aix` |
+| `CLOUDFRONT_DISTRIBUTION_ID` | distribution serving the bucket |
+| `SKILL_STORE_BASE_URL` | public base URL of the store, e.g. `https://aix.heysen.io/skill-store` |
+
+Manual release:
+
+```bash
+node scripts/publish-store.cjs --dry-run   # inspect the catalog
+node scripts/publish-store.cjs             # upload + invalidate + verify
+node scripts/verify-store.cjs              # full artifact check
+```
+
+Skills must carry a frontmatter `version` that matches the repository
+release, otherwise clients cannot detect updates.
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Validation runs in CI:
