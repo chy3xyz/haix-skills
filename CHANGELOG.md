@@ -42,3 +42,7 @@
 ## v1.8.0 - 2026-12-11
 
 - Add carrier-appointment and policy-service-request operations skills.
+
+## v1.9.0 - 2026-12-11
+
+- Add business-valuation and iul-illustration-review.

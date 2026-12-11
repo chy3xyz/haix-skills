@@ -69,6 +69,7 @@ the frontmatter to route requests.
 
 ### Business operations
 | [buy-sell-planning](skills/buy-sell-planning) | Use when a business has multiple owners and needs a funded buy-sell agreement, when a partner is retiring or dying, or when an existing agreement is unfunded. Compares cross-purchase, redemption and wait-and-see structures and quantifies the funding gap. |
+| [business-valuation](skills/business-valuation) | Use when a business owner needs a valuation range for a buy-sell agreement, partner exit, estate planning or key-person analysis. Normalizes owner compensation and compares income, market and asset approaches with clear assumptions. |
 
 | Skill | Description |
 |-------|-------------|
@@ -84,6 +85,7 @@ the frontmatter to route requests.
 | [annuity-income-planning](skills/annuity-income-planning) | Use when a client needs guaranteed retirement income, is comparing MYGA/FIA/VA/RILA products, or wants to turn savings into a paycheck. Builds an income gap, compares annuity structures and flags tax, fee and suitability issues. |
 | [long-term-care-planning](skills/long-term-care-planning) | Use when a client is worried about nursing home or home-care costs, is comparing traditional LTC, hybrid life/LTC or chronic illness riders, or needs a plan that does not rely on Medicaid. Estimates the care gap and compares funding options. |
 | [medicare-planning](skills/medicare-planning) | Use when a client is turning 65, retiring, losing employer coverage, or comparing Medicare Advantage with Medigap and Part D. Builds an enrollment timeline, cost comparison and prescription review, and flags CMS marketing rules. |
+| [iul-illustration-review](skills/iul-illustration-review) | Use when reviewing an in-force IUL illustration, checking whether premiums are adequate, comparing guaranteed vs illustrated values, or explaining why a policy may lapse. Audits charges, crediting assumptions, loans and death benefit options. |
 
 | Skill | Description |
 |-------|-------------|
