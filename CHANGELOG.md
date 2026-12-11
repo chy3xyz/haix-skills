@@ -38,3 +38,7 @@
 ## v1.7.0 - 2026-12-11
 
 - Add medicare-planning and client-acquisition-campaign.
+
+## v1.8.0 - 2026-12-11
+
+- Add carrier-appointment and policy-service-request operations skills.

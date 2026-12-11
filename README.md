@@ -90,6 +90,13 @@ the frontmatter to route requests.
 | [estate-planning-coordination](skills/estate-planning-coordination) | Use when a client has estate tax exposure, needs an ILIT or trust-owned policy, is reviewing beneficiaries across will/trust/insurance, or when life insurance must coordinate with attorneys and CPAs. Produces an estate gap view, ownership options and a professional coordination plan. |
 | [disability-income-planning](skills/disability-income-planning) | Use when a professional or business owner needs individual disability income coverage, when group LTD leaves a gap, or when a client asks how they would pay bills if they could not work. Calculates the income gap and compares DI policy design tradeoffs. |
 
+### Operations
+
+| Skill | Description |
+|-------|-------------|
+| [carrier-appointment](skills/carrier-appointment) | Use when onboarding with a new carrier, adding a state appointment, reconciling commission statements, or maintaining contracts and certifications. Produces a contracting checklist, appointment tracker and commission discrepancy workflow. |
+| [policy-service-request](skills/policy-service-request) | Use when a client asks to change a beneficiary, address, bank draft, premium mode, ownership or loan, or needs a reinstatement, surrender or policy copy. Triages the request, lists forms and authority checks, and tracks the carrier ticket. |
+
 ### Underwriting
 | [case-submission](skills/case-submission) | Use when a client is ready to apply and the case must be submitted to a carrier, or when an application keeps getting requirements. Assembles a carrier-ready submission package, checks required documents and produces the underwriter cover note. |
 

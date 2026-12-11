@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.7.0",
+  "version": "1.8.0",
   "name": "haix-skills",
   "repository": "https://github.com/chy3xyz/haix-skills",
   "skills": [
@@ -48,6 +48,11 @@
       "id": "buy-sell-planning",
       "path": "skills/buy-sell-planning",
       "description": "Use when a business has multiple owners and needs a funded buy-sell agreement, when a partner is retiring or dying, or when an existing agreement is unfunded. Compares cross-purchase, redemption and wait-and-see structures and quantifies the funding gap."
+    },
+    {
+      "id": "carrier-appointment",
+      "path": "skills/carrier-appointment",
+      "description": "Use when onboarding with a new carrier, adding a state appointment, reconciling commission statements, or maintaining contracts and certifications. Produces a contracting checklist, appointment tracker and commission discrepancy workflow."
     },
     {
       "id": "case-submission",
@@ -208,6 +213,11 @@
       "id": "policy-loan-analysis",
       "path": "skills/policy-loan-analysis",
       "description": "Use when a client has an IUL or whole life policy with a loan, is considering borrowing for retirement or business, or worries about a policy lapsing. Projects net cash value, death benefit and lapse risk under rate stress and lists remediation options."
+    },
+    {
+      "id": "policy-service-request",
+      "path": "skills/policy-service-request",
+      "description": "Use when a client asks to change a beneficiary, address, bank draft, premium mode, ownership or loan, or needs a reinstatement, surrender or policy copy. Triages the request, lists forms and authority checks, and tracks the carrier ticket."
     },
     {
       "id": "prospect-research",
