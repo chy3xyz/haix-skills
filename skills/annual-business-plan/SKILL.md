@@ -1,6 +1,6 @@
 ---
 name: annual-business-plan
-version: 1.24.0
+version: 1.25.0
 description: Use when an agent sets yearly revenue or production goals, needs to translate a commission target into weekly activity, or wants a quarterly plan with a scoreboard and review cadence. Connects commission-forecast output to daily prospecting and service work.
 ---
 
@@ -91,6 +91,7 @@ description: Use when an agent sets yearly revenue or production goals, needs to
 - 目标与激励不得诱导误导销售；产品推荐仍以客户需求为准。
 - 招聘/团队目标遵守独立 contractor 与雇佣法规。
 
+- 目标与激励不得诱导误导销售；产品推荐以客户需求与适当性为准；税务/法律问题交 CPA/律师，不自行下结论。
 ## 相关技能
 
 - `commission-forecast`：收入预测输入

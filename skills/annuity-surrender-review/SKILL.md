@@ -1,6 +1,6 @@
 ---
 name: annuity-surrender-review
-version: 1.24.0
+version: 1.25.0
 description: Use when a client may surrender, replace, or 1035-exchange an existing annuity and the review must compare surrender charges, MVA, rider value, replacement costs, tax impact, and break-even before a suitability decision.
 ---
 

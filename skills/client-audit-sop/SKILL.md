@@ -1,6 +1,6 @@
 ---
 name: client-audit-sop
-version: 1.24.0
+version: 1.25.0
 description: Use when the user asks to audit CRM data quality, check client data cleanliness, identify clients needing follow-up, run a client audit SOP, or prioritize sales outreach based on data health signals.
 ---
 

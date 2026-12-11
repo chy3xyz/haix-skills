@@ -110,3 +110,7 @@
 ## v1.24.0 - 2026-12-11
 
 - Every skill now has when/input/output/compliance/related sections.
+
+## v1.25.0 - 2026-12-11
+
+- Add safety lint (over-promising language) to CI and strengthen compliance sections.

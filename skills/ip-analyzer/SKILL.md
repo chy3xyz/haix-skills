@@ -1,6 +1,6 @@
 ---
 name: ip-analyzer
-version: 1.24.0
+version: 1.25.0
 description: Use when analyzing a completed agent IP form from ip-form-elicitation. Use when generating archetype tags, story capital assessment, content pillar mapping, or insurance narrative path selection for 小红书 agent positioning.
 ---
 

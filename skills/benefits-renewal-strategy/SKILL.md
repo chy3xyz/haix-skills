@@ -1,6 +1,6 @@
 ---
 name: benefits-renewal-strategy
-version: 1.24.0
+version: 1.25.0
 description: 团体福利续保策略。当前 plan + 续保日期 + 理赔历史 + 利用率 → 输出续保建议（保/调/换）+ 对客话术 + 与原 carrier 谈判话术。触发词：续保、renewal、carrier change、switch carrier、negotiate、loss ratio。
 ---
 

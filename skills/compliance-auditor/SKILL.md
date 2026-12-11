@@ -1,6 +1,6 @@
 ---
 name: compliance-auditor
-version: 1.24.0
+version: 1.25.0
 description: Use when reviewing legal compliance, regulatory risks, or conducting contract audits for insurance brokerage, AI products, social media marketing, or token-related activities.
 ---
 

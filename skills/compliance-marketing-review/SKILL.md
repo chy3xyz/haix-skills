@@ -1,6 +1,6 @@
 ---
 name: compliance-marketing-review
-version: 1.24.0
+version: 1.25.0
 description: Use when reviewing insurance marketing material - social posts, email, SMS, seminar decks, or landing pages - for FTC, state DOI, carrier, CMS Medicare, TCPA and CAN-SPAM compliance before publication.
 ---
 

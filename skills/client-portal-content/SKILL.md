@@ -1,6 +1,6 @@
 ---
 name: client-portal-content
-version: 1.24.0
+version: 1.25.0
 description: Use when building or refreshing a client portal and monthly content operation for a US life insurance agency, including content pillars, a 3-month calendar, segmented email/WeChat/SMS templates, and open/reply/appointment metrics.
 ---
 
@@ -32,7 +32,7 @@ description: Use when building or refreshing a client portal and monthly content
 | 支柱 | 每 12 期 | 可写 | 不能写 |
 |---|---|---|---|
 | Protection 保障 | 4 | 保额缺口算法、term vs. permanent 常识、受益人检查 | 具体报价、「保证获批」 |
-| Retirement 退休 | 3 | 退休收入来源盘点、annuity 领取方式概念、RMD 常识 | 保证收益或保证终身收入数字 |
+| Retirement 退休 | 3 | 退休收入来源盘点、annuity 领取方式概念、RMD 常识 | 不写保证收益或保证终身收入数字 |
 | Tax basics 税务常识 | 2 | 身故金一般税务处理常识、1035 exchange 概念 | 客户个案的税务结论 |
 | Claims 理赔 | 2 | 资料清单、时间线预期、常见退件原因 | 承诺赔付金额或到账天数 |
 | Market 市场 | 1 | 利率环境对产品类别的影响、监管摘要 | 收益预测、择时建议 |

@@ -1,6 +1,6 @@
 ---
 name: sales-agent-coach
-version: 1.24.0
+version: 1.25.0
 description: Use when reviewing sales pipeline health, coaching sales agents, analyzing voice-CRM activities, or diagnosing deal confidence scores from pipeline data.
 ---
 
@@ -157,6 +157,7 @@ Pipeline 健康分: {S}/100 ({bucket})
 - 录音需客户同意并脱敏。
 - 不承诺收入/晋升。
 
+- 不教高压或误导话术；录音/案例需客户与员工同意并脱敏；以客户适当性与合规披露优先。
 ## 相关技能
 
 - `team-performance-review`：绩效
