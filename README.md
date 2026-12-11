@@ -80,6 +80,8 @@ the frontmatter to route requests.
 | [team-recruiting](skills/team-recruiting) | Use when an agent or agency wants to recruit licensed or pre-licensed producers, design an interview scorecard, or run a 90-day onboarding plan that reduces early turnover. Produces a candidate profile, interview flow and onboarding calendar. |
 
 ### Advanced planning
+| [annuity-income-planning](skills/annuity-income-planning) | Use when a client needs guaranteed retirement income, is comparing MYGA/FIA/VA/RILA products, or wants to turn savings into a paycheck. Builds an income gap, compares annuity structures and flags tax, fee and suitability issues. |
+| [long-term-care-planning](skills/long-term-care-planning) | Use when a client is worried about nursing home or home-care costs, is comparing traditional LTC, hybrid life/LTC or chronic illness riders, or needs a plan that does not rely on Medicaid. Estimates the care gap and compares funding options. |
 
 | Skill | Description |
 |-------|-------------|

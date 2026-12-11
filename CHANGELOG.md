@@ -30,3 +30,7 @@
 ## v1.5.0 - 2026-12-11
 
 - Add estate-planning-coordination and disability-income-planning.
+
+## v1.6.0 - 2026-12-11
+
+- Add annuity-income-planning and long-term-care-planning.

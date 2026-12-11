@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.5.0",
+  "version": "1.6.0",
   "name": "haix-skills",
   "repository": "https://github.com/chy3xyz/haix-skills",
   "skills": [
@@ -18,6 +18,11 @@
       "id": "annual-business-plan",
       "path": "skills/annual-business-plan",
       "description": "Use when an agent sets yearly revenue or production goals, needs to translate a commission target into weekly activity, or wants a quarterly plan with a scoreboard and review cadence. Connects commission-forecast output to daily prospecting and service work."
+    },
+    {
+      "id": "annuity-income-planning",
+      "path": "skills/annuity-income-planning",
+      "description": "Use when a client needs guaranteed retirement income, is comparing MYGA/FIA/VA/RILA products, or wants to turn savings into a paycheck. Builds an income gap, compares annuity structures and flags tax, fee and suitability issues."
     },
     {
       "id": "benefits-employee-comms",
@@ -163,6 +168,11 @@
       "id": "ip-form-elicitation",
       "path": "skills/ip-form-elicitation",
       "description": "Use when a 华人保险代理人 expresses interest in 小红书, client acquisition, personal IP building, or social media presence. Use when starting the HumanSmart onboarding flow to collect structured Q1-Q15 IP data."
+    },
+    {
+      "id": "long-term-care-planning",
+      "path": "skills/long-term-care-planning",
+      "description": "Use when a client is worried about nursing home or home-care costs, is comparing traditional LTC, hybrid life/LTC or chronic illness riders, or needs a plan that does not rely on Medicaid. Estimates the care gap and compares funding options."
     },
     {
       "id": "needs-analysis",
