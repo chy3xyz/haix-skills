@@ -1,6 +1,6 @@
 ---
 name: benefits-renewal-strategy
-version: 1.20.0
+version: 1.21.0
 description: 团体福利续保策略。当前 plan + 续保日期 + 理赔历史 + 利用率 → 输出续保建议（保/调/换）+ 对客话术 + 与原 carrier 谈判话术。触发词：续保、renewal、carrier change、switch carrier、negotiate、loss ratio。
 ---
 
@@ -213,3 +213,21 @@ Loss Ratio = 推算赔付 / Premium
 - `benefits-rfp-composer`（如策略触发 switch / adjust，需走新 RFP）
 - `compliance-guardrails`（产出前合规审查）
 - `internal-comms`（谈判话术走内部群留档，**不**与本 skill 对客话术混通道）
+
+## 何时用
+
+- 团体福利续保前 90–120 天
+- 费率上涨/经验数据恶化，需要方案调整
+- 客户考虑换 carrier 或调整福利设计
+
+## 合规与边界
+
+- 费率与条款标注"示例/待报价"，不承诺最终价格。
+- 披露佣金与补偿安排；遵守 ERISA/州法。
+- 医疗/理赔数据使用需雇主授权与脱敏。
+
+## 相关技能
+
+- `benefits-rfp-composer`：向 carrier 询价
+- `benefits-employee-comms`：员工沟通
+- `client-annual-review`：年度复盘

@@ -1,6 +1,6 @@
 ---
 name: medicare-aep-campaign
-version: 1.20.0
+version: 1.21.0
 description: Use when planning or running a Medicare Annual Enrollment Period (Oct 15–Dec 7) campaign, from compliant lead sourcing and SOA/TPMO call rules to a 6-week countdown, list segmentation, household comparisons, and weekly pacing metrics.
 ---
 

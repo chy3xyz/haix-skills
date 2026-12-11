@@ -1,6 +1,6 @@
 ---
 name: benefits-rfp-composer
-version: 1.20.0
+version: 1.21.0
 description: 团体福利 RFP 撰写。把客户行业 / 规模 / 预算 / 现有 plan 转成 carrier 可直接评审的 Request for Proposal 全文 + 评估矩阵模板。触发词：RFP、询价、提案邀请、benefits bid、carrier quote、方案征集。
 ---
 
@@ -168,3 +168,21 @@ COMPLIANCE_DOCS_COMPLETENESS,0.05,,,,
 - `the CRM`（如已有 census / 当前 plan 数据，从这里读现有 plan + loss ratio）
 - `pdf` skill（生成 RFP PDF 交付件）
 - `docx` skill（生成 carrier-side 可编辑 Word / Excel 评估矩阵）
+
+## 何时用
+
+- 新雇主客户需要多家 carrier 询价
+- 续保前重新招标
+- 需要标准化 census/plan design 提交包
+
+## 合规与边界
+
+- census 数据需雇主授权并脱敏；不对外泄露。
+- 费率/福利为待报价，不承诺承保或价格。
+- carrier 条款、网络与处方集以正式文件为准。
+
+## 相关技能
+
+- `benefits-renewal-strategy`：续保决策
+- `benefits-employee-comms`：员工沟通
+- `case-submission`：提交材料规范

@@ -1,6 +1,6 @@
 ---
 name: referral-program
-version: 1.20.0
+version: 1.21.0
 description: Use when an agent wants more qualified referrals, designs a referral program, or prepares the referral ask after a claim, review or policy delivery. Produces talking scripts, partner targets, a tracking table and a 30-day plan.
 ---
 

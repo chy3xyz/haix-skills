@@ -1,6 +1,6 @@
 ---
 name: heysen-risk-assessment
-version: 1.20.0
+version: 1.21.0
 description: Generate structured risk assessment questionnaires and exposure analyses for commercial insurance underwriting.
 ---
 

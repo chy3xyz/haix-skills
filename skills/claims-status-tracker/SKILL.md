@@ -1,6 +1,6 @@
 ---
 name: claims-status-tracker
-version: 1.20.0
+version: 1.21.0
 description: 理赔进度跟踪。以 claim ID 拉取时间线 + 当前节点 + 下一步 + 异常预警（超时 / 缺料 / 风控命中）。触发词：进度、claim、状态、时间线、跟进、case status。
 ---
 
@@ -124,3 +124,22 @@ other      : 12 周兜底
 - `the CRM`（the policy portal 保单 / claim 状态接口）
 - `claims-fnol-intake`（初始节点 + 时间线起点）
 - `claims-documentation-pack`（缺项数统计，触发 ALERT_DOCS_INCOMPLETE）
+
+## 何时用
+
+- 理赔已提交，需要跟踪进度
+- 客户询问"到哪一步了"
+- carrier 超过 SLA 未更新，需要升级跟进
+
+## 合规与边界
+
+- 只陈述 carrier 已确认的状态，不猜测赔付金额或时间。
+- 客户信息仅在授权范围内沟通。
+- 升级前先核对保单条款与 carrier 流程；保留沟通记录。
+
+## 相关技能
+
+- `claims-fnol-intake`：报案
+- `claims-documentation-pack`：补件
+- `claims-settlement-narrative`：结案沟通
+- `client-advocacy-escalation`：升级与投诉

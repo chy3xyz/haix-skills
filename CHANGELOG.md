@@ -94,3 +94,7 @@
 ## v1.20.0 - 2026-12-11
 
 - Normalize section headings (when/input/output/compliance/related) and fix cross-skill references.
+
+## v1.21.0 - 2026-12-11
+
+- Add when/compliance/related sections to claims and benefits skills.

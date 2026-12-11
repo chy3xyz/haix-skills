@@ -1,6 +1,6 @@
 ---
 name: claims-fnol-intake
-version: 1.20.0
+version: 1.21.0
 description: 理赔第一现场报案受理（FNOL）。把来电录音/笔记/口述转成结构化 FNOL 记录。触发词：报案、FNOL、第一现场、出险。
 ---
 
@@ -45,3 +45,23 @@ description: 理赔第一现场报案受理（FNOL）。把来电录音/笔记/�
 
 - `the CRM`（保单反查）
 - `CRM 录入`（可选，录音场景）
+
+## 何时用
+
+- 客户来电/短信/语音描述出险，需要第一现场记录
+- 转交 carrier 前需要结构化 FNOL
+- 需要判断是否属于保单责任范围
+
+## 合规与边界
+
+- 不承诺赔付；以保单条款与 carrier 结论为准。
+- 如实记录客户陈述，不引导/代答。
+- 录音需客户同意；PII 最小化，仅收集理赔必要信息。
+- 注意州理赔时限与 carrier 报案窗口。
+
+## 相关技能
+
+- `claims-documentation-pack`：材料清单
+- `claims-status-tracker`：进度跟踪
+- `claims-settlement-narrative`：结案说明
+- `compliance-auditor`：披露与合规检查

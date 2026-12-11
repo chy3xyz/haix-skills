@@ -1,6 +1,6 @@
 ---
 name: benefits-employee-comms
-version: 1.20.0
+version: 1.21.0
 description: 团体福利员工沟通。福利变更 + 生效日期 → 多语言 Open Enrollment 信件 / FAQ / 一页纸摘要，**必出** PDF 一页纸。触发词：open enrollment、员工信、OE letter、福利通知、员工公告、one-pager、open enrollment packet。
 ---
 
@@ -221,3 +221,21 @@ es-MX   (Español LATAM)   — 拉美员工，西半球最大西语群体
 - `compliance-guardrails`（每语言产物逐一过）
 - `internal-comms`（推送通道 / 留底）
 - `the CRM`（读 census / 既有 OE 模板偏好）
+
+## 何时用
+
+- 开放投保期（OE）通知
+- 续保/计划变更/费率调整需要通知员工
+- 多语言、多渠道（邮件/微信/海报）沟通
+
+## 合规与边界
+
+- 遵守 ERISA/ACA 等披露要求；材料需 carrier 审核。
+- 不承诺费率或福利；明确生效日期与除外责任。
+- 员工个人信息仅用于福利管理，注意隐私。
+
+## 相关技能
+
+- `benefits-renewal-strategy`：续保策略
+- `benefits-rfp-composer`：RFP
+- `internal-comms`：内部沟通写法

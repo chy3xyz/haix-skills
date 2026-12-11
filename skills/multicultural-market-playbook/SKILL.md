@@ -1,6 +1,6 @@
 ---
 name: multicultural-market-playbook
-version: 1.20.0
+version: 1.21.0
 description: Use when planning growth in Chinese, Korean, Vietnamese, or Hispanic community segments, covering trust building, bilingual materials, event calendars, referral networks, staffing, metrics, and compliant translation.
 ---
 

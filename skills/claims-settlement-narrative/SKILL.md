@@ -1,6 +1,6 @@
 ---
 name: claims-settlement-narrative
-version: 1.20.0
+version: 1.21.0
 description: 理赔结案文档。同一案件产出 3 个版本（结案报告/拒赔通知/客户沟通话术），语气 + 长度可调（formal|casual × short|medium|long）。触发词：结案、拒赔通知、settlement、denial、narrative、客户信、close-out。
 ---
 
@@ -165,3 +165,22 @@ Step 4: 把版本 C（话术版）格式化为 Lark / 微信可发卡片（A/B �
 - `claims-status-tracker`（时间线 + 当前节点摘要）
 - `claims-documentation-pack`（已收齐的资料清单 + 缺项说明）
 - `pdf` skill（生成 PDF 信函 / 报告附件）
+
+## 何时用
+
+- 收到 carrier settlement offer，需要向客户解释
+- 客户对赔付金额有疑问/争议
+- 需要书面结案说明或申诉材料
+
+## 合规与边界
+
+- 赔付金额与条件以保单条款和 carrier 书面结论为准。
+- 不承诺/预测赔付；不替客户接受或拒绝报价。
+- 税务影响（如赔付利息）交 CPA；争议走正式申诉渠道。
+- 所有沟通留痕，避免口头承诺。
+
+## 相关技能
+
+- `claims-status-tracker`：进度
+- `compliance-auditor`：披露检查
+- `client-annual-review`：后续保障复盘

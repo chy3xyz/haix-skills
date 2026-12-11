@@ -1,6 +1,6 @@
 ---
 name: claims-documentation-pack
-version: 1.20.0
+version: 1.21.0
 description: 理赔资料包准备。根据 FNOL + 保单号生成资料清单（POI、医疗单据、警方报告、照片），缺项用红色标记，并附模板链接。触发词：资料包、清单、缺项、POI、proof of identity、所需材料。
 ---
 
@@ -108,3 +108,22 @@ description: 理赔资料包准备。根据 FNOL + 保单号生成资料清单�
 - `the CRM`（读 CRM 已有附件 + 客户语言偏好）
 - `pdf` skill（生成 / 套用资料模板，必要时把 Markdown 清单 → PDF）
 - `claims-fnol-intake`（上游输入）
+
+## 何时用
+
+- FNOL 之后收集理赔材料
+- carrier 发来补件要求
+- 客户材料缺失/版本过期，需要清单化跟进
+
+## 合规与边界
+
+- 医疗记录属 HIPAA 敏感信息，仅提交核赔所需范围。
+- 取得客户书面授权后再向第三方索取记录。
+- 不伪造/修改医疗或财务文件；发现矛盾如实说明。
+- 材料清单以 carrier 最新要求为准。
+
+## 相关技能
+
+- `claims-fnol-intake`：报案记录
+- `claims-status-tracker`：补件与进度
+- `case-submission`：材料打包规范
