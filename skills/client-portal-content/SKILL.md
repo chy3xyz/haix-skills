@@ -1,6 +1,6 @@
 ---
 name: client-portal-content
-version: 1.26.0
+version: 1.27.0
 description: Use when building or refreshing a client portal and monthly content operation for a US life insurance agency, including content pillars, a 3-month calendar, segmented email/WeChat/SMS templates, and open/reply/appointment metrics.
 ---
 

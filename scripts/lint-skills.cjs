@@ -53,9 +53,10 @@ for (const id of dirs) {
   }
 
   for (const line of text.split(/\r?\n/)) {
-    if (/(federalExemption|免税额|exemption)/i.test(line)
-      && /\d{6,}|\$\d+(\.\d+)?M/.test(line)
-      && !/(逐年|核对|current|verify)/i.test(line)) {
+    const exemptionAmount = /"federalExemption"\s*:\s*\d+/.test(line)
+      || /免税额[^0-9]{0,12}[$]?[\d,]{6,}/.test(line)
+      || /exemption[^0-9]{0,12}[$]?\d+(\.\d+)?M/i.test(line);
+    if (exemptionAmount && !/(逐年|核对|current|verify)/i.test(line)) {
       warnings.push(id + ': stale tax number without a review note');
     }
   }

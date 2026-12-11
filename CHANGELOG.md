@@ -118,3 +118,7 @@
 ## v1.26.0 - 2026-12-11
 
 - Fix stale estate exemption example and require annual review notes for tax figures.
+
+## v1.27.0 - 2026-12-11
+
+- Clear tax-number lint warnings with annual review notes.

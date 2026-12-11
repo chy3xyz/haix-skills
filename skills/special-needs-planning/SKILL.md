@@ -1,6 +1,6 @@
 ---
 name: special-needs-planning
-version: 1.26.0
+version: 1.27.0
 description: Use when a client has a child or dependent with a disability and needs a special needs trust, compliant life insurance ownership and beneficiary designations, SSI/Medicaid eligibility review, trustee selection, a letter of intent, and estate planning coordination.
 ---
 
@@ -78,7 +78,7 @@ description: Use when a client has a child or dependent with a disability and ne
 
 | 方式 | 适用 | 注意 |
 |---|---|---|
-| 年度赠与到 trust | 长期分批 | 2026 年度免税额 $19,000/受赠人，超限用终身免税额，CPA 确认 |
+| 年度赠与到 trust | 长期分批 | 2026 年度免税额 $19,000/受赠人（逐年核对），超限用终身免税额，CPA 确认 |
 | trust 作为保单 owner/beneficiary | 身故金一次性到位 | 3-year lookback；信托须不可撤销 |
 | 1035 exchange 现有保单 | 旧保单效率低 | 新保单核保与费用变化 |
 | will/revocable trust pour-over | 身后资金 | 需 probate；条款须与 SNT 一致 |

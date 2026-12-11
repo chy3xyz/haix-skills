@@ -1,6 +1,6 @@
 ---
 name: client-annual-review
-version: 1.26.0
+version: 1.27.0
 description: Use when preparing an annual policy review, a renewal or coverage-check meeting, or a retention conversation for an existing client. Produces a review agenda, coverage gap findings, cross-sell signals and a follow-up plan.
 ---
 

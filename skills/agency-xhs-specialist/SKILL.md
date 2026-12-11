@@ -1,6 +1,6 @@
 ---
 name: agency-xhs-specialist
-version: 1.26.0
+version: 1.27.0
 description: Use when planning Xiaohongshu (Little Red Book) content strategy, audience targeting, competitive analysis, or brand positioning for the Chinese-American market.
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: policy-loan-analysis
-version: 1.26.0
+version: 1.27.0
 description: Use when a client has an IUL or whole life policy with a loan, is considering borrowing for retirement or business, or worries about a policy lapsing. Projects net cash value, death benefit and lapse risk under rate stress and lists remediation options.
 ---
 

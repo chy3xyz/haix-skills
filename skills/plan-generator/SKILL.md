@@ -1,6 +1,6 @@
 ---
 name: plan-generator
-version: 1.26.0
+version: 1.27.0
 description: Use when the user needs a 小红书 L1 operational plan based on a completed IP analysis. Use when ip-analyzer has produced a design-input JSON and the next step is execution planning. Use when generating account positioning, content calendars, interaction SOPs, or weekly rhythms for 小红书 agents. Use when the user says 生成方案, 运营计划, 养号期安排, 选题日历, or L1 plan.
 ---
 

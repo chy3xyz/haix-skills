@@ -1,6 +1,6 @@
 ---
 name: estate-tax-liquidity
-version: 1.26.0
+version: 1.27.0
 description: Use when a client's estate tax bill may exceed ready cash, when illiquid real estate or closely held business interests dominate the balance sheet, or when life insurance, an ILIT, Section 6166 deferral or a buy-sell agreement must fund that tax. Produces a liquidity gap table and a funding plan JSON.
 ---
 
@@ -110,7 +110,7 @@ combined ratio = 全部折价后净值 / 流动性需求
 
 ```json
 {
-  "assumptions": {"state": "WA", "assumptionYear": 2026, "federalExemption": 15000000, "federalMarginalRate": 0.4, "irdTaxRate": 0.35, "emergencyBuffer": 0.1},
+  "assumptions": {"state": "WA", "assumptionYear": 2026, "verifyAnnually": true, "federalExemption": 15000000, "federalMarginalRate": 0.4, "irdTaxRate": 0.35, "emergencyBuffer": 0.1},
   "estate": {"grossEstate": 26000000, "debtsAndExpenses": 900000, "maritalDeduction": 0, "charitableDeduction": 0, "adjustedGrossEstate": 25100000, "taxableEstate": 25100000},
   "tax": {"federal": 4040000, "state": 2300000, "irdIncomeTax": 980000, "total": 7320000},
   "liquidity": {"need": 9042000, "quickSources": 5400000, "forcedSaleSources": 13675000, "quickRatio": 0.6, "combinedRatio": 2.11, "month9Gap": 3642000, "worstCaseGap": 0},

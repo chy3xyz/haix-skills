@@ -1,6 +1,6 @@
 ---
 name: charitable-planning
-version: 1.26.0
+version: 1.27.0
 description: Use when a client wants to give to charity while cutting income or estate tax, when concentrated low-basis assets or a business interest need a tax-efficient exit, or when a DAF, CLAT, CRT, private foundation or charitable life insurance design must coordinate with the estate and buy-sell plan.
 ---
 

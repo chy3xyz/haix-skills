@@ -1,6 +1,6 @@
 ---
 name: executive-benefits
-version: 1.26.0
+version: 1.27.0
 description: Use when designing or reviewing an executive compensation package that layers 409A deferred comp, 162 bonus, split-dollar, COLI/BOLI, group carve-out, golden handcuffs or key person coverage, and needs a tax, accounting and ERISA/securities comparison with an implementation checklist.
 ---
 

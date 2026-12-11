@@ -1,6 +1,6 @@
 ---
 name: needs-analysis
-version: 1.26.0
+version: 1.27.0
 description: Use when a client asks how much life insurance they need, when preparing a needs-based sales conversation, or when reviewing existing coverage for a gap. Calculates DIME and human-life-value ranges and turns them into a coverage recommendation.
 ---
 

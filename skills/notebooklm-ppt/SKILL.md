@@ -1,6 +1,6 @@
 ---
 name: notebooklm-ppt
-version: 1.26.0
+version: 1.27.0
 description: Use when the user wants to generate a presentation using Google NotebookLM, create investor decks or client-facing slides with high-quality design, or automate NotebookLM through browser tools.
 ---
 

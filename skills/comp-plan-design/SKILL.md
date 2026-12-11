@@ -1,6 +1,6 @@
 ---
 name: comp-plan-design
-version: 1.26.0
+version: 1.27.0
 description: Use when an agency or team leader designs or revises producer compensation, compares 1099 versus W2, or models split, base plus commission, subsidy, renewal trail, vesting, override, chargeback, and break-even cost for a plan comparison.
 ---
 
