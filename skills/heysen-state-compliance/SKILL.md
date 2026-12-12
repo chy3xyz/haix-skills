@@ -1,7 +1,7 @@
 ---
 name: heysen-state-compliance
-version: 1.27.0
-description: Track state-specific insurance regulations, licensing requirements, and compliance deadlines.
+version: 1.28.0
+description: Track state-specific insurance regulations, licensing requirements, and compliance deadlines. Also covers state compliance, license, disclosure, multi-state solicitation.
 ---
 
 # heysen-state-compliance — US State Insurance Compliance Tracker

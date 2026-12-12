@@ -1,7 +1,7 @@
 ---
 name: iul-illustration-review
-version: 1.27.0
-description: Use when reviewing an in-force IUL illustration, checking whether premiums are adequate, comparing guaranteed vs illustrated values, or explaining why a policy may lapse. Audits charges, crediting assumptions, loans and death benefit options.
+version: 1.28.0
+description: Use when reviewing an in-force IUL illustration, checking whether premiums are adequate, comparing guaranteed vs illustrated values, or explaining why a policy may lapse. Audits charges, crediting assumptions, loans and death benefit options. Also covers IUL illustration, 7702, MEC, policy loan, non-guaranteed columns. Also covers review illustration table, policy charges, guaranteed versus non-guaranteed.
 ---
 
 # IUL Illustration Review — 保单演示审阅

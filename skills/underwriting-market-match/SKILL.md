@@ -1,7 +1,7 @@
 ---
 name: underwriting-market-match
-version: 1.27.0
-description: 承保市场匹配。风险画像 + 客户偏好 → 调 the policy portal portal / E&S market 候选 carriers → 排序 + 对比表 + 转介理由。触发词：market match、carrier match、放置市场、admitted vs E&S、carrier ranking、market fit。
+version: 1.28.0
+description: 承保市场匹配。风险画像 + 客户偏好 → 调 the policy portal portal / E&S market 候选 carriers → 排序 + 对比表 + 转介理由。触发词：market match、carrier match、放置市场、admitted vs E&S、carrier ranking、market fit。. Also covers impaired health, diabetes, hypertension, carrier matching, underwriting guideline. Also covers diabetes, high blood pressure, lenient underwriting, submit application.
 ---
 
 # Underwriting Market Match

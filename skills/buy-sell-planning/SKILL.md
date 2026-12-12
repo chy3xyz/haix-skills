@@ -1,7 +1,7 @@
 ---
 name: buy-sell-planning
-version: 1.27.0
-description: Use when a business has multiple owners and needs a funded buy-sell agreement, when a partner is retiring or dying, or when an existing agreement is unfunded. Compares cross-purchase, redemption and wait-and-see structures and quantifies the funding gap.
+version: 1.28.0
+description: Use when a business has multiple owners and needs a funded buy-sell agreement, when a partner is retiring or dying, or when an existing agreement is unfunded. Compares cross-purchase, redemption and wait-and-see structures and quantifies the funding gap. Also covers buy sell agreement, partners, equity buyout, insurance funding.
 ---
 
 # Buy-Sell Planning — 企业主合伙退出与保障

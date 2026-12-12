@@ -1,7 +1,7 @@
 ---
 name: policy-1035-exchange
-version: 1.27.0
-description: Use when a client considers replacing an in-force life or annuity policy through a 1035 exchange, or asks whether to keep, surrender, or replace an old policy, requiring old-policy audit, new-policy comparison, replacement disclosure, and tax and suitability checks.
+version: 1.28.0
+description: Use when a client considers replacing an in-force life or annuity policy through a 1035 exchange, or asks whether to keep, surrender, or replace an old policy, requiring old-policy audit, new-policy comparison, replacement disclosure, and tax and suitability checks. Also covers 1035 exchange, annuity replacement, IUL, surrender charge.
 ---
 
 # 旧保单替换与 1035 交换分析 — Policy Replacement & 1035 Exchange

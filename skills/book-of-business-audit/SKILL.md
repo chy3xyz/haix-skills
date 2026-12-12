@@ -1,7 +1,7 @@
 ---
 name: book-of-business-audit
-version: 1.27.0
-description: Use when an agent wants to grow or de-risk a book of business, prioritize outreach for the next quarter, or understand retention, cross-sell and commission concentration. Works from the business dashboard data: clients, policies, commissions and team.
+version: 1.28.0
+description: Use when an agent wants to grow or de-risk a book of business, prioritize outreach for the next quarter, or understand retention, cross-sell and commission concentration. Works from the business dashboard data: clients, policies, commissions and team. Also covers book of business audit, retention risk, high value clients, lapsed policies.
 ---
 
 # Book of Business Audit — 存量业务体检

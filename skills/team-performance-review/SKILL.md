@@ -1,7 +1,7 @@
 ---
 name: team-performance-review
-version: 1.27.0
-description: Use when running monthly or quarterly reviews for producers and staff, addressing underperformance, or designing a scorecard that connects activity to results. Produces a scorecard, 1:1 agenda, improvement plan and documentation trail.
+version: 1.28.0
+description: Use when running monthly or quarterly reviews for producers and staff, addressing underperformance, or designing a scorecard that connects activity to results. Produces a scorecard, 1:1 agenda, improvement plan and documentation trail. Also covers team production, performance review, agent metrics, coaching plan.
 ---
 
 # Team Performance Review — 团队产能与 1:1

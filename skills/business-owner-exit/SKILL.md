@@ -1,6 +1,6 @@
 ---
 name: business-owner-exit
-version: 1.27.0
+version: 1.28.0
 description: Use when a business owner is preparing to retire or sell within 12–24 months and needs a coordinated readiness, valuation-gap, buy-sell, succession, estate and tax-structure plan.
 ---
 

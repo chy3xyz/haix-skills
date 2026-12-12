@@ -122,3 +122,7 @@
 ## v1.27.0 - 2026-12-11
 
 - Clear tax-number lint warnings with annual review notes.
+
+## v1.28.0 - 2026-12-12
+
+- Enrich skill descriptions with broker scenario keywords to improve routing recall.

@@ -1,7 +1,7 @@
 ---
 name: claims-fnol-intake
-version: 1.27.0
-description: 理赔第一现场报案受理（FNOL）。把来电录音/笔记/口述转成结构化 FNOL 记录。触发词：报案、FNOL、第一现场、出险。
+version: 1.28.0
+description: 理赔第一现场报案受理（FNOL）。把来电录音/笔记/口述转成结构化 FNOL 记录。触发词：报案、FNOL、第一现场、出险。. Also covers first notice of loss, FNOL, accident, hospital, phone intake. Also covers car accident, hospital stay, report a claim by phone, intake notes.
 ---
 
 # Claims FNOL Intake

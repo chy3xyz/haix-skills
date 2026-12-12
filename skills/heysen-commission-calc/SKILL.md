@@ -1,7 +1,7 @@
 ---
 name: heysen-commission-calc
-version: 1.27.0
-description: Calculate, compare, and project insurance commissions across carriers, lines, and scenarios.
+version: 1.28.0
+description: Calculate, compare, and project insurance commissions across carriers, lines, and scenarios. Also covers commission calculation, first year, renewal, premium split, chargeback. Also covers calculate first-year and renewal commission from annual premium.
 ---
 
 # heysen-commission-calc — Insurance Commission Calculator

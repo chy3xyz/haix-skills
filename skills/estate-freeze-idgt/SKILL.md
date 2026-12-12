@@ -1,6 +1,6 @@
 ---
 name: estate-freeze-idgt
-version: 1.27.0
+version: 1.28.0
 description: Use when a client's estate is likely to outgrow the exemption and needs an IDGT installment sale, a GRAT, FLP/LLC valuation discounts, or ILIT private financing, or when an existing freeze must be stress-tested against IRS valuation and estate-inclusion risk.
 ---
 

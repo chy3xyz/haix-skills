@@ -1,6 +1,6 @@
 ---
 name: policy-service-request
-version: 1.27.0
+version: 1.28.0
 description: Use when a client asks to change a beneficiary, address, bank draft, premium mode, ownership or loan, or needs a reinstatement, surrender or policy copy. Triages the request, lists forms and authority checks, and tracks the carrier ticket.
 ---
 

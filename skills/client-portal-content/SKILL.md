@@ -1,7 +1,7 @@
 ---
 name: client-portal-content
-version: 1.27.0
-description: Use when building or refreshing a client portal and monthly content operation for a US life insurance agency, including content pillars, a 3-month calendar, segmented email/WeChat/SMS templates, and open/reply/appointment metrics.
+version: 1.28.0
+description: Use when building or refreshing a client portal and monthly content operation for a US life insurance agency, including content pillars, a 3-month calendar, segmented email/WeChat/SMS templates, and open/reply/appointment metrics. Also covers client-facing summary, coverage gap, one pager, proposal handoff. Also covers coverage gap results, client-friendly summary, one page proposal.
 ---
 
 # 客户门户与月度内容运营 — Client Portal & Monthly Content Ops

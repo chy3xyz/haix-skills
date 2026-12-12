@@ -1,6 +1,6 @@
 ---
 name: underwriting-decision-letter
-version: 1.27.0
+version: 1.28.0
 description: 承保决定信。承保结论（接受 / 附条件 / 拒保） + 风险点 → **3 版**核保决定信（accept / modified / decline），**每版出 2 个版本**（合规版 + 客情版）。触发词：核保决定、UW decision、accept、modified、declined、quote letter、declination letter。
 ---
 

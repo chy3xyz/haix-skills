@@ -1,7 +1,7 @@
 ---
 name: premium-financing
-version: 1.27.0
-description: Use when an HNW client, business owner, or estate planning case needs large-face life insurance funded by a bank loan, split-dollar, or employer-owned policy, or when reviewing an existing premium-financed policy for leverage, collateral calls, lapse, and tax exposure.
+version: 1.28.0
+description: Use when an HNW client, business owner, or estate planning case needs large-face life insurance funded by a bank loan, split-dollar, or employer-owned policy, or when reviewing an existing premium-financed policy for leverage, collateral calls, lapse, and tax exposure. Also covers premium financing, high net worth, large policy, interest rate risk, collateral.
 ---
 
 # 大额保单保费融资 — Premium Financing Structure Review

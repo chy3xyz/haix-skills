@@ -1,7 +1,7 @@
 ---
 name: commercial-risk-audit
-version: 1.27.0
-description: Use when auditing a business client's insurance program across property, liability, umbrella, cyber, workers comp, group benefits, key person and buy-sell, or when mapping coverage gaps and sizing cost and priority for a commercial account.
+version: 1.28.0
+description: Use when auditing a business client's insurance program across property, liability, umbrella, cyber, workers comp, group benefits, key person and buy-sell, or when mapping coverage gaps and sizing cost and priority for a commercial account. Also covers commercial risk audit, business insurance, coverage gaps, liability exposure. Also covers business risk, insurance gap analysis, liability and property exposure.
 ---
 
 # 企业客户风险体检 — Commercial Risk Audit

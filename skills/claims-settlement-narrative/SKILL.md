@@ -1,7 +1,7 @@
 ---
 name: claims-settlement-narrative
-version: 1.27.0
-description: 理赔结案文档。同一案件产出 3 个版本（结案报告/拒赔通知/客户沟通话术），语气 + 长度可调（formal|casual × short|medium|long）。触发词：结案、拒赔通知、settlement、denial、narrative、客户信、close-out。
+version: 1.28.0
+description: 理赔结案文档。同一案件产出 3 个版本（结案报告/拒赔通知/客户沟通话术），语气 + 长度可调（formal|casual × short|medium|long）。触发词：结案、拒赔通知、settlement、denial、narrative、客户信、close-out。. Also covers settlement offer, explanation, dispute, appeal, denial letter.
 ---
 
 # Claims Settlement Narrative

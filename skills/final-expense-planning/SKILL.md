@@ -1,6 +1,6 @@
 ---
 name: final-expense-planning
-version: 1.27.0
+version: 1.28.0
 description: Use when a family or client needs to size funeral and final-expense needs, compare small-face whole life, simplified issue, and preneed options, or review beneficiary and funeral-home assignment before submission.
 ---
 

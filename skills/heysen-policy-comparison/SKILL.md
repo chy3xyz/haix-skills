@@ -1,7 +1,7 @@
 ---
 name: heysen-policy-comparison
-version: 1.27.0
-description: Compare multiple insurance policies side-by-side and generate structured difference analysis.
+version: 1.28.0
+description: Compare multiple insurance policies side-by-side and generate structured difference analysis. Also covers compare policies, coverage, cost, terms, replacement comparison. Also covers side by side comparison of two policies, coverage cost terms.
 ---
 
 # heysen-policy-comparison — US Insurance Policy Comparison
